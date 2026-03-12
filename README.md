@@ -56,6 +56,60 @@ This starts all services with default credentials baked into `docker-compose.yml
 - `litellm-config.yaml` — LiteLLM proxy settings and model definitions. Models can also be managed via the LiteLLM UI since `store_model_in_db` is enabled.
 - `init-db.sql` — Creates the `langfuse` and `litellm` databases in PostgreSQL on first startup.
 
+## Reverse Proxy
+
+The production compose file does not expose any ports. Instead, the four public services join an external Docker network (`REVERSE_PROXY_NETWORK` in `.env`) so your reverse proxy can reach them by container name.
+
+| Service | Internal address |
+|---------|-----------------|
+| Langfuse | `langfuse-web:3000` |
+| LiteLLM | `litellm:4000` |
+| Open WebUI | `open-webui:8080` |
+| GPUStack | `gpustack:80` |
+
+Configure your reverse proxy to forward each subdomain/path to the corresponding internal address. Example with **Caddy**:
+
+```
+langfuse.example.com {
+    reverse_proxy langfuse-web:3000
+}
+
+litellm.example.com {
+    reverse_proxy litellm:4000
+}
+
+chat.example.com {
+    reverse_proxy open-webui:8080
+}
+
+gpustack.example.com {
+    reverse_proxy gpustack:80
+}
+```
+
+Example with **Nginx**:
+
+```nginx
+server {
+    listen 443 ssl;
+    server_name langfuse.example.com;
+
+    location / {
+        proxy_pass http://langfuse-web:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+# Repeat for litellm:4000, open-webui:8080, gpustack:80
+```
+
+Make sure the reverse proxy container is on the same Docker network defined by `REVERSE_PROXY_NETWORK` in `.env` (defaults to `bitswan_network`).
+
+**Important:** Set `NEXTAUTH_URL` in `.env` to the public Langfuse URL (e.g. `https://langfuse.example.com`) — Langfuse needs this for authentication redirects.
+
 ## GPU Support (Linux)
 
 To enable GPU passthrough for GPUStack, uncomment the `deploy` section in the gpustack service definition in the compose file.
