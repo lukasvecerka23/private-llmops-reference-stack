@@ -76,7 +76,7 @@ services:
 
   # ── Langfuse Web ──
   langfuse-web:
-    image: langfuse/langfuse:3
+    image: langfuse/langfuse:3.159.0
     restart: unless-stopped
     depends_on:
       postgres:
@@ -134,7 +134,7 @@ services:
 
   # ── Langfuse Worker ──
   langfuse-worker:
-    image: langfuse/langfuse-worker:3
+    image: langfuse/langfuse-worker:3.159.0
     restart: unless-stopped
     depends_on:
       postgres:
@@ -168,13 +168,11 @@ services:
 
   # ── LiteLLM Proxy ──
   litellm:
-    image: ghcr.io/berriai/litellm-database:main-stable
+    image: ghcr.io/berriai/litellm:v1.82.0-stable.patch5
     restart: unless-stopped
     depends_on:
       postgres:
         condition: service_healthy
-      langfuse-web:
-        condition: service_started
     networks:
       - default
       - reverse_proxy
@@ -186,9 +184,6 @@ services:
       DATABASE_URL: ${LITELLM_DATABASE_URL}
       LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY}
       LITELLM_SALT_KEY: ${LITELLM_SALT_KEY}
-      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY}
-      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY}
-      LANGFUSE_HOST: ${LANGFUSE_HOST}
     command:
       - "--config"
       - "/app/config.yaml"
@@ -197,7 +192,7 @@ services:
 
   # ── Open WebUI (chat interface) ──
   open-webui:
-    image: ghcr.io/open-webui/open-webui:main
+    image: ghcr.io/open-webui/open-webui:v0.8.10
     restart: unless-stopped
     depends_on:
       litellm:
@@ -213,9 +208,37 @@ services:
       WEBUI_AUTH: "true"
       ENABLE_OLLAMA_API: "false"
 
+  # ── Prometheus ──
+  prometheus:
+    image: prom/prometheus:v3.3.0
+    restart: unless-stopped
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus_data:/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.retention.time=30d"
+
+  # ── Grafana ──
+  grafana:
+    image: grafana/grafana:12.3.5
+    restart: unless-stopped
+    depends_on:
+      - prometheus
+    networks:
+      - default
+      - reverse_proxy
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning
+      - ./grafana/dashboards:/etc/grafana/dashboards
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+
   # ── GPUStack (local model inference) ──
   gpustack:
-    image: gpustack/gpustack
+    image: gpustack/gpustack:v2.1.0
     restart: unless-stopped
     networks:
       - default
@@ -245,3 +268,5 @@ volumes:
   minio_data:
   gpustack_data:
   open_webui_data:
+  prometheus_data:
+  grafana_data:
