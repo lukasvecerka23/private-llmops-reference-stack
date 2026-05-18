@@ -162,4 +162,15 @@ MIT — see [`LICENSE`](LICENSE).
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff).
+```bibtex
+@mastersthesis{Vecerka_Automation_of_the_2026,
+  author  = {Bc.~Lukáš Večerka},
+  title   = {{Automation of the Private LLM Environment and Implementation of the LLMOps Concept}},
+  school  = {Masaryk University, Faculty of Informatics},
+  address = {Brno, Czech Republic},
+  type    = {Master's thesis},
+  year    = {2026}
+}
+```
+
+See also [`CITATION.cff`](CITATION.cff) for the machine-readable form.

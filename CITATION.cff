@@ -4,8 +4,7 @@ title: "LLMOps Platform — thesis source archive"
 type: software
 authors:
   - family-names: Večerka
-    given-names: Lukáš
-    name-suffix: Bc.
+    given-names: "Bc. Lukáš"
 license: MIT
 year: 2026
 preferred-citation:
@@ -14,8 +13,7 @@ preferred-citation:
   thesis-type: "Master's thesis"
   authors:
     - family-names: Večerka
-      given-names: Lukáš
-      name-suffix: Bc.
+      given-names: "Bc. Lukáš"
   institution:
     name: "Masaryk University, Faculty of Informatics"
     city: Brno
