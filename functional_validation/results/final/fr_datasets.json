@@ -1,0 +1,61 @@
+{
+  "requirement_id": "FR-9",
+  "requirement_description": "Applications can create and manage datasets via the Langfuse SDK.",
+  "script_name": "fr_datasets.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Dataset is fetchable by name with the description we set",
+      "expected": "name=fr-validation-dataset-608eeeb5, description=Functional validation FR-9 \u2014 marker=608eeeb5",
+      "actual": "name=fr-validation-dataset-608eeeb5, description=Functional validation FR-9 \u2014 marker=608eeeb5",
+      "passed": true
+    },
+    {
+      "description": "Dataset contains exactly 3 items",
+      "expected": "3 items",
+      "actual": "3 items",
+      "passed": true
+    },
+    {
+      "description": "Item inputs and expected outputs round-trip correctly",
+      "expected": "all 3 seed items present with matching expected_output",
+      "actual": "all_match=True",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "dataset_name": "fr-validation-dataset-608eeeb5",
+    "fetched_name": "fr-validation-dataset-608eeeb5",
+    "fetched_description": "Functional validation FR-9 \u2014 marker=608eeeb5",
+    "item_count": 3,
+    "sample_items": [
+      {
+        "input": {
+          "question": "Sort: 3,1,2"
+        },
+        "expected_output": {
+          "answer": "1,2,3"
+        }
+      },
+      {
+        "input": {
+          "question": "Capital of France?"
+        },
+        "expected_output": {
+          "answer": "Paris"
+        }
+      },
+      {
+        "input": {
+          "question": "What is 2+2?"
+        },
+        "expected_output": {
+          "answer": "4"
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-04-25T15:46:20.874692+00:00",
+  "duration_seconds": 0.091348,
+  "error": null
+}

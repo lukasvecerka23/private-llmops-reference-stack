@@ -1,0 +1,174 @@
+2026-04-26 14:33:41.889 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-26 14:33:42.477 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-26 14:33:42.491 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-26 14:33:42.508 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-26 14:33:42.509 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-26 14:33:42.528 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-26 14:33:42.536 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-26 14:33:42.548 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-26 14:33:42.549 - system_controller - INFO - Configuring all services to start profiling
+2026-04-26 14:33:42.550 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-26 14:33:42.550 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-26 14:33:42.564 - server_metrics_manager - INFO - Server Metrics: Capturing baseline metrics...
+2026-04-26 14:33:42.592 - system_controller - INFO - Server metrics enabled - 1/1 endpoint(s) reachable.
+2026-04-26 14:33:42.605 - gpu_telemetry_manager - INFO - GPU Telemetry: Capturing baseline metrics...
+2026-04-26 14:33:42.690 - system_controller - INFO - GPU telemetry enabled - 1/1 endpoint(s) reachable
+2026-04-26 14:33:42.941 - system_controller - INFO - Registered Record Processor (id: 'record_processor_5893419d')
+2026-04-26 14:33:42.966 - system_controller - INFO - Registered Worker (id: 'worker_9c8c671d')
+2026-04-26 14:33:42.966 - system_controller - INFO - Registered Worker (id: 'worker_9f2660e5')
+2026-04-26 14:33:43.535 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 14:33:43.680 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:33:43.697 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/config.json "HTTP/1.1 200 OK"
+2026-04-26 14:33:43.830 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:33:43.832 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 14:33:43.847 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:33:43.980 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:33:43.994 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:33:44.121 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 14:33:44.253 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 14:33:44.556 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 14:33:44.561 - dataset_manager - INFO - Tokenizer(s) configured in 2.01 seconds
+2026-04-26 14:33:44.561 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-26 14:34:42.707 - MemoryMapDatasetBackingStore_2a6598c6 - INFO - Memory-mapped backing store initialized (streaming to /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_750c6350-2d7d-47af-b179-9c09421cbc0d/dataset.dat)
+2026-04-26 14:34:52.696 - MemoryMapDatasetBackingStore_2a6598c6 - INFO - Data file finalized: 269681 conversations, 2,480.73 MB
+2026-04-26 14:34:52.698 - MemoryMapDatasetBackingStore_2a6598c6 - INFO - Index file created: /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_750c6350-2d7d-47af-b179-9c09421cbc0d/index.dat
+2026-04-26 14:34:52.702 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_750c6350-2d7d-47af-b179-9c09421cbc0d/dataset.dat') index_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_750c6350-2d7d-47af-b179-9c09421cbc0d/index.dat') conversation_count=269681 total_size_bytes=2601230922 compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0
+2026-04-26 14:34:53.028 - dataset_manager - INFO - sampling strategy: shuffle, unique conversations: 269681, unique turn count: 269681
+2026-04-26 14:34:53.157 - dataset_manager - INFO - Generating inputs.json file at /Users/lukasvecerka/Work/Personal/llmops-platform/benchmarking/results/conc_2/inputs.json
+2026-04-26 14:34:53.453 - PhaseOrchestrator_71dce500 - INFO - Initialized 2 phase(s): ['Warmup', 'Profiling']
+2026-04-26 14:34:59.359 - dataset_manager - INFO - inputs.json file generated in 6.20 seconds
+2026-04-26 14:35:01.214 - dataset_manager - INFO - Dataset client initialized and freed 269681 conversations from memory
+2026-04-26 14:35:01.215 - dataset_manager - INFO - Dataset configured in 76.65 seconds
+2026-04-26 14:35:01.216 - system_controller - INFO - All services configured in 78.67 seconds
+2026-04-26 14:35:01.217 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-04-26 14:35:01.219 - server_metrics_manager - INFO - Server Metrics: Started 1 collector(s) successfully
+2026-04-26 14:35:01.221 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 14:35:01.221 - system_controller - INFO - All services started profiling successfully
+2026-04-26 14:35:01.221 - system_controller - INFO - AIPerf System is PROFILING
+2026-04-26 14:35:01.221 - PhaseRunner - NOTICE - Phase warmup started | target: 60.0s duration
+2026-04-26 14:35:01.222 - PhaseRunner - INFO - Waiting for event 'warmup phase sending' with timeout of 59.999639041s
+2026-04-26 14:35:01.223 - records_manager - INFO - Credit phase start: warmup
+2026-04-26 14:36:01.222 - PhaseRunner - INFO - Timeout of 59.999639041s elapsed for event 'warmup phase sending'
+2026-04-26 14:36:01.223 - PhaseRunner - NOTICE - Phase warmup sending complete | sent=36, completed=34, in_flight=2 | sessions: sent=36, completed=34 | timeout_triggered=True
+2026-04-26 14:36:01.223 - PhaseRunner - INFO - Waiting for event 'warmup phase credits returned' with timeout of infs
+2026-04-26 14:38:00.085 - PhaseRunner - NOTICE - Phase warmup complete | completed=36, cancelled=0, errors=0 | sessions: completed=36, cancelled=0 | elapsed=178.86s
+2026-04-26 14:38:00.085 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 14:38:00.086 - PhaseRunner - NOTICE - Phase profiling started | target: 600.0s duration
+2026-04-26 14:38:00.086 - PhaseRunner - INFO - Waiting for event 'profiling phase sending' with timeout of 599.999795625s
+2026-04-26 14:38:00.086 - records_manager - INFO - Credit phase start: profiling
+2026-04-26 14:48:00.104 - PhaseRunner - INFO - Timeout of 599.999795625s elapsed for event 'profiling phase sending'
+2026-04-26 14:48:00.105 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=363, completed=361, in_flight=2 | sessions: sent=363, completed=361 | timeout_triggered=True
+2026-04-26 14:48:00.105 - PhaseRunner - INFO - Waiting for event 'profiling phase credits returned' with timeout of 59.997625167000024s
+2026-04-26 14:48:00.106 - records_manager - INFO - Sent 363 requests. Waiting for all to complete...
+2026-04-26 14:48:27.227 - PhaseRunner - NOTICE - Phase profiling complete | completed=363, cancelled=0, errors=0 | sessions: completed=363, cancelled=0 | elapsed=627.14s
+2026-04-26 14:48:27.228 - PhaseOrchestrator_71dce500 - NOTICE - All credits completed
+2026-04-26 14:48:27.229 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-04-26 14:48:27.229 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1777207080086013000, sent_end_ns=1777207680105506000, requests_end_ns=1777207707227826000, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=363, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=362, error_records=0)
+2026-04-26 14:48:27.231 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 362 of 363 records processed)...
+2026-04-26 14:48:27.232 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-04-26 14:48:27.250 - records_manager - INFO - Processed 363 valid requests and 0 errors (363 total).
+2026-04-26 14:48:27.250 - records_manager - INFO - Received all records, processing now...
+2026-04-26 14:48:27.251 - server_metrics_manager - INFO - Server Metrics: Profiling complete, capturing final metrics...
+2026-04-26 14:48:27.252 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-04-26 14:48:27.251 - gpu_telemetry_manager - INFO - GPU Telemetry: Profiling complete, capturing final metrics...
+2026-04-26 14:48:29.229 - records_manager - INFO - Processing records results...
+2026-04-26 14:48:29.250 - TimesliceMetricResultsProcessor_5046b3f4 - INFO - Summarizing timeslice metric results...
+2026-04-26 14:48:29.267 - TimesliceMetricResultsProcessor_5046b3f4 - INFO - Summarized 11 timeslice metric results
+2026-04-26 14:48:29.270 - system_controller - INFO - Waiting for telemetry results...
+2026-04-26 14:48:29.270 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 14:48:29.271 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 14:48:29.284 - records_manager - INFO - _finalize_and_process_results completed
+2026-04-26 14:48:29.288 - system_controller - INFO - All results received, initiating shutdown
+2026-04-26 14:48:31.795 - MultiProcessServiceManager_7f2e4d7d - WARNING - Service dataset_manager process (pid: 91386) did not terminate gracefully, killing
+2026-04-26 14:48:31.900 - ExporterManager - INFO - Exporting all records
+2026-04-26 14:48:31.946 - ExporterManager - INFO - Exporting console data
+2026-04-26 19:27:20.460 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-26 19:27:21.067 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-26 19:27:21.069 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-26 19:27:21.097 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-26 19:27:21.097 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-26 19:27:21.137 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-26 19:27:21.144 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-26 19:27:21.487 - system_controller - INFO - Registered Record Processor (id: 'record_processor_32981bb4')
+2026-04-26 19:27:21.511 - system_controller - INFO - Registered Worker (id: 'worker_44139bfb')
+2026-04-26 19:27:21.512 - system_controller - INFO - Registered Worker (id: 'worker_45c94e62')
+2026-04-26 19:27:21.626 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-26 19:27:21.627 - system_controller - INFO - Configuring all services to start profiling
+2026-04-26 19:27:21.629 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-26 19:27:21.630 - InferenceResultParser_4d4aeec8 - INFO - Tokenization is disabled for this endpoint, skipping tokenizer configuration
+2026-04-26 19:27:21.631 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-26 19:27:21.645 - server_metrics_manager - INFO - Server Metrics: Capturing baseline metrics...
+2026-04-26 19:27:21.659 - system_controller - INFO - Server metrics enabled - 1/1 endpoint(s) reachable.
+2026-04-26 19:27:21.710 - gpu_telemetry_manager - INFO - GPU Telemetry: Capturing baseline metrics...
+2026-04-26 19:27:21.796 - system_controller - INFO - GPU telemetry enabled - 1/1 endpoint(s) reachable
+2026-04-26 19:27:22.557 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 19:27:22.686 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:27:22.702 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/config.json "HTTP/1.1 200 OK"
+2026-04-26 19:27:22.839 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:27:22.854 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 19:27:23.201 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:27:23.203 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 19:27:23.217 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 19:27:23.346 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 19:27:23.475 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 19:27:23.797 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 19:27:23.800 - dataset_manager - INFO - Tokenizer(s) configured in 2.17 seconds
+2026-04-26 19:27:23.801 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-26 19:28:22.071 - MemoryMapDatasetBackingStore_7f4aa768 - INFO - Memory-mapped backing store initialized (streaming to /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_988a6774-e93f-4c72-97ab-b548a1be00ec/dataset.dat)
+2026-04-26 19:28:32.155 - MemoryMapDatasetBackingStore_7f4aa768 - INFO - Data file finalized: 269681 conversations, 2,480.73 MB
+2026-04-26 19:28:32.158 - MemoryMapDatasetBackingStore_7f4aa768 - INFO - Index file created: /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_988a6774-e93f-4c72-97ab-b548a1be00ec/index.dat
+2026-04-26 19:28:32.161 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_988a6774-e93f-4c72-97ab-b548a1be00ec/dataset.dat') index_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_988a6774-e93f-4c72-97ab-b548a1be00ec/index.dat') conversation_count=269681 total_size_bytes=2601230922 compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0
+2026-04-26 19:28:32.491 - dataset_manager - INFO - sampling strategy: shuffle, unique conversations: 269681, unique turn count: 269681
+2026-04-26 19:28:32.621 - dataset_manager - INFO - Generating inputs.json file at /Users/lukasvecerka/Work/Personal/llmops-platform/benchmarking/results/conc_2/inputs.json
+2026-04-26 19:28:32.927 - PhaseOrchestrator_f0118039 - INFO - Initialized 2 phase(s): ['Warmup', 'Profiling']
+2026-04-26 19:28:38.666 - dataset_manager - INFO - inputs.json file generated in 6.05 seconds
+2026-04-26 19:28:40.580 - dataset_manager - INFO - Dataset client initialized and freed 269681 conversations from memory
+2026-04-26 19:28:40.581 - dataset_manager - INFO - Dataset configured in 76.78 seconds
+2026-04-26 19:28:40.582 - system_controller - INFO - All services configured in 78.95 seconds
+2026-04-26 19:28:40.583 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-04-26 19:28:40.585 - server_metrics_manager - INFO - Server Metrics: Started 1 collector(s) successfully
+2026-04-26 19:28:40.586 - system_controller - INFO - All services started profiling successfully
+2026-04-26 19:28:40.587 - system_controller - INFO - AIPerf System is PROFILING
+2026-04-26 19:28:40.588 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 19:28:40.588 - PhaseRunner - NOTICE - Phase warmup started | target: 60.0s duration
+2026-04-26 19:28:40.589 - PhaseRunner - INFO - Waiting for event 'warmup phase sending' with timeout of 59.999684666s
+2026-04-26 19:28:40.589 - records_manager - INFO - Credit phase start: warmup
+2026-04-26 19:29:40.590 - PhaseRunner - INFO - Timeout of 59.999684666s elapsed for event 'warmup phase sending'
+2026-04-26 19:29:40.590 - PhaseRunner - NOTICE - Phase warmup sending complete | sent=37, completed=35, in_flight=2 | sessions: sent=37, completed=35 | timeout_triggered=True
+2026-04-26 19:29:40.591 - PhaseRunner - INFO - Waiting for event 'warmup phase credits returned' with timeout of infs
+2026-04-26 19:31:40.472 - PhaseRunner - NOTICE - Phase warmup complete | completed=37, cancelled=0, errors=0 | sessions: completed=37, cancelled=0 | elapsed=179.88s
+2026-04-26 19:31:40.475 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 19:31:40.476 - PhaseRunner - NOTICE - Phase profiling started | target: 600.0s duration
+2026-04-26 19:31:40.476 - PhaseRunner - INFO - Waiting for event 'profiling phase sending' with timeout of 599.999675917s
+2026-04-26 19:31:40.477 - records_manager - INFO - Credit phase start: profiling
+2026-04-26 19:41:40.480 - PhaseRunner - INFO - Timeout of 599.999675917s elapsed for event 'profiling phase sending'
+2026-04-26 19:41:40.483 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=298, completed=296, in_flight=2 | sessions: sent=298, completed=296 | timeout_triggered=True
+2026-04-26 19:41:40.484 - PhaseRunner - INFO - Waiting for event 'profiling phase credits returned' with timeout of 59.995870999999966s
+2026-04-26 19:41:40.484 - records_manager - INFO - Sent 298 requests. Waiting for all to complete...
+2026-04-26 19:42:40.482 - PhaseRunner - INFO - Timeout of 59.995870999999966s elapsed for event 'profiling phase credits returned'
+2026-04-26 19:42:40.484 - PhaseRunner - WARNING - Phase profiling timed out, cancelling all credits. Stats: sent=298, completed=297, cancelled=0, in_flight=1
+2026-04-26 19:42:40.485 - StickyCreditRouter_4af24823 - INFO - Sent cancellation requests for 1 in-flight credits across 1 workers
+2026-04-26 19:42:40.486 - PhaseRunner - INFO - Waiting for all cancelled credits to be returned for phase profiling. Need 1 more credits.
+2026-04-26 19:42:40.488 - PhaseRunner - INFO - All cancelled credits returned for phase profiling
+2026-04-26 19:42:40.489 - PhaseRunner - NOTICE - Phase profiling complete | completed=297, cancelled=1, errors=0 | sessions: completed=297, cancelled=1 | elapsed=660.01s | grace_period_timeout=True
+2026-04-26 19:42:40.490 - PhaseOrchestrator_f0118039 - NOTICE - All credits completed
+2026-04-26 19:42:40.492 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-04-26 19:42:40.491 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1777224700476240000, sent_end_ns=1777225300483856000, requests_end_ns=1777225360488918000, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=297, final_requests_cancelled=1, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=True, was_cancelled=False, records_end_ns=None, success_records=297, error_records=0)
+2026-04-26 19:42:40.495 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 297 of 297 records processed)...
+2026-04-26 19:42:40.496 - records_manager - INFO - Processed 297 valid requests and 0 errors (297 total).
+2026-04-26 19:42:40.497 - records_manager - INFO - Received all records, processing now...
+2026-04-26 19:42:40.498 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-04-26 19:42:40.499 - server_metrics_manager - INFO - Server Metrics: Profiling complete, capturing final metrics...
+2026-04-26 19:42:40.502 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-04-26 19:42:40.501 - gpu_telemetry_manager - INFO - GPU Telemetry: Profiling complete, capturing final metrics...
+2026-04-26 19:42:42.490 - records_manager - INFO - Processing records results...
+2026-04-26 19:42:42.515 - TimesliceMetricResultsProcessor_0727be1c - INFO - Summarizing timeslice metric results...
+2026-04-26 19:42:42.540 - TimesliceMetricResultsProcessor_0727be1c - INFO - Summarized 11 timeslice metric results
+2026-04-26 19:42:42.543 - system_controller - INFO - Waiting for telemetry results...
+2026-04-26 19:42:42.544 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 19:42:42.544 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 19:42:42.554 - records_manager - INFO - _finalize_and_process_results completed
+2026-04-26 19:42:42.556 - system_controller - INFO - All results received, initiating shutdown
+2026-04-26 19:42:45.064 - MultiProcessServiceManager_1100180c - WARNING - Service dataset_manager process (pid: 2153) did not terminate gracefully, killing
+2026-04-26 19:42:45.167 - ExporterManager - INFO - Exporting all records
+2026-04-26 19:42:45.213 - ExporterManager - INFO - Exporting console data

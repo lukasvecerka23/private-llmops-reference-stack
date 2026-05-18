@@ -1,6 +1,190 @@
 general_settings:
   store_model_in_db: true
+  store_prompts_in_spend_logs: true
 
 litellm_settings:
-  callbacks: ["prometheus"]
+  require_auth_for_metrics_endpoint: false
+  callbacks:
+    - prometheus
 
+  # Response cache. Local mode keeps an in-memory dict inside this LiteLLM
+  # process — fastest lookup, zero setup, but the cache is per-pod and lost
+  # on restart. Fine for single-instance dev/test.
+  #
+  # For production / multi-instance deployments, switch to Redis: the cache
+  # is shared across all LiteLLM pods (so hit rate doesn't divide by replica
+  # count), survives rolling restarts up to the TTL, and Redis handles
+  # eviction. The Redis container in docker-compose.yml already exists
+  # (currently used by Langfuse, password "redis") — just uncomment the
+  # block below and remove the local one.
+  # Disabled for benchmarking — cache hits don't reflect real serving cost,
+  # and the sweep uses --random-seed 42 which would re-draw the same prompts
+  # and serve stale outputs across test runs.
+  cache: false
+  # cache_params:
+  #   type: local
+  #   ttl: 600
+  #   supported_call_types: ["acompletion", "completion", "embedding", "aembedding"]
+  # cache_params:
+  #   type: redis
+  #   host: redis
+  #   port: 6379
+  #   password: redis
+  #   namespace: "litellm.cache"  # keeps keys separate from Langfuse
+  #   ttl: 600
+  #   supported_call_types: ["acompletion", "completion", "embedding", "aembedding"]
+
+  # Operational metrics only — per-key / per-user / per-team analytics live in
+  # the LiteLLM UI (backed by Postgres), not in Prometheus. Labels like
+  # api_key_alias, hashed_api_key, end_user, team, client_ip, user_agent are
+  # high-cardinality and would explode histogram bucket counts.
+  prometheus_metrics_config:
+    - group: gateway-requests
+      metrics:
+        - litellm_proxy_total_requests_metric
+      include_labels:
+        - requested_model
+        - model_id
+        - route
+        - status_code
+    - group: gateway-failures
+      metrics:
+        - litellm_proxy_failed_requests_metric
+      include_labels:
+        - requested_model
+        - model_id
+        - route
+        - exception_class
+        - exception_status
+    - group: gateway-latency
+      metrics:
+        - litellm_request_total_latency_metric
+        - litellm_llm_api_latency_metric
+        - litellm_llm_api_time_to_first_token_metric
+      include_labels:
+        - requested_model
+        - model
+        - model_id
+    - group: gateway-overhead
+      metrics:
+        - litellm_overhead_latency_metric
+      include_labels:
+        - litellm_model_name
+        - model_group
+        - api_provider
+        - api_base
+        - model_id
+    - group: deployment-state
+      metrics:
+        - litellm_deployment_state
+      include_labels:
+        - litellm_model_name
+        - api_provider
+        - api_base
+        - model_id
+    - group: deployment-traffic
+      metrics:
+        - litellm_deployment_success_responses
+        - litellm_deployment_total_requests
+      include_labels:
+        - requested_model
+        - litellm_model_name
+        - api_provider
+        - api_base
+        - model_id
+    - group: deployment-failures
+      metrics:
+        - litellm_deployment_failure_responses
+      include_labels:
+        - requested_model
+        - litellm_model_name
+        - api_provider
+        - api_base
+        - model_id
+        - exception_class
+        - exception_status
+    - group: deployment-fallbacks
+      metrics:
+        - litellm_deployment_successful_fallbacks
+        - litellm_deployment_failed_fallbacks
+      include_labels:
+        - requested_model
+        - fallback_model
+        - model_id
+        - exception_class
+        - exception_status
+    - group: rate-limits
+      metrics:
+        - litellm_remaining_requests_metric
+        - litellm_remaining_tokens_metric
+      include_labels:
+        - litellm_model_name
+        - model_group
+        - api_provider
+        - api_base
+        - model_id
+    - group: tokens
+      metrics:
+        - litellm_input_tokens_metric
+        - litellm_output_tokens_metric
+        - litellm_total_tokens_metric
+      include_labels:
+        - requested_model
+        - model
+        - model_id
+    - group: cache
+      metrics:
+        - litellm_cache_hits_metric
+        - litellm_cache_misses_metric
+        - litellm_cached_tokens_metric
+      include_labels:
+        - model
+        - model_id
+    # Guardrail metrics use hardcoded custom labels (guardrail_name, status,
+    # error_type, hook_type) which aren't part of the standard label filter
+    # system — leaving include_labels unset preserves them.
+    - group: guardrails
+      metrics:
+        - litellm_guardrail_latency_seconds
+        - litellm_guardrail_errors_total
+        - litellm_guardrail_requests_total
+    - group: queue-time
+      metrics:
+        - litellm_request_queue_time_seconds
+      include_labels:
+        - requested_model
+        - model
+        - model_id
+    - group: per-token-latency
+      metrics:
+        - litellm_deployment_latency_per_output_token
+      include_labels:
+        - litellm_model_name
+        - api_provider
+        - api_base
+        - model_id
+    - group: cooldowns
+      metrics:
+        - litellm_deployment_cooled_down
+      include_labels:
+        - litellm_model_name
+        - api_provider
+        - api_base
+        - model_id
+        - exception_status
+
+# Content-filter guardrail used by the functional validation suite (FR-6).
+# Opt-in via the request body: `guardrails: ["pii-redactor"]`.
+# Emails are blocked with HTTP 400; benign requests pass through unchanged.
+guardrails:
+  - guardrail_name: "pii-redactor"
+    litellm_params:
+      guardrail: litellm_content_filter
+      mode: "pre_call"
+      patterns:
+        - pattern_type: "prebuilt"
+          pattern_name: "email"
+          action: "BLOCK"
+        - pattern_type: "prebuilt"
+          pattern_name: "us_ssn"
+          action: "BLOCK"

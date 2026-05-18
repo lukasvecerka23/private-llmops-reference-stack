@@ -1,1 +1,16 @@
 .venv/
+.env
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# IDE / tooling caches
+.playwright-mcp/
+.ipynb_checkpoints/
+
+# Per-run artifacts (the canonical run is kept under results/final/)
+functional_validation/results/2*/

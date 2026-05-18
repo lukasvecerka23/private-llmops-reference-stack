@@ -1,0 +1,54 @@
+{
+  "requirement_id": "FR-8",
+  "requirement_description": "Applications can store, retrieve, update, and version prompts via the Langfuse SDK.",
+  "script_name": "fr_prompt_management.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Version 1 stored and retrievable",
+      "expected": "content=v1-content-92a06d56",
+      "actual": "v1-content-92a06d56",
+      "passed": true
+    },
+    {
+      "description": "Version 2 stored and retrievable",
+      "expected": "content=v2-content-92a06d56",
+      "actual": "v2-content-92a06d56",
+      "passed": true
+    },
+    {
+      "description": "Label 'staging' resolves to version 1",
+      "expected": "content=v1-content-92a06d56, version=1",
+      "actual": "content=v1-content-92a06d56, version=1",
+      "passed": true
+    },
+    {
+      "description": "Label 'production' resolves to version 2",
+      "expected": "content=v2-content-92a06d56, version=2",
+      "actual": "content=v2-content-92a06d56, version=2",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "prompt_name": "fr-validation-prompt-92a06d56",
+    "v1": {
+      "version": 1,
+      "content": "v1-content-92a06d56"
+    },
+    "v2": {
+      "version": 2,
+      "content": "v2-content-92a06d56"
+    },
+    "staging": {
+      "version": 1,
+      "content": "v1-content-92a06d56"
+    },
+    "production": {
+      "version": 2,
+      "content": "v2-content-92a06d56"
+    }
+  },
+  "timestamp": "2026-04-25T15:46:22.494554+00:00",
+  "duration_seconds": 0.07901,
+  "error": null
+}

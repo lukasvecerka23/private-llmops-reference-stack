@@ -1,0 +1,92 @@
+{
+  "requirement_id": "FR-3",
+  "requirement_description": "The gateway enforces configured budget limits at runtime.",
+  "script_name": "fr_budget_enforcement.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "At least one request succeeded while under budget",
+      "expected": "\u2265 1 HTTP 200",
+      "actual": "8 HTTP 200",
+      "passed": true
+    },
+    {
+      "description": "A subsequent request is rejected with a budget-related error",
+      "expected": "rejection containing 'budget' (status 400/429)",
+      "actual": "rejected=True status=400 msg=Error code: 400 - {'error': {'message': 'Budget has been exceeded! Current cost: 0.00509600000000000",
+      "passed": true
+    },
+    {
+      "description": "Reported spend reached the configured budget",
+      "expected": "observed spend \u2265 0.005",
+      "actual": "final_spend=0.003822 rejection_cost=0.005096",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "iterations": [
+      {
+        "i": 0,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 1,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 2,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 3,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 4,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 5,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.0
+      },
+      {
+        "i": 6,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.003822
+      },
+      {
+        "i": 7,
+        "status": 200,
+        "tokens": 157,
+        "spend_after": 0.003822
+      },
+      {
+        "i": 8,
+        "status": 400,
+        "error": "Error code: 400 - {'error': {'message': 'Budget has been exceeded! Current cost: 0.005096000000000001, Max budget: 0.005', 'type': 'budget_exceeded', 'param': None, 'code': '400'}}"
+      }
+    ],
+    "successes": 8,
+    "rejected": true,
+    "rejection_status": 400,
+    "rejection_message": "Error code: 400 - {'error': {'message': 'Budget has been exceeded! Current cost: 0.005096000000000001, Max budget: 0.005', 'type': 'budget_exceeded', 'param': None, 'code': '400'}}",
+    "final_spend": 0.003822,
+    "rejection_cost": 0.005096000000000001
+  },
+  "timestamp": "2026-04-25T15:45:33.905740+00:00",
+  "duration_seconds": 16.911154,
+  "error": null
+}

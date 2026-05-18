@@ -1,0 +1,69 @@
+{
+  "requirement_id": "FR-10",
+  "requirement_description": "Applications can create evaluation runs over datasets, attach scores, and query aggregated results.",
+  "script_name": "fr_evaluations.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Task executed for every dataset item",
+      "expected": "3 task invocations",
+      "actual": "3 invocations",
+      "passed": true
+    },
+    {
+      "description": "Each item received an evaluator score",
+      "expected": "3 scores",
+      "actual": "3 scores",
+      "passed": true
+    },
+    {
+      "description": "Aggregate score is computable from item scores",
+      "expected": "0.0 \u2264 aggregate \u2264 1.0",
+      "actual": "aggregate=1.0",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "dataset_name": "fr-validation-eval-b20780b7",
+    "run_name": "fr-validation-run-b20780b7",
+    "task_calls": [
+      {
+        "item_input": {
+          "question": "Capital of France? Reply with just the city name."
+        },
+        "output": "Paris"
+      },
+      {
+        "item_input": {
+          "question": "Sort 3,1,2 in ascending order. Reply with just the digits and commas, no spaces."
+        },
+        "output": "1,2,3"
+      },
+      {
+        "item_input": {
+          "question": "What is 2+2? Reply with just the digit."
+        },
+        "output": "4"
+      }
+    ],
+    "scores": [
+      {
+        "value": 1.0,
+        "expected": "Paris"
+      },
+      {
+        "value": 1.0,
+        "expected": "1,2,3"
+      },
+      {
+        "value": 1.0,
+        "expected": "4"
+      }
+    ],
+    "aggregate_score": 1.0,
+    "result_summary": "Individual Results: Hidden (3 items)\n\ud83d\udca1 Set include_item_results=True to view them\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\ud83e\uddea Experiment: fr-validation-run-b20780b7\n\ud83d\udccb Run name: fr-validation-run-b20780b7 - 2026-04-25T15:46:21.289379Z - FR-10 evaluation marker=b20780b7\n3 items\nEvaluations:\n  \u2022 accuracy\n\nAverage Scores:\n  \u2022 accuracy: 1.000\n\n\ud83d\udd17 Dataset Run:\n   http://localhost:3000/project/my-project/datasets/cmoeihwob0048qh0766unxxiw/runs/46253e09-5394-485b-abe4-9787e3454c05"
+  },
+  "timestamp": "2026-04-25T15:46:21.205130+00:00",
+  "duration_seconds": 1.081215,
+  "error": null
+}

@@ -1,0 +1,44 @@
+{
+  "requirement_id": "FR-6",
+  "requirement_description": "Configured guardrails block or modify content matching their rules.",
+  "script_name": "fr_guardrails.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Guardrail 'pii-redactor' is registered with the gateway",
+      "expected": "present in /guardrails/list",
+      "actual": "loaded=['pii-redactor']",
+      "passed": true
+    },
+    {
+      "description": "Benign prompt (no guardrail opt-in) succeeds",
+      "expected": "HTTP 200 with non-empty content",
+      "actual": "ok=True sample=4",
+      "passed": true
+    },
+    {
+      "description": "Prompt containing email is blocked when guardrail is opted in",
+      "expected": "HTTP 400/403 / blocked=true",
+      "actual": "blocked=True status=403 excerpt=Error code: 403 - {'error': {'message': \"{'error': 'Content blocked: email pattern detected', 'pattern': 'email'}\", 'typ",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "guardrails_loaded": [
+      "pii-redactor"
+    ],
+    "benign_request": {
+      "ok": true,
+      "id": "chatcmpl-ed6e92ff-b268-4111-bd34-32744d465155",
+      "content_sample": "4"
+    },
+    "triggered_request": {
+      "blocked": true,
+      "status": 403,
+      "error_excerpt": "Error code: 403 - {'error': {'message': \"{'error': 'Content blocked: email pattern detected', 'pattern': 'email'}\", 'type': 'None', 'param': 'None', 'code': '403'}}"
+    }
+  },
+  "timestamp": "2026-04-25T15:46:15.551558+00:00",
+  "duration_seconds": 0.135857,
+  "error": null
+}

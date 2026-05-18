@@ -1,0 +1,245 @@
+2026-04-26 14:49:32.428 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-26 14:49:33.028 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-26 14:49:33.037 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-26 14:49:33.051 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-26 14:49:33.052 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-26 14:49:33.079 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-26 14:49:33.080 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-26 14:49:33.093 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-26 14:49:33.093 - system_controller - INFO - Configuring all services to start profiling
+2026-04-26 14:49:33.094 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-26 14:49:33.094 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-26 14:49:33.111 - server_metrics_manager - INFO - Server Metrics: Capturing baseline metrics...
+2026-04-26 14:49:33.138 - system_controller - INFO - Server metrics enabled - 1/1 endpoint(s) reachable.
+2026-04-26 14:49:33.157 - gpu_telemetry_manager - INFO - GPU Telemetry: Capturing baseline metrics...
+2026-04-26 14:49:33.240 - system_controller - INFO - GPU telemetry enabled - 1/1 endpoint(s) reachable
+2026-04-26 14:49:33.580 - system_controller - INFO - Registered Record Processor (id: 'record_processor_dff0723e')
+2026-04-26 14:49:33.580 - system_controller - INFO - Registered Worker (id: 'worker_da1d70c9')
+2026-04-26 14:49:33.603 - system_controller - INFO - Registered Worker (id: 'worker_bce36f3c')
+2026-04-26 14:49:33.603 - system_controller - INFO - Registered Worker (id: 'worker_325fe043')
+2026-04-26 14:49:33.603 - system_controller - INFO - Registered Worker (id: 'worker_7ea67d28')
+2026-04-26 14:49:33.607 - system_controller - INFO - Registered Worker (id: 'worker_8a771591')
+2026-04-26 14:49:34.166 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 14:49:34.294 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:49:34.295 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 14:49:34.308 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/config.json "HTTP/1.1 200 OK"
+2026-04-26 14:49:34.436 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:49:34.450 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:49:34.574 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 14:49:34.592 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 14:49:34.718 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 14:49:34.849 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 14:49:35.165 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 14:49:35.168 - dataset_manager - INFO - Tokenizer(s) configured in 2.07 seconds
+2026-04-26 14:49:35.168 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-26 14:50:36.735 - MemoryMapDatasetBackingStore_cabc5c2b - INFO - Memory-mapped backing store initialized (streaming to /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_a1744373-4fb7-426b-bbe9-b578b0a997c2/dataset.dat)
+2026-04-26 14:50:47.330 - MemoryMapDatasetBackingStore_cabc5c2b - INFO - Data file finalized: 269681 conversations, 2,480.73 MB
+2026-04-26 14:50:47.332 - MemoryMapDatasetBackingStore_cabc5c2b - INFO - Index file created: /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_a1744373-4fb7-426b-bbe9-b578b0a997c2/index.dat
+2026-04-26 14:50:47.336 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_a1744373-4fb7-426b-bbe9-b578b0a997c2/dataset.dat') index_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_a1744373-4fb7-426b-bbe9-b578b0a997c2/index.dat') conversation_count=269681 total_size_bytes=2601230922 compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0
+2026-04-26 14:50:47.689 - dataset_manager - INFO - sampling strategy: shuffle, unique conversations: 269681, unique turn count: 269681
+2026-04-26 14:50:47.827 - dataset_manager - INFO - Generating inputs.json file at /Users/lukasvecerka/Work/Personal/llmops-platform/benchmarking/results/conc_5/inputs.json
+2026-04-26 14:50:48.515 - PhaseOrchestrator_0fd6d062 - INFO - Initialized 2 phase(s): ['Warmup', 'Profiling']
+2026-04-26 14:50:55.265 - dataset_manager - INFO - inputs.json file generated in 7.44 seconds
+2026-04-26 14:50:57.251 - dataset_manager - INFO - Dataset client initialized and freed 269681 conversations from memory
+2026-04-26 14:50:57.252 - dataset_manager - INFO - Dataset configured in 82.08 seconds
+2026-04-26 14:50:57.253 - system_controller - INFO - All services configured in 84.16 seconds
+2026-04-26 14:50:57.254 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-04-26 14:50:57.256 - server_metrics_manager - INFO - Server Metrics: Started 1 collector(s) successfully
+2026-04-26 14:50:57.258 - system_controller - INFO - All services started profiling successfully
+2026-04-26 14:50:57.259 - system_controller - INFO - AIPerf System is PROFILING
+2026-04-26 14:50:57.259 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 14:50:57.260 - PhaseRunner - NOTICE - Phase warmup started | target: 60.0s duration
+2026-04-26 14:50:57.260 - PhaseRunner - INFO - Waiting for event 'warmup phase sending' with timeout of 59.999629125s
+2026-04-26 14:50:57.261 - records_manager - INFO - Credit phase start: warmup
+2026-04-26 14:51:57.260 - PhaseRunner - INFO - Timeout of 59.999629125s elapsed for event 'warmup phase sending'
+2026-04-26 14:51:57.260 - PhaseRunner - NOTICE - Phase warmup sending complete | sent=70, completed=65, in_flight=5 | sessions: sent=70, completed=65 | timeout_triggered=True
+2026-04-26 14:51:57.261 - PhaseRunner - INFO - Waiting for event 'warmup phase credits returned' with timeout of infs
+2026-04-26 14:54:13.243 - PhaseRunner - NOTICE - Phase warmup complete | completed=70, cancelled=0, errors=0 | sessions: completed=70, cancelled=0 | elapsed=195.98s
+2026-04-26 14:54:13.244 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 14:54:13.244 - PhaseRunner - NOTICE - Phase profiling started | target: 600.0s duration
+2026-04-26 14:54:13.245 - PhaseRunner - INFO - Waiting for event 'profiling phase sending' with timeout of 599.999776917s
+2026-04-26 14:54:13.245 - records_manager - INFO - Credit phase start: profiling
+2026-04-26 15:04:13.246 - PhaseRunner - INFO - Timeout of 599.999776917s elapsed for event 'profiling phase sending'
+2026-04-26 15:04:13.248 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=586, completed=581, in_flight=5 | sessions: sent=586, completed=581 | timeout_triggered=True
+2026-04-26 15:04:13.249 - PhaseRunner - INFO - Waiting for event 'profiling phase credits returned' with timeout of 59.995710749999944s
+2026-04-26 15:04:13.249 - records_manager - INFO - Sent 586 requests. Waiting for all to complete...
+2026-04-26 15:04:38.844 - PhaseRunner - NOTICE - Phase profiling complete | completed=586, cancelled=0, errors=0 | sessions: completed=586, cancelled=0 | elapsed=625.60s
+2026-04-26 15:04:38.845 - PhaseOrchestrator_0fd6d062 - NOTICE - All credits completed
+2026-04-26 15:04:38.846 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-04-26 15:04:38.845 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1777208053244783000, sent_end_ns=1777208653248940000, requests_end_ns=1777208678844323000, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=586, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=585, error_records=0)
+2026-04-26 15:04:38.846 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 585 of 586 records processed)...
+2026-04-26 15:04:38.847 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-04-26 15:04:38.880 - records_manager - INFO - Processed 586 valid requests and 0 errors (586 total).
+2026-04-26 15:04:38.880 - records_manager - INFO - Received all records, processing now...
+2026-04-26 15:04:38.881 - server_metrics_manager - INFO - Server Metrics: Profiling complete, capturing final metrics...
+2026-04-26 15:04:38.881 - gpu_telemetry_manager - INFO - GPU Telemetry: Profiling complete, capturing final metrics...
+2026-04-26 15:04:38.882 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-04-26 15:04:40.847 - records_manager - INFO - Processing records results...
+2026-04-26 15:04:40.871 - TimesliceMetricResultsProcessor_1d02b7c7 - INFO - Summarizing timeslice metric results...
+2026-04-26 15:04:40.888 - TimesliceMetricResultsProcessor_1d02b7c7 - INFO - Summarized 11 timeslice metric results
+2026-04-26 15:04:40.890 - aiperf.server_metrics.export_stats - WARNING - Detected 1 counter reset(s) in counter metric with labels {'generation': '0'}. This typically indicates server restart(s) during profiling. Statistics may be inaccurate. Raw delta: 152259.00
+2026-04-26 15:04:40.890 - system_controller - INFO - Waiting for telemetry results...
+2026-04-26 15:04:40.891 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 15:04:40.891 - aiperf.server_metrics.export_stats - WARNING - Detected 1 counter reset(s) in counter metric with labels {'generation': '0'}. This typically indicates server restart(s) during profiling. Statistics may be inaccurate. Raw delta: 1706.00
+2026-04-26 15:04:40.891 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 15:04:40.892 - aiperf.server_metrics.export_stats - WARNING - Detected 6 counter reset(s) in counter metric. This typically indicates server restart(s) during profiling. Statistics may be inaccurate. Raw delta: 114.15
+2026-04-26 15:04:40.919 - records_manager - INFO - _finalize_and_process_results completed
+2026-04-26 15:04:40.923 - system_controller - INFO - All results received, initiating shutdown
+2026-04-26 15:04:43.433 - MultiProcessServiceManager_c32d20fe - WARNING - Service dataset_manager process (pid: 91720) did not terminate gracefully, killing
+2026-04-26 15:04:43.539 - ExporterManager - INFO - Exporting all records
+2026-04-26 15:04:43.589 - ExporterManager - INFO - Exporting console data
+2026-04-26 19:43:45.706 - aiperf.cli_runner - INFO - Starting AIPerf System
+2026-04-26 19:43:46.291 - system_controller - INFO - Registered Worker Manager (id: 'worker_manager')
+2026-04-26 19:43:46.307 - system_controller - INFO - Registered Dataset Manager (id: 'dataset_manager')
+2026-04-26 19:43:46.322 - system_controller - INFO - Registered Gpu Telemetry Manager (id: 'gpu_telemetry_manager')
+2026-04-26 19:43:46.322 - system_controller - INFO - Registered Server Metrics Manager (id: 'server_metrics_manager')
+2026-04-26 19:43:46.346 - system_controller - INFO - Registered Timing Manager (id: 'timing_manager')
+2026-04-26 19:43:46.347 - system_controller - INFO - Registered Records Manager (id: 'records_manager')
+2026-04-26 19:43:46.366 - system_controller - INFO - AIPerf System is CONFIGURING
+2026-04-26 19:43:46.367 - system_controller - INFO - Configuring all services to start profiling
+2026-04-26 19:43:46.368 - timing_manager - INFO - Waiting for dataset to be configured before configuring timing
+2026-04-26 19:43:46.368 - dataset_manager - INFO - Configuring tokenizer(s) for dataset manager
+2026-04-26 19:43:46.375 - server_metrics_manager - INFO - Server Metrics: Capturing baseline metrics...
+2026-04-26 19:43:46.385 - system_controller - INFO - Server metrics enabled - 1/1 endpoint(s) reachable.
+2026-04-26 19:43:46.486 - gpu_telemetry_manager - INFO - GPU Telemetry: Capturing baseline metrics...
+2026-04-26 19:43:46.570 - system_controller - INFO - GPU telemetry enabled - 1/1 endpoint(s) reachable
+2026-04-26 19:43:46.835 - system_controller - INFO - Registered Record Processor (id: 'record_processor_eeada1c0')
+2026-04-26 19:43:46.838 - system_controller - INFO - Registered Worker (id: 'worker_6603610d')
+2026-04-26 19:43:46.863 - system_controller - INFO - Registered Worker (id: 'worker_32e9c98e')
+2026-04-26 19:43:46.863 - system_controller - INFO - Registered Worker (id: 'worker_d8178a74')
+2026-04-26 19:43:46.863 - system_controller - INFO - Registered Worker (id: 'worker_74470388')
+2026-04-26 19:43:46.869 - system_controller - INFO - Registered Worker (id: 'worker_de7a5ddb')
+2026-04-26 19:43:47.593 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 19:43:47.723 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:43:47.739 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/config.json "HTTP/1.1 200 OK"
+2026-04-26 19:43:47.900 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:43:47.901 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-26 19:43:47.916 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 19:43:48.054 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-26 19:43:48.069 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MiniMaxAI/MiniMax-M2.5/f710177d938eff80b684d42c5aa84b382612f21f/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-26 19:43:48.273 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-26 19:43:48.514 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-26 19:43:48.818 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/MiniMaxAI/MiniMax-M2.5 "HTTP/1.1 200 OK"
+2026-04-26 19:43:48.823 - dataset_manager - INFO - Tokenizer(s) configured in 2.45 seconds
+2026-04-26 19:43:48.824 - dataset_manager - INFO - Configuring dataset for dataset_manager
+2026-04-26 19:44:46.001 - MemoryMapDatasetBackingStore_833d677c - INFO - Memory-mapped backing store initialized (streaming to /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_0f437f0e-e232-4241-ba2e-386d897073f0/dataset.dat)
+2026-04-26 19:44:56.329 - MemoryMapDatasetBackingStore_833d677c - INFO - Data file finalized: 269681 conversations, 2,480.73 MB
+2026-04-26 19:44:56.331 - MemoryMapDatasetBackingStore_833d677c - INFO - Index file created: /var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_0f437f0e-e232-4241-ba2e-386d897073f0/index.dat
+2026-04-26 19:44:56.334 - dataset_manager - INFO - Backing store finalized: client_type=DatasetClientStoreType.MEMORY_MAP data_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_0f437f0e-e232-4241-ba2e-386d897073f0/dataset.dat') index_file_path=PosixPath('/var/folders/np/5kyz9gh50vl5vxxrzzs0242h0000gn/T/aiperf_mmap_0f437f0e-e232-4241-ba2e-386d897073f0/index.dat') conversation_count=269681 total_size_bytes=2601230922 compressed_data_file_path=None compressed_index_file_path=None compressed_size_bytes=0
+2026-04-26 19:44:56.682 - dataset_manager - INFO - sampling strategy: shuffle, unique conversations: 269681, unique turn count: 269681
+2026-04-26 19:44:56.821 - dataset_manager - INFO - Generating inputs.json file at /Users/lukasvecerka/Work/Personal/llmops-platform/benchmarking/results/conc_5/inputs.json
+2026-04-26 19:44:57.466 - PhaseOrchestrator_5b5b87dc - INFO - Initialized 2 phase(s): ['Warmup', 'Profiling']
+2026-04-26 19:45:03.332 - dataset_manager - INFO - inputs.json file generated in 6.51 seconds
+2026-04-26 19:45:05.159 - dataset_manager - INFO - Dataset client initialized and freed 269681 conversations from memory
+2026-04-26 19:45:05.159 - dataset_manager - INFO - Dataset configured in 76.34 seconds
+2026-04-26 19:45:05.160 - system_controller - INFO - All services configured in 78.80 seconds
+2026-04-26 19:45:05.161 - system_controller - INFO - AIPerf System is CONFIGURED
+2026-04-26 19:45:05.164 - server_metrics_manager - INFO - Server Metrics: Started 1 collector(s) successfully
+2026-04-26 19:45:05.166 - system_controller - INFO - All services started profiling successfully
+2026-04-26 19:45:05.166 - system_controller - INFO - AIPerf System is PROFILING
+2026-04-26 19:45:05.166 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 19:45:05.167 - PhaseRunner - NOTICE - Phase warmup started | target: 60.0s duration
+2026-04-26 19:45:05.167 - PhaseRunner - INFO - Waiting for event 'warmup phase sending' with timeout of 59.999653417s
+2026-04-26 19:45:05.168 - records_manager - INFO - Credit phase start: warmup
+2026-04-26 19:45:08.562 - worker_d8178a74 - ERROR - Error processing credit: ValueError('Unsupported OpenAI object type: None')
+Traceback (most recent call last):
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/workers/worker.py", line 486, in _process_credit
+    resp_turn := await self._process_response(record)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/workers/worker.py", line 638, in _process_response
+    resp = self.inference_client.endpoint.extract_response_data(record)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/base_endpoint.py", line 73, in extract_response_data
+    if (parsed := self.parse_response(response))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 204, in parse_response
+    data = self.extract_chat_response_data(json_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 233, in extract_chat_response_data
+    raise ValueError(f"Unsupported OpenAI object type: {object_type!r}")
+ValueError: Unsupported OpenAI object type: None
+2026-04-26 19:45:08.607 - InferenceResultParser_32d6e4a6 - ERROR - Error processing valid record: Unsupported OpenAI object type: None
+Traceback (most recent call last):
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/records/inference_result_parser.py", line 148, in parse_request_record
+    record = await self.process_valid_record(request_record)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/records/inference_result_parser.py", line 206, in process_valid_record
+    resp = self.endpoint.extract_response_data(request_record)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/base_endpoint.py", line 73, in extract_response_data
+    if (parsed := self.parse_response(response))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 204, in parse_response
+    data = self.extract_chat_response_data(json_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 233, in extract_chat_response_data
+    raise ValueError(f"Unsupported OpenAI object type: {object_type!r}")
+ValueError: Unsupported OpenAI object type: None
+2026-04-26 19:46:05.168 - PhaseRunner - INFO - Timeout of 59.999653417s elapsed for event 'warmup phase sending'
+2026-04-26 19:46:05.169 - PhaseRunner - NOTICE - Phase warmup sending complete | sent=70, completed=65, in_flight=5 | sessions: sent=70, completed=65 | timeout_triggered=True
+2026-04-26 19:46:05.169 - PhaseRunner - INFO - Waiting for event 'warmup phase credits returned' with timeout of infs
+2026-04-26 19:48:20.830 - PhaseRunner - NOTICE - Phase warmup complete | completed=70, cancelled=0, errors=0 | sessions: completed=70, cancelled=0 | elapsed=195.66s
+2026-04-26 19:48:20.831 - RateTiming - INFO - Creating interval generator: pattern=concurrency_burst, rate=None, smoothness=None
+2026-04-26 19:48:20.831 - PhaseRunner - NOTICE - Phase profiling started | target: 600.0s duration
+2026-04-26 19:48:20.831 - PhaseRunner - INFO - Waiting for event 'profiling phase sending' with timeout of 599.999699542s
+2026-04-26 19:48:20.832 - records_manager - INFO - Credit phase start: profiling
+2026-04-26 19:56:49.062 - worker_de7a5ddb - ERROR - Error processing credit: ValueError('Unsupported OpenAI object type: None')
+Traceback (most recent call last):
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/workers/worker.py", line 486, in _process_credit
+    resp_turn := await self._process_response(record)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/workers/worker.py", line 638, in _process_response
+    resp = self.inference_client.endpoint.extract_response_data(record)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/base_endpoint.py", line 73, in extract_response_data
+    if (parsed := self.parse_response(response))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 204, in parse_response
+    data = self.extract_chat_response_data(json_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 233, in extract_chat_response_data
+    raise ValueError(f"Unsupported OpenAI object type: {object_type!r}")
+ValueError: Unsupported OpenAI object type: None
+2026-04-26 19:56:49.108 - InferenceResultParser_32d6e4a6 - ERROR - Error processing valid record: Unsupported OpenAI object type: None
+Traceback (most recent call last):
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/records/inference_result_parser.py", line 148, in parse_request_record
+    record = await self.process_valid_record(request_record)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/records/inference_result_parser.py", line 206, in process_valid_record
+    resp = self.endpoint.extract_response_data(request_record)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/base_endpoint.py", line 73, in extract_response_data
+    if (parsed := self.parse_response(response))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 204, in parse_response
+    data = self.extract_chat_response_data(json_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lukasvecerka/.local/share/uv/tools/aiperf/lib/python3.12/site-packages/aiperf/endpoints/openai_chat.py", line 233, in extract_chat_response_data
+    raise ValueError(f"Unsupported OpenAI object type: {object_type!r}")
+ValueError: Unsupported OpenAI object type: None
+2026-04-26 19:58:20.836 - PhaseRunner - INFO - Timeout of 599.999699542s elapsed for event 'profiling phase sending'
+2026-04-26 19:58:20.838 - PhaseRunner - NOTICE - Phase profiling sending complete | sent=587, completed=582, in_flight=5 | sessions: sent=587, completed=582 | timeout_triggered=True
+2026-04-26 19:58:20.839 - PhaseRunner - INFO - Waiting for event 'profiling phase credits returned' with timeout of 59.995473584000024s
+2026-04-26 19:58:20.839 - records_manager - INFO - Sent 587 requests. Waiting for all to complete...
+2026-04-26 19:58:44.282 - PhaseRunner - NOTICE - Phase profiling complete | completed=587, cancelled=0, errors=0 | sessions: completed=587, cancelled=0 | elapsed=623.45s
+2026-04-26 19:58:44.283 - PhaseOrchestrator_5b5b87dc - NOTICE - All credits completed
+2026-04-26 19:58:44.283 - system_controller - INFO - Received credits complete from 'timing_manager'
+2026-04-26 19:58:44.283 - records_manager - INFO - Received CREDIT_PHASE_COMPLETE message, Phase complete: PhaseRecordsStats(phase=CreditPhase.PROFILING, start_ns=1777225700831545000, sent_end_ns=1777226300838952000, requests_end_ns=1777226324282658000, total_expected_requests=None, expected_duration_sec=None, expected_num_sessions=None, expected_grace_period_sec=None, final_requests_sent=None, final_requests_completed=587, final_requests_cancelled=0, final_request_errors=0, final_sent_sessions=None, final_completed_sessions=None, final_cancelled_sessions=None, timeout_triggered=True, grace_period_timeout_triggered=False, was_cancelled=False, records_end_ns=None, success_records=585, error_records=1)
+2026-04-26 19:58:44.284 - records_manager - NOTICE - All requests have completed, please wait for the results to be processed (currently 586 of 587 records processed)...
+2026-04-26 19:58:44.285 - records_manager - INFO - All credits complete, please wait for the results to be processed...
+2026-04-26 19:58:44.311 - records_manager - INFO - Processed 586 valid requests and 1 errors (587 total).
+2026-04-26 19:58:44.311 - records_manager - INFO - Received all records, processing now...
+2026-04-26 19:58:44.312 - server_metrics_manager - INFO - Server Metrics: Profiling complete, capturing final metrics...
+2026-04-26 19:58:44.312 - gpu_telemetry_manager - INFO - GPU Telemetry: Profiling complete, capturing final metrics...
+2026-04-26 19:58:44.313 - records_manager - INFO - Waiting 2.0s for server metrics flush period...
+2026-04-26 19:58:46.283 - records_manager - INFO - Processing records results...
+2026-04-26 19:58:46.307 - TimesliceMetricResultsProcessor_af66280e - INFO - Summarizing timeslice metric results...
+2026-04-26 19:58:46.328 - TimesliceMetricResultsProcessor_af66280e - INFO - Summarized 11 timeslice metric results
+2026-04-26 19:58:46.332 - system_controller - INFO - Waiting for telemetry results...
+2026-04-26 19:58:46.332 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 19:58:46.332 - system_controller - INFO - Waiting for server metrics results...
+2026-04-26 19:58:46.342 - records_manager - INFO - _finalize_and_process_results completed
+2026-04-26 19:58:46.343 - system_controller - INFO - All results received, initiating shutdown
+2026-04-26 19:58:48.849 - MultiProcessServiceManager_48534a55 - WARNING - Service dataset_manager process (pid: 2889) did not terminate gracefully, killing
+2026-04-26 19:58:48.953 - ExporterManager - INFO - Exporting all records
+2026-04-26 19:58:48.993 - ExporterManager - INFO - Exporting console data

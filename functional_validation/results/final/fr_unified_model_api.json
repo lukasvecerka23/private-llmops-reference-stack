@@ -1,0 +1,44 @@
+{
+  "requirement_id": "FR-1",
+  "requirement_description": "Applications access local and cloud-hosted models through a unified interface, including switching between models within a single client session.",
+  "script_name": "fr_unified_model_api.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "cloud-openai response has valid OpenAI-compatible schema",
+      "expected": "non-empty content, id, model, usage.total_tokens > 0",
+      "actual": "id=chatcmpl-DYZUVosiUDwlLfh9ddqrh1TYn8n0U model=cloud-openai tokens=21",
+      "passed": true
+    },
+    {
+      "description": "cloud-anthropic response has valid OpenAI-compatible schema",
+      "expected": "non-empty content, id, model, usage.total_tokens > 0",
+      "actual": "id=chatcmpl-83a66d2c-8131-4b92-a996-dfcbe3e07e2b model=cloud-anthropic tokens=25",
+      "passed": true
+    },
+    {
+      "description": "Same client successfully called two distinct models (openai+anthropic)",
+      "expected": "non-empty completions for cloud-openai and cloud-anthropic",
+      "actual": "a=True b=True",
+      "passed": true
+    },
+    {
+      "description": "Each response identifies the requested model in its `model` field",
+      "expected": "resp_a.model contains 'cloud-openai'; resp_b.model contains 'cloud-anthropic'",
+      "actual": "resp_a.model='cloud-openai', resp_b.model='cloud-anthropic'",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "scenario": "openai+anthropic",
+    "model_a": "cloud-openai",
+    "model_b": "cloud-anthropic",
+    "model_a_returned": "cloud-openai",
+    "model_b_returned": "cloud-anthropic",
+    "sample_a": "OK",
+    "sample_b": "OK"
+  },
+  "timestamp": "2026-04-25T15:45:51.378909+00:00",
+  "duration_seconds": 1.459301,
+  "error": null
+}

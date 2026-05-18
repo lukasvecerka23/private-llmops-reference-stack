@@ -1,0 +1,107 @@
+{
+  "requirement_id": "FR-2",
+  "requirement_description": "The gateway enforces configured rate limits at runtime.",
+  "script_name": "fr_rate_limiting.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "At least one request succeeds (within RPM=5)",
+      "expected": "\u2265 1 HTTP 200",
+      "actual": "5 HTTP 200",
+      "passed": true
+    },
+    {
+      "description": "At least one subsequent request is rejected with 429",
+      "expected": "\u2265 1 HTTP 429",
+      "actual": "5 HTTP 429",
+      "passed": true
+    },
+    {
+      "description": "Successes do not exceed configured RPM",
+      "expected": "successes \u2264 5",
+      "actual": "5 successes",
+      "passed": true
+    },
+    {
+      "description": "Rate-limit response includes informative headers",
+      "expected": "x-ratelimit-* or retry-after header present",
+      "actual": "headers={'retry-after': '60'}",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "requests": [
+      {
+        "i": 0,
+        "status": 200,
+        "latency_ms": 78,
+        "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11"
+      },
+      {
+        "i": 1,
+        "status": 200,
+        "latency_ms": 3,
+        "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11"
+      },
+      {
+        "i": 2,
+        "status": 200,
+        "latency_ms": 2,
+        "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11"
+      },
+      {
+        "i": 3,
+        "status": 200,
+        "latency_ms": 3,
+        "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11"
+      },
+      {
+        "i": 4,
+        "status": 200,
+        "latency_ms": 2,
+        "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11"
+      },
+      {
+        "i": 5,
+        "status": 429,
+        "latency_ms": 7,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 199dcec60235bf13cfc27b7e51c6a849bb38d72dd1e6035dcf6972b2521be8b5. Limit type: requests. Current limit: 5, Remaining: 0. Limit ",
+        "headers": {
+          "retry-after": "60"
+        }
+      },
+      {
+        "i": 6,
+        "status": 429,
+        "latency_ms": 5,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 199dcec60235bf13cfc27b7e51c6a849bb38d72dd1e6035dcf6972b2521be8b5. Limit type: requests. Current limit: 5, Remaining: 0. Limit "
+      },
+      {
+        "i": 7,
+        "status": 429,
+        "latency_ms": 5,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 199dcec60235bf13cfc27b7e51c6a849bb38d72dd1e6035dcf6972b2521be8b5. Limit type: requests. Current limit: 5, Remaining: 0. Limit "
+      },
+      {
+        "i": 8,
+        "status": 429,
+        "latency_ms": 5,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 199dcec60235bf13cfc27b7e51c6a849bb38d72dd1e6035dcf6972b2521be8b5. Limit type: requests. Current limit: 5, Remaining: 0. Limit "
+      },
+      {
+        "i": 9,
+        "status": 429,
+        "latency_ms": 5,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 199dcec60235bf13cfc27b7e51c6a849bb38d72dd1e6035dcf6972b2521be8b5. Limit type: requests. Current limit: 5, Remaining: 0. Limit "
+      }
+    ],
+    "success_count": 5,
+    "rate_limited_count": 5,
+    "first_429_headers": {
+      "retry-after": "60"
+    }
+  },
+  "timestamp": "2026-04-25T15:45:51.029637+00:00",
+  "duration_seconds": 0.15492,
+  "error": null
+}

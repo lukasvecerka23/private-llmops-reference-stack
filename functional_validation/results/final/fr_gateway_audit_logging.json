@@ -1,0 +1,710 @@
+{
+  "requirement_id": "FR-5",
+  "requirement_description": "Every request is logged to the gateway audit store with correct attribution, with completeness (every request sent \u2194 every record present).",
+  "script_name": "fr_gateway_audit_logging.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Every successfully sent request appears in audit logs",
+      "expected": "\u2265 10 matching records",
+      "actual": "10 captured",
+      "passed": true
+    },
+    {
+      "description": "Every prompt marker is preserved in stored audit content",
+      "expected": "10 markers found",
+      "actual": "10 markers found",
+      "passed": true
+    },
+    {
+      "description": "Logs reference both invoked models",
+      "expected": "both cloud-openai and cloud-anthropic present",
+      "actual": "['cloud-anthropic', 'cloud-openai']",
+      "passed": true
+    },
+    {
+      "description": "Each captured record carries a non-zero cost attribution",
+      "expected": "all records spend > 0",
+      "actual": "10/10 non-zero",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "plan_size": 10,
+    "sent_count": 10,
+    "sample_sent": [
+      {
+        "label": "a-1st-0",
+        "model": "cloud-openai",
+        "marker": "7192bf38-a-10",
+        "id": "chatcmpl-DYZUX6lBDKS63GVNmXjY8sKjmSU5e",
+        "ok": true
+      },
+      {
+        "label": "a-1st-1",
+        "model": "cloud-openai",
+        "marker": "7192bf38-a-11",
+        "id": "chatcmpl-DYZUXgJwAXUPJR3PrpER5WoR8bdtz",
+        "ok": true
+      },
+      {
+        "label": "a-1st-2",
+        "model": "cloud-openai",
+        "marker": "7192bf38-a-12",
+        "id": "chatcmpl-DYZUY9rMrlZvxH2UirjSzLsTkbL12",
+        "ok": true
+      }
+    ],
+    "captured_count": 10,
+    "sample_captured": [
+      {
+        "request_id": "chatcmpl-DYZUX6lBDKS63GVNmXjY8sKjmSU5e",
+        "call_type": "acompletion",
+        "api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+        "spend": 3.6e-06,
+        "total_tokens": 21,
+        "prompt_tokens": 20,
+        "completion_tokens": 1,
+        "startTime": "2026-04-25T15:45:53.194000Z",
+        "endTime": "2026-04-25T15:45:53.628000Z",
+        "request_duration_ms": 434,
+        "completionStartTime": "2026-04-25T15:45:53.627000Z",
+        "model": "openai/gpt-4o-mini",
+        "model_id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+        "model_group": "cloud-openai",
+        "custom_llm_provider": "openai",
+        "api_base": "https://api.openai.com/v1/",
+        "user": "",
+        "metadata": {
+          "status": null,
+          "max_retries": 2,
+          "batch_models": null,
+          "usage_object": {
+            "total_tokens": 21,
+            "prompt_tokens": 20,
+            "completion_tokens": 1,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "user_api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+          "cost_breakdown": {
+            "input_cost": 3e-06,
+            "total_cost": 3.6000000000000003e-06,
+            "output_cost": 6e-07,
+            "original_cost": 3.6000000000000003e-06,
+            "margin_percent": 0.0,
+            "discount_amount": 0.0,
+            "tool_usage_cost": 0.0,
+            "discount_percent": 0.0,
+            "margin_fixed_amount": 0.0,
+            "margin_total_amount": 0.0
+          },
+          "attempted_retries": 0,
+          "error_information": null,
+          "applied_guardrails": [],
+          "user_api_key_alias": "fr-validation-fr5-a-7192bf38",
+          "spend_logs_metadata": null,
+          "user_api_key_org_id": null,
+          "proxy_server_request": null,
+          "requester_ip_address": "192.168.155.1",
+          "user_api_key_team_id": null,
+          "user_api_key_user_id": null,
+          "guardrail_information": null,
+          "model_map_information": {
+            "model_map_key": "cloud-openai",
+            "model_map_value": null
+          },
+          "mcp_tool_call_metadata": null,
+          "additional_usage_values": {
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "cold_storage_object_key": null,
+          "user_api_key_project_id": null,
+          "user_api_key_team_alias": null,
+          "litellm_overhead_time_ms": 1.165,
+          "vector_store_request_metadata": null
+        },
+        "cache_hit": "None",
+        "cache_key": "b1515584114dfa54f8b2a76835ef83f019e395cd291cd5e89ffb350a68b43773",
+        "request_tags": [
+          "User-Agent: OpenAI",
+          "User-Agent: OpenAI/Python 2.32.0"
+        ],
+        "team_id": "",
+        "organization_id": "",
+        "end_user": "",
+        "requester_ip_address": "192.168.155.1",
+        "messages": {},
+        "response": {
+          "id": "chatcmpl-DYZUX6lBDKS63GVNmXjY8sKjmSU5e",
+          "model": "cloud-openai",
+          "usage": {
+            "total_tokens": 21,
+            "prompt_tokens": 20,
+            "completion_tokens": 1,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "object": "chat.completion",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK",
+                "tool_calls": null,
+                "annotations": [],
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "finish_reason": "stop",
+              "provider_specific_fields": {}
+            }
+          ],
+          "created": 1777131953,
+          "service_tier": "default",
+          "system_fingerprint": "fp_4181e24c46"
+        },
+        "session_id": "8a06efe1-30a8-4f71-8412-a1980cafb4d2",
+        "status": "success",
+        "mcp_namespaced_tool_name": null,
+        "agent_id": null,
+        "proxy_server_request": {
+          "model": "cloud-openai",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Reply with OK. Marker=7192bf38-a-10"
+            }
+          ],
+          "metadata": {
+            "headers": {
+              "host": "localhost:4000",
+              "accept": "application/json",
+              "connection": "keep-alive",
+              "user-agent": "OpenAI/Python 2.32.0",
+              "content-type": "application/json",
+              "content-length": "117",
+              "x-stainless-os": "MacOS",
+              "accept-encoding": "gzip, deflate",
+              "x-stainless-arch": "arm64",
+              "x-stainless-lang": "python",
+              "x-stainless-async": "false",
+              "x-stainless-runtime": "CPython",
+              "x-stainless-retry-count": "0",
+              "x-stainless-read-timeout": "60.0",
+              "x-stainless-package-version": "2.32.0",
+              "x-stainless-runtime-version": "3.12.12"
+            },
+            "api_base": null,
+            "endpoint": "http://localhost:4000/v1/chat/completions",
+            "deployment": "openai/gpt-4o-mini",
+            "model_info": {
+              "id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+              "db_model": true
+            },
+            "user_agent": "OpenAI/Python 2.32.0",
+            "max_retries": 2,
+            "model_group": "cloud-openai",
+            "user_api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+            "hidden_params": {
+              "headers": {
+                "date": "Sat, 25 Apr 2026 15:45:53 GMT",
+                "cf-ray": "9f1e7a33894ef976-PRG",
+                "server": "cloudflare",
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "x-request-id": "req_c85860d3ee7f4171bd1642ac736df645",
+                "openai-project": "proj_p8fyKIhvQ0OvNbVKpm4nsCvD",
+                "openai-version": "2020-10-01",
+                "cf-cache-status": "DYNAMIC",
+                "content-encoding": "gzip",
+                "transfer-encoding": "chunked",
+                "openai-organization": "user-zmhpwnmaubsek4ti9mcxkivv",
+                "x-openai-proxy-wasm": "v0.1",
+                "openai-processing-ms": "227",
+                "x-content-type-options": "nosniff",
+                "x-ratelimit-limit-tokens": "2000000",
+                "x-ratelimit-reset-tokens": "0s",
+                "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+                "x-ratelimit-limit-requests": "5000",
+                "x-ratelimit-reset-requests": "12ms",
+                "x-ratelimit-remaining-tokens": "1999989",
+                "access-control-expose-headers": "X-Request-ID",
+                "x-ratelimit-remaining-requests": "4999"
+              },
+              "api_base": "https://api.openai.com",
+              "model_id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+              "region_name": null,
+              "_response_ms": 434.00600000000003,
+              "response_cost": 3.6000000000000003e-06,
+              "litellm_call_id": "023913a3-7a7a-4bd6-b664-c69ca9a1d57f",
+              "optional_params": {
+                "stream": false,
+                "extra_body": {},
+                "max_tokens": 10,
+                "max_retries": 0
+              },
+              "additional_headers": {
+                "llm_provider-date": "Sat, 25 Apr 2026 15:45:53 GMT",
+                "llm_provider-cf-ray": "9f1e7a33894ef976-PRG",
+                "llm_provider-server": "cloudflare",
+                "llm_provider-alt-svc": "h3=\":443\"; ma=86400",
+                "x-litellm-model-group": "cloud-openai",
+                "llm_provider-connection": "keep-alive",
+                "x-ratelimit-limit-tokens": "2000000",
+                "llm_provider-content-type": "application/json",
+                "llm_provider-x-request-id": "req_c85860d3ee7f4171bd1642ac736df645",
+                "x-ratelimit-limit-requests": "5000",
+                "llm_provider-openai-project": "proj_p8fyKIhvQ0OvNbVKpm4nsCvD",
+                "llm_provider-openai-version": "2020-10-01",
+                "x-litellm-attempted-retries": 0,
+                "llm_provider-cf-cache-status": "DYNAMIC",
+                "x-ratelimit-remaining-tokens": "1999989",
+                "llm_provider-content-encoding": "gzip",
+                "x-litellm-attempted-fallbacks": 0,
+                "llm_provider-transfer-encoding": "chunked",
+                "x-ratelimit-remaining-requests": "4999",
+                "llm_provider-openai-organization": "user-zmhpwnmaubsek4ti9mcxkivv",
+                "llm_provider-x-openai-proxy-wasm": "v0.1",
+                "llm_provider-openai-processing-ms": "227",
+                "llm_provider-x-content-type-options": "nosniff",
+                "llm_provider-x-ratelimit-limit-tokens": "2000000",
+                "llm_provider-x-ratelimit-reset-tokens": "0s",
+                "llm_provider-strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+                "llm_provider-x-ratelimit-limit-requests": "5000",
+                "llm_provider-x-ratelimit-reset-requests": "12ms",
+                "llm_provider-x-ratelimit-remaining-tokens": "1999989",
+                "llm_provider-access-control-expose-headers": "X-Request-ID",
+                "llm_provider-x-ratelimit-remaining-requests": "4999"
+              },
+              "litellm_model_name": "openai/gpt-4o-mini",
+              "custom_llm_provider": "openai",
+              "callback_duration_ms": 0.0,
+              "litellm_overhead_time_ms": 1.165
+            },
+            "caching_groups": null,
+            "model_group_size": 1,
+            "attempted_retries": 0,
+            "model_group_alias": null,
+            "user_api_key_hash": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+            "queue_time_seconds": 0.00010824203491210938,
+            "requester_metadata": {
+              "headers": {
+                "host": "localhost:4000",
+                "accept": "application/json",
+                "connection": "keep-alive",
+                "user-agent": "OpenAI/Python 2.32.0",
+                "content-type": "application/json",
+                "content-length": "117",
+                "x-stainless-os": "MacOS",
+                "accept-encoding": "gzip, deflate",
+                "x-stainless-arch": "arm64",
+                "x-stainless-lang": "python",
+                "x-stainless-async": "false",
+                "x-stainless-runtime": "CPython",
+                "x-stainless-retry-count": "0",
+                "x-stainless-read-timeout": "60.0",
+                "x-stainless-package-version": "2.32.0",
+                "x-stainless-runtime-version": "3.12.12"
+              }
+            },
+            "user_api_key_alias": "fr-validation-fr5-a-7192bf38",
+            "user_api_key_spend": 0.0,
+            "litellm_api_version": "1.82.0",
+            "user_api_key_org_id": null,
+            "requester_ip_address": "192.168.155.1",
+            "user_api_key_team_id": null,
+            "user_api_key_user_id": null,
+            "deployment_model_name": "cloud-openai",
+            "user_api_key_metadata": {},
+            "user_api_key_max_budget": null,
+            "user_api_key_project_id": null,
+            "user_api_key_team_alias": null,
+            "user_api_key_team_spend": null,
+            "user_api_key_user_email": null,
+            "user_api_key_user_spend": null,
+            "litellm_parent_otel_span": null,
+            "user_api_key_end_user_id": null,
+            "user_api_key_auth_metadata": {
+              "fr": "FR-5",
+              "team": "team-alpha",
+              "marker": "7192bf38"
+            },
+            "user_api_key_request_route": "/v1/chat/completions",
+            "global_max_parallel_requests": null,
+            "user_api_end_user_max_budget": null,
+            "user_api_key_budget_reset_at": null,
+            "user_api_key_team_max_budget": null,
+            "user_api_key_user_max_budget": null,
+            "user_api_key_model_max_budget": {},
+            "user_api_key_end_user_model_max_budget": null
+          },
+          "max_tokens": 10
+        }
+      },
+      {
+        "request_id": "chatcmpl-DYZUXgJwAXUPJR3PrpER5WoR8bdtz",
+        "call_type": "acompletion",
+        "api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+        "spend": 3.6e-06,
+        "total_tokens": 21,
+        "prompt_tokens": 20,
+        "completion_tokens": 1,
+        "startTime": "2026-04-25T15:45:53.642000Z",
+        "endTime": "2026-04-25T15:45:54.162000Z",
+        "request_duration_ms": 519,
+        "completionStartTime": "2026-04-25T15:45:54.161000Z",
+        "model": "openai/gpt-4o-mini",
+        "model_id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+        "model_group": "cloud-openai",
+        "custom_llm_provider": "openai",
+        "api_base": "https://api.openai.com/v1/",
+        "user": "",
+        "metadata": {
+          "status": null,
+          "max_retries": 2,
+          "batch_models": null,
+          "usage_object": {
+            "total_tokens": 21,
+            "prompt_tokens": 20,
+            "completion_tokens": 1,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "user_api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+          "cost_breakdown": {
+            "input_cost": 3e-06,
+            "total_cost": 3.6000000000000003e-06,
+            "output_cost": 6e-07,
+            "original_cost": 3.6000000000000003e-06,
+            "margin_percent": 0.0,
+            "discount_amount": 0.0,
+            "tool_usage_cost": 0.0,
+            "discount_percent": 0.0,
+            "margin_fixed_amount": 0.0,
+            "margin_total_amount": 0.0
+          },
+          "attempted_retries": 0,
+          "error_information": null,
+          "applied_guardrails": [],
+          "user_api_key_alias": "fr-validation-fr5-a-7192bf38",
+          "spend_logs_metadata": null,
+          "user_api_key_org_id": null,
+          "proxy_server_request": null,
+          "requester_ip_address": "192.168.155.1",
+          "user_api_key_team_id": null,
+          "user_api_key_user_id": null,
+          "guardrail_information": null,
+          "model_map_information": {
+            "model_map_key": "cloud-openai",
+            "model_map_value": null
+          },
+          "mcp_tool_call_metadata": null,
+          "additional_usage_values": {
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "cold_storage_object_key": null,
+          "user_api_key_project_id": null,
+          "user_api_key_team_alias": null,
+          "litellm_overhead_time_ms": 1.3,
+          "vector_store_request_metadata": null
+        },
+        "cache_hit": "None",
+        "cache_key": "14c25a0204524ee248a5256b6dfb2e72b4b0eb14d00d7ea5bc9c10818ee73ac8",
+        "request_tags": [
+          "User-Agent: OpenAI",
+          "User-Agent: OpenAI/Python 2.32.0"
+        ],
+        "team_id": "",
+        "organization_id": "",
+        "end_user": "",
+        "requester_ip_address": "192.168.155.1",
+        "messages": {},
+        "response": {
+          "id": "chatcmpl-DYZUXgJwAXUPJR3PrpER5WoR8bdtz",
+          "model": "cloud-openai",
+          "usage": {
+            "total_tokens": 21,
+            "prompt_tokens": 20,
+            "completion_tokens": 1,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "audio_tokens": 0,
+              "reasoning_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0
+            }
+          },
+          "object": "chat.completion",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "OK",
+                "tool_calls": null,
+                "annotations": [],
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "finish_reason": "stop",
+              "provider_specific_fields": {}
+            }
+          ],
+          "created": 1777131953,
+          "service_tier": "default",
+          "system_fingerprint": "fp_93a2164d78"
+        },
+        "session_id": "6cdb3273-bfba-44ed-a6b4-437f98cd42ba",
+        "status": "success",
+        "mcp_namespaced_tool_name": null,
+        "agent_id": null,
+        "proxy_server_request": {
+          "model": "cloud-openai",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Reply with OK. Marker=7192bf38-a-11"
+            }
+          ],
+          "metadata": {
+            "headers": {
+              "host": "localhost:4000",
+              "accept": "application/json",
+              "connection": "keep-alive",
+              "user-agent": "OpenAI/Python 2.32.0",
+              "content-type": "application/json",
+              "content-length": "117",
+              "x-stainless-os": "MacOS",
+              "accept-encoding": "gzip, deflate",
+              "x-stainless-arch": "arm64",
+              "x-stainless-lang": "python",
+              "x-stainless-async": "false",
+              "x-stainless-runtime": "CPython",
+              "x-stainless-retry-count": "0",
+              "x-stainless-read-timeout": "60.0",
+              "x-stainless-package-version": "2.32.0",
+              "x-stainless-runtime-version": "3.12.12"
+            },
+            "api_base": null,
+            "endpoint": "http://localhost:4000/v1/chat/completions",
+            "deployment": "openai/gpt-4o-mini",
+            "model_info": {
+              "id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+              "db_model": true
+            },
+            "user_agent": "OpenAI/Python 2.32.0",
+            "max_retries": 2,
+            "model_group": "cloud-openai",
+            "user_api_key": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+            "hidden_params": {
+              "headers": {
+                "date": "Sat, 25 Apr 2026 15:45:54 GMT",
+                "cf-ray": "9f1e7a36589af976-PRG",
+                "server": "cloudflare",
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "connection": "keep-alive",
+                "content-type": "application/json",
+                "x-request-id": "req_0b786ce81b724cebaa605b4cc1f1df5c",
+                "openai-project": "proj_p8fyKIhvQ0OvNbVKpm4nsCvD",
+                "openai-version": "2020-10-01",
+                "cf-cache-status": "DYNAMIC",
+                "content-encoding": "gzip",
+                "transfer-encoding": "chunked",
+                "openai-organization": "user-zmhpwnmaubsek4ti9mcxkivv",
+                "x-openai-proxy-wasm": "v0.1",
+                "openai-processing-ms": "202",
+                "x-content-type-options": "nosniff",
+                "x-ratelimit-limit-tokens": "2000000",
+                "x-ratelimit-reset-tokens": "0s",
+                "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+                "x-ratelimit-limit-requests": "5000",
+                "x-ratelimit-reset-requests": "12ms",
+                "x-ratelimit-remaining-tokens": "1999989",
+                "access-control-expose-headers": "X-Request-ID",
+                "x-ratelimit-remaining-requests": "4999"
+              },
+              "api_base": "https://api.openai.com",
+              "model_id": "0ceab45f-a0e8-4583-baa8-8960af132feb",
+              "region_name": null,
+              "_response_ms": 519.632,
+              "response_cost": 3.6000000000000003e-06,
+              "litellm_call_id": "343efde3-fc6b-48ea-8fe1-0bc98cbd5186",
+              "optional_params": {
+                "stream": false,
+                "extra_body": {},
+                "max_tokens": 10,
+                "max_retries": 0
+              },
+              "additional_headers": {
+                "llm_provider-date": "Sat, 25 Apr 2026 15:45:54 GMT",
+                "llm_provider-cf-ray": "9f1e7a36589af976-PRG",
+                "llm_provider-server": "cloudflare",
+                "llm_provider-alt-svc": "h3=\":443\"; ma=86400",
+                "x-litellm-model-group": "cloud-openai",
+                "llm_provider-connection": "keep-alive",
+                "x-ratelimit-limit-tokens": "2000000",
+                "llm_provider-content-type": "application/json",
+                "llm_provider-x-request-id": "req_0b786ce81b724cebaa605b4cc1f1df5c",
+                "x-ratelimit-limit-requests": "5000",
+                "llm_provider-openai-project": "proj_p8fyKIhvQ0OvNbVKpm4nsCvD",
+                "llm_provider-openai-version": "2020-10-01",
+                "x-litellm-attempted-retries": 0,
+                "llm_provider-cf-cache-status": "DYNAMIC",
+                "x-ratelimit-remaining-tokens": "1999989",
+                "llm_provider-content-encoding": "gzip",
+                "x-litellm-attempted-fallbacks": 0,
+                "llm_provider-transfer-encoding": "chunked",
+                "x-ratelimit-remaining-requests": "4999",
+                "llm_provider-openai-organization": "user-zmhpwnmaubsek4ti9mcxkivv",
+                "llm_provider-x-openai-proxy-wasm": "v0.1",
+                "llm_provider-openai-processing-ms": "202",
+                "llm_provider-x-content-type-options": "nosniff",
+                "llm_provider-x-ratelimit-limit-tokens": "2000000",
+                "llm_provider-x-ratelimit-reset-tokens": "0s",
+                "llm_provider-strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+                "llm_provider-x-ratelimit-limit-requests": "5000",
+                "llm_provider-x-ratelimit-reset-requests": "12ms",
+                "llm_provider-x-ratelimit-remaining-tokens": "1999989",
+                "llm_provider-access-control-expose-headers": "X-Request-ID",
+                "llm_provider-x-ratelimit-remaining-requests": "4999"
+              },
+              "litellm_model_name": "openai/gpt-4o-mini",
+              "custom_llm_provider": "openai",
+              "callback_duration_ms": 0.0,
+              "litellm_overhead_time_ms": 1.3
+            },
+            "caching_groups": null,
+            "model_group_size": 1,
+            "attempted_retries": 0,
+            "model_group_alias": null,
+            "user_api_key_hash": "d5847ebbbe631727ada884d77347e984d5b74559315da4aee1d2dd1b5ea62eca",
+            "queue_time_seconds": 7.104873657226562e-05,
+            "requester_metadata": {
+              "headers": {
+                "host": "localhost:4000",
+                "accept": "application/json",
+                "connection": "keep-alive",
+                "user-agent": "OpenAI/Python 2.32.0",
+                "content-type": "application/json",
+                "content-length": "117",
+                "x-stainless-os": "MacOS",
+                "accept-encoding": "gzip, deflate",
+                "x-stainless-arch": "arm64",
+                "x-stainless-lang": "python",
+                "x-stainless-async": "false",
+                "x-stainless-runtime": "CPython",
+                "x-stainless-retry-count": "0",
+                "x-stainless-read-timeout": "60.0",
+                "x-stainless-package-version": "2.32.0",
+                "x-stainless-runtime-version": "3.12.12"
+              }
+            },
+            "user_api_key_alias": "fr-validation-fr5-a-7192bf38",
+            "user_api_key_spend": 3.6000000000000003e-06,
+            "litellm_api_version": "1.82.0",
+            "user_api_key_org_id": null,
+            "requester_ip_address": "192.168.155.1",
+            "user_api_key_team_id": null,
+            "user_api_key_user_id": null,
+            "deployment_model_name": "cloud-openai",
+            "user_api_key_metadata": {},
+            "user_api_key_max_budget": null,
+            "user_api_key_project_id": null,
+            "user_api_key_team_alias": null,
+            "user_api_key_team_spend": null,
+            "user_api_key_user_email": null,
+            "user_api_key_user_spend": null,
+            "litellm_parent_otel_span": null,
+            "user_api_key_end_user_id": null,
+            "user_api_key_auth_metadata": {
+              "fr": "FR-5",
+              "team": "team-alpha",
+              "marker": "7192bf38"
+            },
+            "user_api_key_request_route": "/v1/chat/completions",
+            "global_max_parallel_requests": null,
+            "user_api_end_user_max_budget": null,
+            "user_api_key_budget_reset_at": null,
+            "user_api_key_team_max_budget": null,
+            "user_api_key_user_max_budget": null,
+            "user_api_key_model_max_budget": {},
+            "user_api_key_end_user_model_max_budget": null
+          },
+          "max_tokens": 10
+        }
+      }
+    ],
+    "markers_present_in_logs": [
+      "7192bf38-a-10",
+      "7192bf38-a-11",
+      "7192bf38-a-12",
+      "7192bf38-a-13",
+      "7192bf38-a-14",
+      "7192bf38-b-10",
+      "7192bf38-b-11",
+      "7192bf38-b-12",
+      "7192bf38-b-20",
+      "7192bf38-b-21"
+    ],
+    "models_in_logs": [
+      "cloud-anthropic",
+      "cloud-openai"
+    ],
+    "non_zero_cost_count": 10
+  },
+  "timestamp": "2026-04-25T15:45:53.098269+00:00",
+  "duration_seconds": 22.230212,
+  "error": null
+}

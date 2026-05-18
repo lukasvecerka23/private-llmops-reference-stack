@@ -1,0 +1,28 @@
+# Application stack — end-user-facing apps that consume the platform.
+# Joins `llmops-net` so apps can reach LiteLLM and Langfuse by container name.
+#
+#   docker compose up -d                                       # platform first
+#   docker compose -f docker-compose.applications.yml up -d    # then apps
+
+services:
+  # ── Open WebUI (chat interface) ──
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:v0.8.10
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - open_webui_data:/app/backend/data
+    environment:
+      OPENAI_API_BASE_URL: http://litellm:4000/v1
+      OPENAI_API_KEY: ${LITELLM_MASTER_KEY:-sk-litellm-master-key}
+      WEBUI_AUTH: ${OPEN_WEBUI_AUTH:-false}
+      ENABLE_OLLAMA_API: "false"
+
+volumes:
+  open_webui_data:
+
+networks:
+  default:
+    name: llmops-net
+    external: true

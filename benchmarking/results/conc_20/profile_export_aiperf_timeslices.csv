@@ -1,0 +1,4919 @@
+Timeslice,Metric,Unit,Stat,Value
+0,Benchmark Duration,sec,avg,49.46
+0,HTTP Blocked,ms,avg,0.00
+0,HTTP Blocked,ms,min,0.00
+0,HTTP Blocked,ms,max,0.00
+0,HTTP Blocked,ms,sum,0.00
+0,HTTP Blocked,ms,p1,0.00
+0,HTTP Blocked,ms,p5,0.00
+0,HTTP Blocked,ms,p10,0.00
+0,HTTP Blocked,ms,p25,0.00
+0,HTTP Blocked,ms,p50,0.00
+0,HTTP Blocked,ms,p75,0.00
+0,HTTP Blocked,ms,p90,0.00
+0,HTTP Blocked,ms,p95,0.00
+0,HTTP Blocked,ms,p99,0.00
+0,HTTP Blocked,ms,std,0.00
+0,HTTP Chunks Received,count,avg,213.03
+0,HTTP Chunks Received,count,min,1.00
+0,HTTP Chunks Received,count,max,1385.00
+0,HTTP Chunks Received,count,sum,24712.00
+0,HTTP Chunks Received,count,p1,1.00
+0,HTTP Chunks Received,count,p5,1.00
+0,HTTP Chunks Received,count,p10,7.50
+0,HTTP Chunks Received,count,p25,21.00
+0,HTTP Chunks Received,count,p50,86.00
+0,HTTP Chunks Received,count,p75,279.75
+0,HTTP Chunks Received,count,p90,595.00
+0,HTTP Chunks Received,count,p95,906.75
+0,HTTP Chunks Received,count,p99,1223.20
+0,HTTP Chunks Received,count,std,290.97
+0,HTTP Chunks Sent,count,avg,1.00
+0,HTTP Chunks Sent,count,min,1.00
+0,HTTP Chunks Sent,count,max,1.00
+0,HTTP Chunks Sent,count,sum,116.00
+0,HTTP Chunks Sent,count,p1,1.00
+0,HTTP Chunks Sent,count,p5,1.00
+0,HTTP Chunks Sent,count,p10,1.00
+0,HTTP Chunks Sent,count,p25,1.00
+0,HTTP Chunks Sent,count,p50,1.00
+0,HTTP Chunks Sent,count,p75,1.00
+0,HTTP Chunks Sent,count,p90,1.00
+0,HTTP Chunks Sent,count,p95,1.00
+0,HTTP Chunks Sent,count,p99,1.00
+0,HTTP Chunks Sent,count,std,0.00
+0,HTTP Connecting,ms,avg,0.08
+0,HTTP Connecting,ms,min,0.00
+0,HTTP Connecting,ms,max,0.99
+0,HTTP Connecting,ms,sum,8.96
+0,HTTP Connecting,ms,p1,0.00
+0,HTTP Connecting,ms,p5,0.00
+0,HTTP Connecting,ms,p10,0.00
+0,HTTP Connecting,ms,p25,0.00
+0,HTTP Connecting,ms,p50,0.00
+0,HTTP Connecting,ms,p75,0.00
+0,HTTP Connecting,ms,p90,0.26
+0,HTTP Connecting,ms,p95,0.56
+0,HTTP Connecting,ms,p99,0.93
+0,HTTP Connecting,ms,std,0.21
+0,HTTP Connection Overhead,ms,avg,0.08
+0,HTTP Connection Overhead,ms,min,0.00
+0,HTTP Connection Overhead,ms,max,0.99
+0,HTTP Connection Overhead,ms,sum,8.96
+0,HTTP Connection Overhead,ms,p1,0.00
+0,HTTP Connection Overhead,ms,p5,0.00
+0,HTTP Connection Overhead,ms,p10,0.00
+0,HTTP Connection Overhead,ms,p25,0.00
+0,HTTP Connection Overhead,ms,p50,0.00
+0,HTTP Connection Overhead,ms,p75,0.00
+0,HTTP Connection Overhead,ms,p90,0.26
+0,HTTP Connection Overhead,ms,p95,0.56
+0,HTTP Connection Overhead,ms,p99,0.93
+0,HTTP Connection Overhead,ms,std,0.21
+0,HTTP Connection Reused,ratio,avg,0.84
+0,HTTP Connection Reused,ratio,min,0.00
+0,HTTP Connection Reused,ratio,max,1.00
+0,HTTP Connection Reused,ratio,sum,97.00
+0,HTTP Connection Reused,ratio,p1,0.00
+0,HTTP Connection Reused,ratio,p5,0.00
+0,HTTP Connection Reused,ratio,p10,0.00
+0,HTTP Connection Reused,ratio,p25,1.00
+0,HTTP Connection Reused,ratio,p50,1.00
+0,HTTP Connection Reused,ratio,p75,1.00
+0,HTTP Connection Reused,ratio,p90,1.00
+0,HTTP Connection Reused,ratio,p95,1.00
+0,HTTP Connection Reused,ratio,p99,1.00
+0,HTTP Connection Reused,ratio,std,0.37
+0,HTTP Data Received,KB,avg,43.21
+0,HTTP Data Received,KB,min,0.72
+0,HTTP Data Received,KB,max,276.99
+0,HTTP Data Received,KB,sum,5012.20
+0,HTTP Data Received,KB,p1,0.72
+0,HTTP Data Received,KB,p5,0.87
+0,HTTP Data Received,KB,p10,1.97
+0,HTTP Data Received,KB,p25,5.02
+0,HTTP Data Received,KB,p50,18.20
+0,HTTP Data Received,KB,p75,55.47
+0,HTTP Data Received,KB,p90,119.83
+0,HTTP Data Received,KB,p95,180.60
+0,HTTP Data Received,KB,p99,244.89
+0,HTTP Data Received,KB,std,58.16
+0,HTTP Data Sent,KB,avg,9.83
+0,HTTP Data Sent,KB,min,0.33
+0,HTTP Data Sent,KB,max,80.03
+0,HTTP Data Sent,KB,sum,1140.03
+0,HTTP Data Sent,KB,p1,0.42
+0,HTTP Data Sent,KB,p5,0.82
+0,HTTP Data Sent,KB,p10,1.02
+0,HTTP Data Sent,KB,p25,1.56
+0,HTTP Data Sent,KB,p50,5.00
+0,HTTP Data Sent,KB,p75,10.52
+0,HTTP Data Sent,KB,p90,25.16
+0,HTTP Data Sent,KB,p95,42.58
+0,HTTP Data Sent,KB,p99,76.25
+0,HTTP Data Sent,KB,std,14.73
+0,HTTP DNS Lookup,ms,avg,0.00
+0,HTTP DNS Lookup,ms,min,0.00
+0,HTTP DNS Lookup,ms,max,0.00
+0,HTTP DNS Lookup,ms,sum,0.00
+0,HTTP DNS Lookup,ms,p1,0.00
+0,HTTP DNS Lookup,ms,p5,0.00
+0,HTTP DNS Lookup,ms,p10,0.00
+0,HTTP DNS Lookup,ms,p25,0.00
+0,HTTP DNS Lookup,ms,p50,0.00
+0,HTTP DNS Lookup,ms,p75,0.00
+0,HTTP DNS Lookup,ms,p90,0.00
+0,HTTP DNS Lookup,ms,p95,0.00
+0,HTTP DNS Lookup,ms,p99,0.00
+0,HTTP DNS Lookup,ms,std,0.00
+0,HTTP Duration (excl. conn),ms,avg,5500.37
+0,HTTP Duration (excl. conn),ms,min,112.29
+0,HTTP Duration (excl. conn),ms,max,34183.82
+0,HTTP Duration (excl. conn),ms,sum,638043.01
+0,HTTP Duration (excl. conn),ms,p1,150.82
+0,HTTP Duration (excl. conn),ms,p5,256.82
+0,HTTP Duration (excl. conn),ms,p10,396.09
+0,HTTP Duration (excl. conn),ms,p25,932.79
+0,HTTP Duration (excl. conn),ms,p50,2537.80
+0,HTTP Duration (excl. conn),ms,p75,6768.99
+0,HTTP Duration (excl. conn),ms,p90,14862.19
+0,HTTP Duration (excl. conn),ms,p95,22501.51
+0,HTTP Duration (excl. conn),ms,p99,29876.05
+0,HTTP Duration (excl. conn),ms,std,7094.81
+0,HTTP Receiving,ms,avg,5229.15
+0,HTTP Receiving,ms,min,0.00
+0,HTTP Receiving,ms,max,34002.49
+0,HTTP Receiving,ms,sum,606581.69
+0,HTTP Receiving,ms,p1,0.00
+0,HTTP Receiving,ms,p5,0.00
+0,HTTP Receiving,ms,p10,203.00
+0,HTTP Receiving,ms,p25,729.19
+0,HTTP Receiving,ms,p50,2172.95
+0,HTTP Receiving,ms,p75,6529.46
+0,HTTP Receiving,ms,p90,14574.75
+0,HTTP Receiving,ms,p95,21786.42
+0,HTTP Receiving,ms,p99,29696.43
+0,HTTP Receiving,ms,std,7052.90
+0,HTTP Sending,ms,avg,0.15
+0,HTTP Sending,ms,min,0.05
+0,HTTP Sending,ms,max,1.12
+0,HTTP Sending,ms,sum,17.32
+0,HTTP Sending,ms,p1,0.06
+0,HTTP Sending,ms,p5,0.06
+0,HTTP Sending,ms,p10,0.06
+0,HTTP Sending,ms,p25,0.06
+0,HTTP Sending,ms,p50,0.07
+0,HTTP Sending,ms,p75,0.07
+0,HTTP Sending,ms,p90,0.33
+0,HTTP Sending,ms,p95,0.70
+0,HTTP Sending,ms,p99,1.07
+0,HTTP Sending,ms,std,0.22
+0,HTTP Total Time,ms,avg,5500.45
+0,HTTP Total Time,ms,min,112.29
+0,HTTP Total Time,ms,max,34183.82
+0,HTTP Total Time,ms,sum,638051.98
+0,HTTP Total Time,ms,p1,150.82
+0,HTTP Total Time,ms,p5,256.82
+0,HTTP Total Time,ms,p10,396.09
+0,HTTP Total Time,ms,p25,932.79
+0,HTTP Total Time,ms,p50,2537.80
+0,HTTP Total Time,ms,p75,6768.99
+0,HTTP Total Time,ms,p90,14862.32
+0,HTTP Total Time,ms,p95,22501.51
+0,HTTP Total Time,ms,p99,29876.08
+0,HTTP Total Time,ms,std,7094.81
+0,HTTP Waiting (TTFB),ms,avg,271.07
+0,HTTP Waiting (TTFB),ms,min,91.99
+0,HTTP Waiting (TTFB),ms,max,1232.73
+0,HTTP Waiting (TTFB),ms,sum,31444.01
+0,HTTP Waiting (TTFB),ms,p1,92.25
+0,HTTP Waiting (TTFB),ms,p5,98.15
+0,HTTP Waiting (TTFB),ms,p10,102.27
+0,HTTP Waiting (TTFB),ms,p25,113.53
+0,HTTP Waiting (TTFB),ms,p50,187.74
+0,HTTP Waiting (TTFB),ms,p75,309.93
+0,HTTP Waiting (TTFB),ms,p90,617.51
+0,HTTP Waiting (TTFB),ms,p95,794.71
+0,HTTP Waiting (TTFB),ms,p99,1018.31
+0,HTTP Waiting (TTFB),ms,std,227.79
+0,Input Sequence Length,tokens,avg,2233.82
+0,Input Sequence Length,tokens,min,80.00
+0,Input Sequence Length,tokens,max,18100.00
+0,Input Sequence Length,tokens,sum,259123.00
+0,Input Sequence Length,tokens,p1,103.55
+0,Input Sequence Length,tokens,p5,190.00
+0,Input Sequence Length,tokens,p10,230.00
+0,Input Sequence Length,tokens,p25,366.00
+0,Input Sequence Length,tokens,p50,1135.50
+0,Input Sequence Length,tokens,p75,2393.75
+0,Input Sequence Length,tokens,p90,5729.00
+0,Input Sequence Length,tokens,p95,9661.75
+0,Input Sequence Length,tokens,p99,17279.85
+0,Input Sequence Length,tokens,std,3344.24
+0,Inter Chunk Latency,ms,avg,23.52
+0,Inter Chunk Latency,ms,min,0.00
+0,Inter Chunk Latency,ms,max,544.42
+0,Inter Chunk Latency,ms,sum,606581.73
+0,Inter Chunk Latency,ms,p1,0.00
+0,Inter Chunk Latency,ms,p5,5.10
+0,Inter Chunk Latency,ms,p10,12.55
+0,Inter Chunk Latency,ms,p25,16.63
+0,Inter Chunk Latency,ms,p50,18.49
+0,Inter Chunk Latency,ms,p75,20.53
+0,Inter Chunk Latency,ms,p90,27.62
+0,Inter Chunk Latency,ms,p95,54.18
+0,Inter Chunk Latency,ms,p99,193.07
+0,Inter Chunk Latency,ms,std,29.96
+0,Inter Token Latency,ms,avg,26.87
+0,Inter Token Latency,ms,min,0.00
+0,Inter Token Latency,ms,max,152.49
+0,Inter Token Latency,ms,sum,2955.67
+0,Inter Token Latency,ms,p1,18.24
+0,Inter Token Latency,ms,p5,18.56
+0,Inter Token Latency,ms,p10,19.01
+0,Inter Token Latency,ms,p25,20.95
+0,Inter Token Latency,ms,p50,22.96
+0,Inter Token Latency,ms,p75,24.56
+0,Inter Token Latency,ms,p90,30.85
+0,Inter Token Latency,ms,p95,56.86
+0,Inter Token Latency,ms,p99,92.44
+0,Inter Token Latency,ms,std,17.43
+0,OSL Mismatch Count,requests,avg,0.00
+0,OSL Mismatch Diff %,%,avg,0.00
+0,OSL Mismatch Diff %,%,min,0.00
+0,OSL Mismatch Diff %,%,max,0.00
+0,OSL Mismatch Diff %,%,sum,0.00
+0,OSL Mismatch Diff %,%,p1,0.00
+0,OSL Mismatch Diff %,%,p5,0.00
+0,OSL Mismatch Diff %,%,p10,0.00
+0,OSL Mismatch Diff %,%,p25,0.00
+0,OSL Mismatch Diff %,%,p50,0.00
+0,OSL Mismatch Diff %,%,p75,0.00
+0,OSL Mismatch Diff %,%,p90,0.00
+0,OSL Mismatch Diff %,%,p95,0.00
+0,OSL Mismatch Diff %,%,p99,0.00
+0,OSL Mismatch Diff %,%,std,0.00
+0,Output Sequence Length,tokens,avg,223.39
+0,Output Sequence Length,tokens,min,1.00
+0,Output Sequence Length,tokens,max,1455.00
+0,Output Sequence Length,tokens,sum,25913.00
+0,Output Sequence Length,tokens,p1,1.00
+0,Output Sequence Length,tokens,p5,1.75
+0,Output Sequence Length,tokens,p10,7.50
+0,Output Sequence Length,tokens,p25,23.25
+0,Output Sequence Length,tokens,p50,92.50
+0,Output Sequence Length,tokens,p75,287.25
+0,Output Sequence Length,tokens,p90,623.50
+0,Output Sequence Length,tokens,p95,942.75
+0,Output Sequence Length,tokens,p99,1280.90
+0,Output Sequence Length,tokens,std,305.02
+0,Output Token Count,tokens,avg,223.39
+0,Output Token Count,tokens,min,1.00
+0,Output Token Count,tokens,max,1455.00
+0,Output Token Count,tokens,sum,25913.00
+0,Output Token Count,tokens,p1,1.00
+0,Output Token Count,tokens,p5,1.75
+0,Output Token Count,tokens,p10,7.50
+0,Output Token Count,tokens,p25,23.25
+0,Output Token Count,tokens,p50,92.50
+0,Output Token Count,tokens,p75,287.25
+0,Output Token Count,tokens,p90,623.50
+0,Output Token Count,tokens,p95,942.75
+0,Output Token Count,tokens,p99,1280.90
+0,Output Token Count,tokens,std,305.02
+0,Output Token Throughput,tokens/sec,avg,523.93
+0,Output Token Throughput Per User,tokens/sec/user,avg,42.08
+0,Output Token Throughput Per User,tokens/sec/user,min,6.56
+0,Output Token Throughput Per User,tokens/sec/user,max,54.85
+0,Output Token Throughput Per User,tokens/sec/user,sum,4586.72
+0,Output Token Throughput Per User,tokens/sec/user,p1,10.82
+0,Output Token Throughput Per User,tokens/sec/user,p5,17.94
+0,Output Token Throughput Per User,tokens/sec/user,p10,32.34
+0,Output Token Throughput Per User,tokens/sec/user,p25,40.62
+0,Output Token Throughput Per User,tokens/sec/user,p50,43.55
+0,Output Token Throughput Per User,tokens/sec/user,p75,47.52
+0,Output Token Throughput Per User,tokens/sec/user,p90,52.49
+0,Output Token Throughput Per User,tokens/sec/user,p95,53.69
+0,Output Token Throughput Per User,tokens/sec/user,p99,54.66
+0,Output Token Throughput Per User,tokens/sec/user,std,9.59
+0,Prefill Throughput Per User,tokens/sec/user,avg,7901.62
+0,Prefill Throughput Per User,tokens/sec/user,min,191.89
+0,Prefill Throughput Per User,tokens/sec/user,max,26176.63
+0,Prefill Throughput Per User,tokens/sec/user,sum,916587.62
+0,Prefill Throughput Per User,tokens/sec/user,p1,403.03
+0,Prefill Throughput Per User,tokens/sec/user,p5,742.16
+0,Prefill Throughput Per User,tokens/sec/user,p10,1146.27
+0,Prefill Throughput Per User,tokens/sec/user,p25,2263.66
+0,Prefill Throughput Per User,tokens/sec/user,p50,4901.37
+0,Prefill Throughput Per User,tokens/sec/user,p75,11915.90
+0,Prefill Throughput Per User,tokens/sec/user,p90,19575.35
+0,Prefill Throughput Per User,tokens/sec/user,p95,23669.10
+0,Prefill Throughput Per User,tokens/sec/user,p99,25867.36
+0,Prefill Throughput Per User,tokens/sec/user,std,7133.68
+0,Reasoning Token Count,tokens,avg,0.00
+0,Reasoning Token Count,tokens,min,0.00
+0,Reasoning Token Count,tokens,max,0.00
+0,Reasoning Token Count,tokens,sum,0.00
+0,Reasoning Token Count,tokens,p1,0.00
+0,Reasoning Token Count,tokens,p5,0.00
+0,Reasoning Token Count,tokens,p10,0.00
+0,Reasoning Token Count,tokens,p25,0.00
+0,Reasoning Token Count,tokens,p50,0.00
+0,Reasoning Token Count,tokens,p75,0.00
+0,Reasoning Token Count,tokens,p90,0.00
+0,Reasoning Token Count,tokens,p95,0.00
+0,Reasoning Token Count,tokens,p99,0.00
+0,Reasoning Token Count,tokens,std,0.00
+0,Request Count,requests,avg,116.00
+0,Request Latency,ms,avg,5500.40
+0,Request Latency,ms,min,112.32
+0,Request Latency,ms,max,34183.85
+0,Request Latency,ms,sum,638046.61
+0,Request Latency,ms,p1,150.85
+0,Request Latency,ms,p5,256.85
+0,Request Latency,ms,p10,396.12
+0,Request Latency,ms,p25,932.82
+0,Request Latency,ms,p50,2537.83
+0,Request Latency,ms,p75,6769.02
+0,Request Latency,ms,p90,14862.22
+0,Request Latency,ms,p95,22501.54
+0,Request Latency,ms,p99,29876.08
+0,Request Latency,ms,std,7094.81
+0,Request Throughput,requests/sec,avg,2.35
+0,Time to First Output Token,ms,avg,271.25
+0,Time to First Output Token,ms,min,92.10
+0,Time to First Output Token,ms,max,1232.83
+0,Time to First Output Token,ms,sum,31464.87
+0,Time to First Output Token,ms,p1,92.34
+0,Time to First Output Token,ms,p5,98.49
+0,Time to First Output Token,ms,p10,102.37
+0,Time to First Output Token,ms,p25,113.63
+0,Time to First Output Token,ms,p50,188.36
+0,Time to First Output Token,ms,p75,310.02
+0,Time to First Output Token,ms,p90,618.22
+0,Time to First Output Token,ms,p95,794.88
+0,Time to First Output Token,ms,p99,1018.62
+0,Time to First Output Token,ms,std,227.83
+0,Time to First Token,ms,avg,271.25
+0,Time to First Token,ms,min,92.10
+0,Time to First Token,ms,max,1232.83
+0,Time to First Token,ms,sum,31464.87
+0,Time to First Token,ms,p1,92.34
+0,Time to First Token,ms,p5,98.49
+0,Time to First Token,ms,p10,102.37
+0,Time to First Token,ms,p25,113.63
+0,Time to First Token,ms,p50,188.36
+0,Time to First Token,ms,p75,310.02
+0,Time to First Token,ms,p90,618.22
+0,Time to First Token,ms,p95,794.88
+0,Time to First Token,ms,p99,1018.62
+0,Time to First Token,ms,std,227.83
+0,Time to Second Token,ms,avg,53.97
+0,Time to Second Token,ms,min,0.00
+0,Time to Second Token,ms,max,233.03
+0,Time to Second Token,ms,sum,5937.17
+0,Time to Second Token,ms,p1,5.50
+0,Time to Second Token,ms,p5,8.47
+0,Time to Second Token,ms,p10,13.55
+0,Time to Second Token,ms,p25,15.61
+0,Time to Second Token,ms,p50,17.64
+0,Time to Second Token,ms,p75,30.59
+0,Time to Second Token,ms,p90,199.77
+0,Time to Second Token,ms,p95,206.99
+0,Time to Second Token,ms,p99,231.69
+0,Time to Second Token,ms,std,72.98
+0,Total Input Sequence Length,tokens,avg,259123.00
+0,Total Output Sequence Length,tokens,avg,25913.00
+0,Total Output Tokens,tokens,avg,25913.00
+0,Total Reasoning Tokens,tokens,avg,0.00
+0,Total Token Throughput,tokens/sec,avg,5763.14
+0,Total Usage Completion Tokens,tokens,avg,25913.00
+0,Total Usage Prompt Tokens,tokens,avg,259123.00
+0,Total Usage Total Tokens,tokens,avg,285036.00
+0,Usage Completion Tokens,tokens,avg,223.39
+0,Usage Completion Tokens,tokens,min,1.00
+0,Usage Completion Tokens,tokens,max,1455.00
+0,Usage Completion Tokens,tokens,sum,25913.00
+0,Usage Completion Tokens,tokens,p1,1.00
+0,Usage Completion Tokens,tokens,p5,1.75
+0,Usage Completion Tokens,tokens,p10,7.50
+0,Usage Completion Tokens,tokens,p25,23.25
+0,Usage Completion Tokens,tokens,p50,92.50
+0,Usage Completion Tokens,tokens,p75,287.25
+0,Usage Completion Tokens,tokens,p90,623.50
+0,Usage Completion Tokens,tokens,p95,942.75
+0,Usage Completion Tokens,tokens,p99,1280.90
+0,Usage Completion Tokens,tokens,std,305.02
+0,Usage Prompt Tokens,tokens,avg,2233.82
+0,Usage Prompt Tokens,tokens,min,80.00
+0,Usage Prompt Tokens,tokens,max,18100.00
+0,Usage Prompt Tokens,tokens,sum,259123.00
+0,Usage Prompt Tokens,tokens,p1,103.55
+0,Usage Prompt Tokens,tokens,p5,190.00
+0,Usage Prompt Tokens,tokens,p10,230.00
+0,Usage Prompt Tokens,tokens,p25,366.00
+0,Usage Prompt Tokens,tokens,p50,1135.50
+0,Usage Prompt Tokens,tokens,p75,2393.75
+0,Usage Prompt Tokens,tokens,p90,5729.00
+0,Usage Prompt Tokens,tokens,p95,9661.75
+0,Usage Prompt Tokens,tokens,p99,17279.85
+0,Usage Prompt Tokens,tokens,std,3344.24
+0,Usage Reasoning Tokens,tokens,avg,0.00
+0,Usage Reasoning Tokens,tokens,min,0.00
+0,Usage Reasoning Tokens,tokens,max,0.00
+0,Usage Reasoning Tokens,tokens,sum,0.00
+0,Usage Reasoning Tokens,tokens,p1,0.00
+0,Usage Reasoning Tokens,tokens,p5,0.00
+0,Usage Reasoning Tokens,tokens,p10,0.00
+0,Usage Reasoning Tokens,tokens,p25,0.00
+0,Usage Reasoning Tokens,tokens,p50,0.00
+0,Usage Reasoning Tokens,tokens,p75,0.00
+0,Usage Reasoning Tokens,tokens,p90,0.00
+0,Usage Reasoning Tokens,tokens,p95,0.00
+0,Usage Reasoning Tokens,tokens,p99,0.00
+0,Usage Reasoning Tokens,tokens,std,0.00
+0,Usage Total Tokens,tokens,avg,2457.21
+0,Usage Total Tokens,tokens,min,106.00
+0,Usage Total Tokens,tokens,max,18783.00
+0,Usage Total Tokens,tokens,sum,285036.00
+0,Usage Total Tokens,tokens,p1,172.40
+0,Usage Total Tokens,tokens,p5,242.00
+0,Usage Total Tokens,tokens,p10,288.00
+0,Usage Total Tokens,tokens,p25,411.75
+0,Usage Total Tokens,tokens,p50,1302.00
+0,Usage Total Tokens,tokens,p75,2646.25
+0,Usage Total Tokens,tokens,p90,6157.00
+0,Usage Total Tokens,tokens,p95,10087.25
+0,Usage Total Tokens,tokens,p99,17664.35
+0,Usage Total Tokens,tokens,std,3456.91
+1,Benchmark Duration,sec,avg,376.96
+1,HTTP Blocked,ms,avg,0.00
+1,HTTP Blocked,ms,min,0.00
+1,HTTP Blocked,ms,max,0.00
+1,HTTP Blocked,ms,sum,0.00
+1,HTTP Blocked,ms,p1,0.00
+1,HTTP Blocked,ms,p5,0.00
+1,HTTP Blocked,ms,p10,0.00
+1,HTTP Blocked,ms,p25,0.00
+1,HTTP Blocked,ms,p50,0.00
+1,HTTP Blocked,ms,p75,0.00
+1,HTTP Blocked,ms,p90,0.00
+1,HTTP Blocked,ms,p95,0.00
+1,HTTP Blocked,ms,p99,0.00
+1,HTTP Blocked,ms,std,0.00
+1,HTTP Chunks Received,count,avg,392.73
+1,HTTP Chunks Received,count,min,1.00
+1,HTTP Chunks Received,count,max,13678.00
+1,HTTP Chunks Received,count,sum,74226.00
+1,HTTP Chunks Received,count,p1,1.00
+1,HTTP Chunks Received,count,p5,2.00
+1,HTTP Chunks Received,count,p10,5.00
+1,HTTP Chunks Received,count,p25,21.00
+1,HTTP Chunks Received,count,p50,76.00
+1,HTTP Chunks Received,count,p75,293.00
+1,HTTP Chunks Received,count,p90,819.20
+1,HTTP Chunks Received,count,p95,1504.40
+1,HTTP Chunks Received,count,p99,4290.00
+1,HTTP Chunks Received,count,std,1193.74
+1,HTTP Chunks Sent,count,avg,1.00
+1,HTTP Chunks Sent,count,min,1.00
+1,HTTP Chunks Sent,count,max,1.00
+1,HTTP Chunks Sent,count,sum,189.00
+1,HTTP Chunks Sent,count,p1,1.00
+1,HTTP Chunks Sent,count,p5,1.00
+1,HTTP Chunks Sent,count,p10,1.00
+1,HTTP Chunks Sent,count,p25,1.00
+1,HTTP Chunks Sent,count,p50,1.00
+1,HTTP Chunks Sent,count,p75,1.00
+1,HTTP Chunks Sent,count,p90,1.00
+1,HTTP Chunks Sent,count,p95,1.00
+1,HTTP Chunks Sent,count,p99,1.00
+1,HTTP Chunks Sent,count,std,0.00
+1,HTTP Connecting,ms,avg,0.00
+1,HTTP Connecting,ms,min,0.00
+1,HTTP Connecting,ms,max,0.00
+1,HTTP Connecting,ms,sum,0.00
+1,HTTP Connecting,ms,p1,0.00
+1,HTTP Connecting,ms,p5,0.00
+1,HTTP Connecting,ms,p10,0.00
+1,HTTP Connecting,ms,p25,0.00
+1,HTTP Connecting,ms,p50,0.00
+1,HTTP Connecting,ms,p75,0.00
+1,HTTP Connecting,ms,p90,0.00
+1,HTTP Connecting,ms,p95,0.00
+1,HTTP Connecting,ms,p99,0.00
+1,HTTP Connecting,ms,std,0.00
+1,HTTP Connection Overhead,ms,avg,0.00
+1,HTTP Connection Overhead,ms,min,0.00
+1,HTTP Connection Overhead,ms,max,0.00
+1,HTTP Connection Overhead,ms,sum,0.00
+1,HTTP Connection Overhead,ms,p1,0.00
+1,HTTP Connection Overhead,ms,p5,0.00
+1,HTTP Connection Overhead,ms,p10,0.00
+1,HTTP Connection Overhead,ms,p25,0.00
+1,HTTP Connection Overhead,ms,p50,0.00
+1,HTTP Connection Overhead,ms,p75,0.00
+1,HTTP Connection Overhead,ms,p90,0.00
+1,HTTP Connection Overhead,ms,p95,0.00
+1,HTTP Connection Overhead,ms,p99,0.00
+1,HTTP Connection Overhead,ms,std,0.00
+1,HTTP Connection Reused,ratio,avg,1.00
+1,HTTP Connection Reused,ratio,min,1.00
+1,HTTP Connection Reused,ratio,max,1.00
+1,HTTP Connection Reused,ratio,sum,189.00
+1,HTTP Connection Reused,ratio,p1,1.00
+1,HTTP Connection Reused,ratio,p5,1.00
+1,HTTP Connection Reused,ratio,p10,1.00
+1,HTTP Connection Reused,ratio,p25,1.00
+1,HTTP Connection Reused,ratio,p50,1.00
+1,HTTP Connection Reused,ratio,p75,1.00
+1,HTTP Connection Reused,ratio,p90,1.00
+1,HTTP Connection Reused,ratio,p95,1.00
+1,HTTP Connection Reused,ratio,p99,1.00
+1,HTTP Connection Reused,ratio,std,0.00
+1,HTTP Data Received,KB,avg,78.86
+1,HTTP Data Received,KB,min,0.72
+1,HTTP Data Received,KB,max,2711.84
+1,HTTP Data Received,KB,sum,14903.95
+1,HTTP Data Received,KB,p1,0.72
+1,HTTP Data Received,KB,p5,0.92
+1,HTTP Data Received,KB,p10,1.49
+1,HTTP Data Received,KB,p25,4.73
+1,HTTP Data Received,KB,p50,15.70
+1,HTTP Data Received,KB,p75,59.37
+1,HTTP Data Received,KB,p90,165.38
+1,HTTP Data Received,KB,p95,303.14
+1,HTTP Data Received,KB,p99,855.00
+1,HTTP Data Received,KB,std,237.07
+1,HTTP Data Sent,KB,avg,9.09
+1,HTTP Data Sent,KB,min,0.33
+1,HTTP Data Sent,KB,max,73.83
+1,HTTP Data Sent,KB,sum,1718.17
+1,HTTP Data Sent,KB,p1,0.37
+1,HTTP Data Sent,KB,p5,0.56
+1,HTTP Data Sent,KB,p10,1.01
+1,HTTP Data Sent,KB,p25,1.69
+1,HTTP Data Sent,KB,p50,4.98
+1,HTTP Data Sent,KB,p75,8.43
+1,HTTP Data Sent,KB,p90,24.48
+1,HTTP Data Sent,KB,p95,41.42
+1,HTTP Data Sent,KB,p99,60.38
+1,HTTP Data Sent,KB,std,13.27
+1,HTTP DNS Lookup,ms,avg,0.00
+1,HTTP DNS Lookup,ms,min,0.00
+1,HTTP DNS Lookup,ms,max,0.00
+1,HTTP DNS Lookup,ms,sum,0.00
+1,HTTP DNS Lookup,ms,p1,0.00
+1,HTTP DNS Lookup,ms,p5,0.00
+1,HTTP DNS Lookup,ms,p10,0.00
+1,HTTP DNS Lookup,ms,p25,0.00
+1,HTTP DNS Lookup,ms,p50,0.00
+1,HTTP DNS Lookup,ms,p75,0.00
+1,HTTP DNS Lookup,ms,p90,0.00
+1,HTTP DNS Lookup,ms,p95,0.00
+1,HTTP DNS Lookup,ms,p99,0.00
+1,HTTP DNS Lookup,ms,std,0.00
+1,HTTP Duration (excl. conn),ms,avg,9227.20
+1,HTTP Duration (excl. conn),ms,min,92.31
+1,HTTP Duration (excl. conn),ms,max,320117.38
+1,HTTP Duration (excl. conn),ms,sum,1743941.27
+1,HTTP Duration (excl. conn),ms,p1,105.00
+1,HTTP Duration (excl. conn),ms,p5,166.90
+1,HTTP Duration (excl. conn),ms,p10,265.17
+1,HTTP Duration (excl. conn),ms,p25,615.90
+1,HTTP Duration (excl. conn),ms,p50,1975.18
+1,HTTP Duration (excl. conn),ms,p75,6988.53
+1,HTTP Duration (excl. conn),ms,p90,19715.48
+1,HTTP Duration (excl. conn),ms,p95,34905.18
+1,HTTP Duration (excl. conn),ms,p99,97511.22
+1,HTTP Duration (excl. conn),ms,std,27745.83
+1,HTTP Receiving,ms,avg,9038.45
+1,HTTP Receiving,ms,min,0.00
+1,HTTP Receiving,ms,max,319947.91
+1,HTTP Receiving,ms,sum,1708266.87
+1,HTTP Receiving,ms,p1,0.00
+1,HTTP Receiving,ms,p5,23.28
+1,HTTP Receiving,ms,p10,90.52
+1,HTTP Receiving,ms,p25,421.66
+1,HTTP Receiving,ms,p50,1767.19
+1,HTTP Receiving,ms,p75,6889.25
+1,HTTP Receiving,ms,p90,19335.82
+1,HTTP Receiving,ms,p95,34761.93
+1,HTTP Receiving,ms,p99,97237.39
+1,HTTP Receiving,ms,std,27734.00
+1,HTTP Sending,ms,avg,0.07
+1,HTTP Sending,ms,min,0.06
+1,HTTP Sending,ms,max,0.10
+1,HTTP Sending,ms,sum,12.62
+1,HTTP Sending,ms,p1,0.06
+1,HTTP Sending,ms,p5,0.06
+1,HTTP Sending,ms,p10,0.06
+1,HTTP Sending,ms,p25,0.06
+1,HTTP Sending,ms,p50,0.07
+1,HTTP Sending,ms,p75,0.07
+1,HTTP Sending,ms,p90,0.07
+1,HTTP Sending,ms,p95,0.07
+1,HTTP Sending,ms,p99,0.08
+1,HTTP Sending,ms,std,0.00
+1,HTTP Total Time,ms,avg,9227.20
+1,HTTP Total Time,ms,min,92.31
+1,HTTP Total Time,ms,max,320117.38
+1,HTTP Total Time,ms,sum,1743941.27
+1,HTTP Total Time,ms,p1,105.00
+1,HTTP Total Time,ms,p5,166.90
+1,HTTP Total Time,ms,p10,265.17
+1,HTTP Total Time,ms,p25,615.90
+1,HTTP Total Time,ms,p50,1975.18
+1,HTTP Total Time,ms,p75,6988.53
+1,HTTP Total Time,ms,p90,19715.48
+1,HTTP Total Time,ms,p95,34905.18
+1,HTTP Total Time,ms,p99,97511.22
+1,HTTP Total Time,ms,std,27745.83
+1,HTTP Waiting (TTFB),ms,avg,188.69
+1,HTTP Waiting (TTFB),ms,min,89.49
+1,HTTP Waiting (TTFB),ms,max,731.03
+1,HTTP Waiting (TTFB),ms,sum,35661.78
+1,HTTP Waiting (TTFB),ms,p1,91.97
+1,HTTP Waiting (TTFB),ms,p5,98.11
+1,HTTP Waiting (TTFB),ms,p10,101.56
+1,HTTP Waiting (TTFB),ms,p25,108.17
+1,HTTP Waiting (TTFB),ms,p50,144.27
+1,HTTP Waiting (TTFB),ms,p75,204.89
+1,HTTP Waiting (TTFB),ms,p90,396.27
+1,HTTP Waiting (TTFB),ms,p95,489.35
+1,HTTP Waiting (TTFB),ms,p99,619.18
+1,HTTP Waiting (TTFB),ms,std,124.70
+1,Input Sequence Length,tokens,avg,2069.59
+1,Input Sequence Length,tokens,min,77.00
+1,Input Sequence Length,tokens,max,16928.00
+1,Input Sequence Length,tokens,sum,391153.00
+1,Input Sequence Length,tokens,p1,86.00
+1,Input Sequence Length,tokens,p5,130.80
+1,Input Sequence Length,tokens,p10,230.00
+1,Input Sequence Length,tokens,p25,390.00
+1,Input Sequence Length,tokens,p50,1142.00
+1,Input Sequence Length,tokens,p75,1894.00
+1,Input Sequence Length,tokens,p90,5566.00
+1,Input Sequence Length,tokens,p95,9441.60
+1,Input Sequence Length,tokens,p99,13725.96
+1,Input Sequence Length,tokens,std,3027.52
+1,Inter Chunk Latency,ms,avg,22.14
+1,Inter Chunk Latency,ms,min,0.00
+1,Inter Chunk Latency,ms,max,774.86
+1,Inter Chunk Latency,ms,sum,1708266.98
+1,Inter Chunk Latency,ms,p1,0.00
+1,Inter Chunk Latency,ms,p5,5.91
+1,Inter Chunk Latency,ms,p10,12.51
+1,Inter Chunk Latency,ms,p25,16.66
+1,Inter Chunk Latency,ms,p50,18.76
+1,Inter Chunk Latency,ms,p75,20.86
+1,Inter Chunk Latency,ms,p90,25.13
+1,Inter Chunk Latency,ms,p95,46.79
+1,Inter Chunk Latency,ms,p99,136.27
+1,Inter Chunk Latency,ms,std,23.72
+1,Inter Token Latency,ms,avg,22.42
+1,Inter Token Latency,ms,min,9.97
+1,Inter Token Latency,ms,max,81.93
+1,Inter Token Latency,ms,sum,4080.91
+1,Inter Token Latency,ms,p1,17.16
+1,Inter Token Latency,ms,p5,18.44
+1,Inter Token Latency,ms,p10,18.71
+1,Inter Token Latency,ms,p25,19.72
+1,Inter Token Latency,ms,p50,21.65
+1,Inter Token Latency,ms,p75,22.63
+1,Inter Token Latency,ms,p90,24.98
+1,Inter Token Latency,ms,p95,27.69
+1,Inter Token Latency,ms,p99,53.00
+1,Inter Token Latency,ms,std,6.60
+1,OSL Mismatch Count,requests,avg,0.00
+1,OSL Mismatch Diff %,%,avg,0.00
+1,OSL Mismatch Diff %,%,min,0.00
+1,OSL Mismatch Diff %,%,max,0.00
+1,OSL Mismatch Diff %,%,sum,0.00
+1,OSL Mismatch Diff %,%,p1,0.00
+1,OSL Mismatch Diff %,%,p5,0.00
+1,OSL Mismatch Diff %,%,p10,0.00
+1,OSL Mismatch Diff %,%,p25,0.00
+1,OSL Mismatch Diff %,%,p50,0.00
+1,OSL Mismatch Diff %,%,p75,0.00
+1,OSL Mismatch Diff %,%,p90,0.00
+1,OSL Mismatch Diff %,%,p95,0.00
+1,OSL Mismatch Diff %,%,p99,0.00
+1,OSL Mismatch Diff %,%,std,0.00
+1,Output Sequence Length,tokens,avg,409.34
+1,Output Sequence Length,tokens,min,1.00
+1,Output Sequence Length,tokens,max,14142.00
+1,Output Sequence Length,tokens,sum,77365.00
+1,Output Sequence Length,tokens,p1,1.00
+1,Output Sequence Length,tokens,p5,2.00
+1,Output Sequence Length,tokens,p10,5.00
+1,Output Sequence Length,tokens,p25,22.00
+1,Output Sequence Length,tokens,p50,79.00
+1,Output Sequence Length,tokens,p75,311.00
+1,Output Sequence Length,tokens,p90,866.60
+1,Output Sequence Length,tokens,p95,1575.40
+1,Output Sequence Length,tokens,p99,4464.72
+1,Output Sequence Length,tokens,std,1237.42
+1,Output Token Count,tokens,avg,409.34
+1,Output Token Count,tokens,min,1.00
+1,Output Token Count,tokens,max,14142.00
+1,Output Token Count,tokens,sum,77365.00
+1,Output Token Count,tokens,p1,1.00
+1,Output Token Count,tokens,p5,2.00
+1,Output Token Count,tokens,p10,5.00
+1,Output Token Count,tokens,p25,22.00
+1,Output Token Count,tokens,p50,79.00
+1,Output Token Count,tokens,p75,311.00
+1,Output Token Count,tokens,p90,866.60
+1,Output Token Count,tokens,p95,1575.40
+1,Output Token Count,tokens,p99,4464.72
+1,Output Token Count,tokens,std,1237.42
+1,Output Token Throughput,tokens/sec,avg,205.24
+1,Output Token Throughput Per User,tokens/sec/user,avg,46.49
+1,Output Token Throughput Per User,tokens/sec/user,min,12.21
+1,Output Token Throughput Per User,tokens/sec/user,max,100.28
+1,Output Token Throughput Per User,tokens/sec/user,sum,8461.92
+1,Output Token Throughput Per User,tokens/sec/user,p1,18.96
+1,Output Token Throughput Per User,tokens/sec/user,p5,36.12
+1,Output Token Throughput Per User,tokens/sec/user,p10,40.03
+1,Output Token Throughput Per User,tokens/sec/user,p25,44.18
+1,Output Token Throughput Per User,tokens/sec/user,p50,46.19
+1,Output Token Throughput Per User,tokens/sec/user,p75,50.70
+1,Output Token Throughput Per User,tokens/sec/user,p90,53.45
+1,Output Token Throughput Per User,tokens/sec/user,p95,54.24
+1,Output Token Throughput Per User,tokens/sec/user,p99,58.28
+1,Output Token Throughput Per User,tokens/sec/user,std,7.86
+1,Prefill Throughput Per User,tokens/sec/user,avg,8742.48
+1,Prefill Throughput Per User,tokens/sec/user,min,257.69
+1,Prefill Throughput Per User,tokens/sec/user,max,27871.06
+1,Prefill Throughput Per User,tokens/sec/user,sum,1652327.94
+1,Prefill Throughput Per User,tokens/sec/user,p1,767.88
+1,Prefill Throughput Per User,tokens/sec/user,p5,1043.83
+1,Prefill Throughput Per User,tokens/sec/user,p10,1626.45
+1,Prefill Throughput Per User,tokens/sec/user,p25,3037.48
+1,Prefill Throughput Per User,tokens/sec/user,p50,7425.39
+1,Prefill Throughput Per User,tokens/sec/user,p75,11999.64
+1,Prefill Throughput Per User,tokens/sec/user,p90,20188.01
+1,Prefill Throughput Per User,tokens/sec/user,p95,23559.35
+1,Prefill Throughput Per User,tokens/sec/user,p99,26725.53
+1,Prefill Throughput Per User,tokens/sec/user,std,6911.76
+1,Reasoning Token Count,tokens,avg,0.00
+1,Reasoning Token Count,tokens,min,0.00
+1,Reasoning Token Count,tokens,max,0.00
+1,Reasoning Token Count,tokens,sum,0.00
+1,Reasoning Token Count,tokens,p1,0.00
+1,Reasoning Token Count,tokens,p5,0.00
+1,Reasoning Token Count,tokens,p10,0.00
+1,Reasoning Token Count,tokens,p25,0.00
+1,Reasoning Token Count,tokens,p50,0.00
+1,Reasoning Token Count,tokens,p75,0.00
+1,Reasoning Token Count,tokens,p90,0.00
+1,Reasoning Token Count,tokens,p95,0.00
+1,Reasoning Token Count,tokens,p99,0.00
+1,Reasoning Token Count,tokens,std,0.00
+1,Request Count,requests,avg,189.00
+1,Request Latency,ms,avg,9227.23
+1,Request Latency,ms,min,92.34
+1,Request Latency,ms,max,320117.41
+1,Request Latency,ms,sum,1743947.02
+1,Request Latency,ms,p1,105.03
+1,Request Latency,ms,p5,166.93
+1,Request Latency,ms,p10,265.19
+1,Request Latency,ms,p25,615.93
+1,Request Latency,ms,p50,1975.21
+1,Request Latency,ms,p75,6988.56
+1,Request Latency,ms,p90,19715.52
+1,Request Latency,ms,p95,34905.21
+1,Request Latency,ms,p99,97511.26
+1,Request Latency,ms,std,27745.83
+1,Request Throughput,requests/sec,avg,0.50
+1,Time to First Output Token,ms,avg,188.78
+1,Time to First Output Token,ms,min,89.58
+1,Time to First Output Token,ms,max,731.12
+1,Time to First Output Token,ms,sum,35680.04
+1,Time to First Output Token,ms,p1,92.06
+1,Time to First Output Token,ms,p5,98.20
+1,Time to First Output Token,ms,p10,101.66
+1,Time to First Output Token,ms,p25,108.26
+1,Time to First Output Token,ms,p50,144.37
+1,Time to First Output Token,ms,p75,204.99
+1,Time to First Output Token,ms,p90,396.37
+1,Time to First Output Token,ms,p95,489.45
+1,Time to First Output Token,ms,p99,619.27
+1,Time to First Output Token,ms,std,124.70
+1,Time to First Token,ms,avg,188.78
+1,Time to First Token,ms,min,89.58
+1,Time to First Token,ms,max,731.12
+1,Time to First Token,ms,sum,35680.04
+1,Time to First Token,ms,p1,92.06
+1,Time to First Token,ms,p5,98.20
+1,Time to First Token,ms,p10,101.66
+1,Time to First Token,ms,p25,108.26
+1,Time to First Token,ms,p50,144.37
+1,Time to First Token,ms,p75,204.99
+1,Time to First Token,ms,p90,396.37
+1,Time to First Token,ms,p95,489.45
+1,Time to First Token,ms,p99,619.27
+1,Time to First Token,ms,std,124.70
+1,Time to Second Token,ms,avg,24.67
+1,Time to Second Token,ms,min,0.00
+1,Time to Second Token,ms,max,207.97
+1,Time to Second Token,ms,sum,4490.83
+1,Time to Second Token,ms,p1,0.00
+1,Time to Second Token,ms,p5,7.34
+1,Time to Second Token,ms,p10,10.71
+1,Time to Second Token,ms,p25,14.81
+1,Time to Second Token,ms,p50,17.35
+1,Time to Second Token,ms,p75,19.20
+1,Time to Second Token,ms,p90,31.39
+1,Time to Second Token,ms,p95,81.66
+1,Time to Second Token,ms,p99,201.17
+1,Time to Second Token,ms,std,32.90
+1,Total Input Sequence Length,tokens,avg,391153.00
+1,Total Output Sequence Length,tokens,avg,77365.00
+1,Total Output Tokens,tokens,avg,77365.00
+1,Total Reasoning Tokens,tokens,avg,0.00
+1,Total Token Throughput,tokens/sec,avg,1242.89
+1,Total Usage Completion Tokens,tokens,avg,77365.00
+1,Total Usage Prompt Tokens,tokens,avg,391153.00
+1,Total Usage Total Tokens,tokens,avg,468518.00
+1,Usage Completion Tokens,tokens,avg,409.34
+1,Usage Completion Tokens,tokens,min,1.00
+1,Usage Completion Tokens,tokens,max,14142.00
+1,Usage Completion Tokens,tokens,sum,77365.00
+1,Usage Completion Tokens,tokens,p1,1.00
+1,Usage Completion Tokens,tokens,p5,2.00
+1,Usage Completion Tokens,tokens,p10,5.00
+1,Usage Completion Tokens,tokens,p25,22.00
+1,Usage Completion Tokens,tokens,p50,79.00
+1,Usage Completion Tokens,tokens,p75,311.00
+1,Usage Completion Tokens,tokens,p90,866.60
+1,Usage Completion Tokens,tokens,p95,1575.40
+1,Usage Completion Tokens,tokens,p99,4464.72
+1,Usage Completion Tokens,tokens,std,1237.42
+1,Usage Prompt Tokens,tokens,avg,2069.59
+1,Usage Prompt Tokens,tokens,min,77.00
+1,Usage Prompt Tokens,tokens,max,16928.00
+1,Usage Prompt Tokens,tokens,sum,391153.00
+1,Usage Prompt Tokens,tokens,p1,86.00
+1,Usage Prompt Tokens,tokens,p5,130.80
+1,Usage Prompt Tokens,tokens,p10,230.00
+1,Usage Prompt Tokens,tokens,p25,390.00
+1,Usage Prompt Tokens,tokens,p50,1142.00
+1,Usage Prompt Tokens,tokens,p75,1894.00
+1,Usage Prompt Tokens,tokens,p90,5566.00
+1,Usage Prompt Tokens,tokens,p95,9441.60
+1,Usage Prompt Tokens,tokens,p99,13725.96
+1,Usage Prompt Tokens,tokens,std,3027.52
+1,Usage Reasoning Tokens,tokens,avg,0.00
+1,Usage Reasoning Tokens,tokens,min,0.00
+1,Usage Reasoning Tokens,tokens,max,0.00
+1,Usage Reasoning Tokens,tokens,sum,0.00
+1,Usage Reasoning Tokens,tokens,p1,0.00
+1,Usage Reasoning Tokens,tokens,p5,0.00
+1,Usage Reasoning Tokens,tokens,p10,0.00
+1,Usage Reasoning Tokens,tokens,p25,0.00
+1,Usage Reasoning Tokens,tokens,p50,0.00
+1,Usage Reasoning Tokens,tokens,p75,0.00
+1,Usage Reasoning Tokens,tokens,p90,0.00
+1,Usage Reasoning Tokens,tokens,p95,0.00
+1,Usage Reasoning Tokens,tokens,p99,0.00
+1,Usage Reasoning Tokens,tokens,std,0.00
+1,Usage Total Tokens,tokens,avg,2478.93
+1,Usage Total Tokens,tokens,min,87.00
+1,Usage Total Tokens,tokens,max,17045.00
+1,Usage Total Tokens,tokens,sum,468518.00
+1,Usage Total Tokens,tokens,p1,89.76
+1,Usage Total Tokens,tokens,p5,218.20
+1,Usage Total Tokens,tokens,p10,282.80
+1,Usage Total Tokens,tokens,p25,448.00
+1,Usage Total Tokens,tokens,p50,1311.00
+1,Usage Total Tokens,tokens,p75,2340.00
+1,Usage Total Tokens,tokens,p90,6960.80
+1,Usage Total Tokens,tokens,p95,11403.00
+1,Usage Total Tokens,tokens,p99,15707.32
+1,Usage Total Tokens,tokens,std,3449.39
+2,Benchmark Duration,sec,avg,330.43
+2,HTTP Blocked,ms,avg,0.00
+2,HTTP Blocked,ms,min,0.00
+2,HTTP Blocked,ms,max,0.00
+2,HTTP Blocked,ms,sum,0.00
+2,HTTP Blocked,ms,p1,0.00
+2,HTTP Blocked,ms,p5,0.00
+2,HTTP Blocked,ms,p10,0.00
+2,HTTP Blocked,ms,p25,0.00
+2,HTTP Blocked,ms,p50,0.00
+2,HTTP Blocked,ms,p75,0.00
+2,HTTP Blocked,ms,p90,0.00
+2,HTTP Blocked,ms,p95,0.00
+2,HTTP Blocked,ms,p99,0.00
+2,HTTP Blocked,ms,std,0.00
+2,HTTP Chunks Received,count,avg,423.74
+2,HTTP Chunks Received,count,min,1.00
+2,HTTP Chunks Received,count,max,13466.00
+2,HTTP Chunks Received,count,sum,65256.00
+2,HTTP Chunks Received,count,p1,1.00
+2,HTTP Chunks Received,count,p5,1.00
+2,HTTP Chunks Received,count,p10,8.00
+2,HTTP Chunks Received,count,p25,28.25
+2,HTTP Chunks Received,count,p50,83.50
+2,HTTP Chunks Received,count,p75,242.50
+2,HTTP Chunks Received,count,p90,986.30
+2,HTTP Chunks Received,count,p95,1823.65
+2,HTTP Chunks Received,count,p99,5630.48
+2,HTTP Chunks Received,count,std,1321.95
+2,HTTP Chunks Sent,count,avg,1.00
+2,HTTP Chunks Sent,count,min,1.00
+2,HTTP Chunks Sent,count,max,1.00
+2,HTTP Chunks Sent,count,sum,154.00
+2,HTTP Chunks Sent,count,p1,1.00
+2,HTTP Chunks Sent,count,p5,1.00
+2,HTTP Chunks Sent,count,p10,1.00
+2,HTTP Chunks Sent,count,p25,1.00
+2,HTTP Chunks Sent,count,p50,1.00
+2,HTTP Chunks Sent,count,p75,1.00
+2,HTTP Chunks Sent,count,p90,1.00
+2,HTTP Chunks Sent,count,p95,1.00
+2,HTTP Chunks Sent,count,p99,1.00
+2,HTTP Chunks Sent,count,std,0.00
+2,HTTP Connecting,ms,avg,0.00
+2,HTTP Connecting,ms,min,0.00
+2,HTTP Connecting,ms,max,0.00
+2,HTTP Connecting,ms,sum,0.00
+2,HTTP Connecting,ms,p1,0.00
+2,HTTP Connecting,ms,p5,0.00
+2,HTTP Connecting,ms,p10,0.00
+2,HTTP Connecting,ms,p25,0.00
+2,HTTP Connecting,ms,p50,0.00
+2,HTTP Connecting,ms,p75,0.00
+2,HTTP Connecting,ms,p90,0.00
+2,HTTP Connecting,ms,p95,0.00
+2,HTTP Connecting,ms,p99,0.00
+2,HTTP Connecting,ms,std,0.00
+2,HTTP Connection Overhead,ms,avg,0.00
+2,HTTP Connection Overhead,ms,min,0.00
+2,HTTP Connection Overhead,ms,max,0.00
+2,HTTP Connection Overhead,ms,sum,0.00
+2,HTTP Connection Overhead,ms,p1,0.00
+2,HTTP Connection Overhead,ms,p5,0.00
+2,HTTP Connection Overhead,ms,p10,0.00
+2,HTTP Connection Overhead,ms,p25,0.00
+2,HTTP Connection Overhead,ms,p50,0.00
+2,HTTP Connection Overhead,ms,p75,0.00
+2,HTTP Connection Overhead,ms,p90,0.00
+2,HTTP Connection Overhead,ms,p95,0.00
+2,HTTP Connection Overhead,ms,p99,0.00
+2,HTTP Connection Overhead,ms,std,0.00
+2,HTTP Connection Reused,ratio,avg,1.00
+2,HTTP Connection Reused,ratio,min,1.00
+2,HTTP Connection Reused,ratio,max,1.00
+2,HTTP Connection Reused,ratio,sum,154.00
+2,HTTP Connection Reused,ratio,p1,1.00
+2,HTTP Connection Reused,ratio,p5,1.00
+2,HTTP Connection Reused,ratio,p10,1.00
+2,HTTP Connection Reused,ratio,p25,1.00
+2,HTTP Connection Reused,ratio,p50,1.00
+2,HTTP Connection Reused,ratio,p75,1.00
+2,HTTP Connection Reused,ratio,p90,1.00
+2,HTTP Connection Reused,ratio,p95,1.00
+2,HTTP Connection Reused,ratio,p99,1.00
+2,HTTP Connection Reused,ratio,std,0.00
+2,HTTP Data Received,KB,avg,85.06
+2,HTTP Data Received,KB,min,0.72
+2,HTTP Data Received,KB,max,2671.26
+2,HTTP Data Received,KB,sum,13098.95
+2,HTTP Data Received,KB,p1,0.72
+2,HTTP Data Received,KB,p5,0.73
+2,HTTP Data Received,KB,p10,2.07
+2,HTTP Data Received,KB,p25,6.33
+2,HTTP Data Received,KB,p50,16.94
+2,HTTP Data Received,KB,p75,48.08
+2,HTTP Data Received,KB,p90,200.63
+2,HTTP Data Received,KB,p95,367.18
+2,HTTP Data Received,KB,p99,1114.29
+2,HTTP Data Received,KB,std,262.40
+2,HTTP Data Sent,KB,avg,9.62
+2,HTTP Data Sent,KB,min,0.28
+2,HTTP Data Sent,KB,max,58.87
+2,HTTP Data Sent,KB,sum,1481.63
+2,HTTP Data Sent,KB,p1,0.33
+2,HTTP Data Sent,KB,p5,0.50
+2,HTTP Data Sent,KB,p10,0.98
+2,HTTP Data Sent,KB,p25,1.50
+2,HTTP Data Sent,KB,p50,3.80
+2,HTTP Data Sent,KB,p75,7.36
+2,HTTP Data Sent,KB,p90,33.64
+2,HTTP Data Sent,KB,p95,53.46
+2,HTTP Data Sent,KB,p99,57.47
+2,HTTP Data Sent,KB,std,15.18
+2,HTTP DNS Lookup,ms,avg,0.00
+2,HTTP DNS Lookup,ms,min,0.00
+2,HTTP DNS Lookup,ms,max,0.00
+2,HTTP DNS Lookup,ms,sum,0.00
+2,HTTP DNS Lookup,ms,p1,0.00
+2,HTTP DNS Lookup,ms,p5,0.00
+2,HTTP DNS Lookup,ms,p10,0.00
+2,HTTP DNS Lookup,ms,p25,0.00
+2,HTTP DNS Lookup,ms,p50,0.00
+2,HTTP DNS Lookup,ms,p75,0.00
+2,HTTP DNS Lookup,ms,p90,0.00
+2,HTTP DNS Lookup,ms,p95,0.00
+2,HTTP DNS Lookup,ms,p99,0.00
+2,HTTP DNS Lookup,ms,std,0.00
+2,HTTP Duration (excl. conn),ms,avg,9869.56
+2,HTTP Duration (excl. conn),ms,min,91.37
+2,HTTP Duration (excl. conn),ms,max,315897.49
+2,HTTP Duration (excl. conn),ms,sum,1519912.24
+2,HTTP Duration (excl. conn),ms,p1,104.99
+2,HTTP Duration (excl. conn),ms,p5,130.94
+2,HTTP Duration (excl. conn),ms,p10,300.31
+2,HTTP Duration (excl. conn),ms,p25,717.63
+2,HTTP Duration (excl. conn),ms,p50,1875.83
+2,HTTP Duration (excl. conn),ms,p75,5311.52
+2,HTTP Duration (excl. conn),ms,p90,23106.91
+2,HTTP Duration (excl. conn),ms,p95,41923.43
+2,HTTP Duration (excl. conn),ms,p99,131153.33
+2,HTTP Duration (excl. conn),ms,std,30866.93
+2,HTTP Receiving,ms,avg,9697.10
+2,HTTP Receiving,ms,min,0.00
+2,HTTP Receiving,ms,max,315787.08
+2,HTTP Receiving,ms,sum,1493354.05
+2,HTTP Receiving,ms,p1,0.00
+2,HTTP Receiving,ms,p5,0.00
+2,HTTP Receiving,ms,p10,131.74
+2,HTTP Receiving,ms,p25,601.84
+2,HTTP Receiving,ms,p50,1729.23
+2,HTTP Receiving,ms,p75,5202.30
+2,HTTP Receiving,ms,p90,22680.65
+2,HTTP Receiving,ms,p95,41805.67
+2,HTTP Receiving,ms,p99,131041.08
+2,HTTP Receiving,ms,std,30865.05
+2,HTTP Sending,ms,avg,0.07
+2,HTTP Sending,ms,min,0.06
+2,HTTP Sending,ms,max,0.08
+2,HTTP Sending,ms,sum,10.26
+2,HTTP Sending,ms,p1,0.06
+2,HTTP Sending,ms,p5,0.06
+2,HTTP Sending,ms,p10,0.06
+2,HTTP Sending,ms,p25,0.06
+2,HTTP Sending,ms,p50,0.07
+2,HTTP Sending,ms,p75,0.07
+2,HTTP Sending,ms,p90,0.07
+2,HTTP Sending,ms,p95,0.07
+2,HTTP Sending,ms,p99,0.08
+2,HTTP Sending,ms,std,0.00
+2,HTTP Total Time,ms,avg,9869.56
+2,HTTP Total Time,ms,min,91.37
+2,HTTP Total Time,ms,max,315897.49
+2,HTTP Total Time,ms,sum,1519912.24
+2,HTTP Total Time,ms,p1,104.99
+2,HTTP Total Time,ms,p5,130.94
+2,HTTP Total Time,ms,p10,300.31
+2,HTTP Total Time,ms,p25,717.63
+2,HTTP Total Time,ms,p50,1875.83
+2,HTTP Total Time,ms,p75,5311.52
+2,HTTP Total Time,ms,p90,23106.91
+2,HTTP Total Time,ms,p95,41923.43
+2,HTTP Total Time,ms,p99,131153.33
+2,HTTP Total Time,ms,std,30866.93
+2,HTTP Waiting (TTFB),ms,avg,172.39
+2,HTTP Waiting (TTFB),ms,min,89.91
+2,HTTP Waiting (TTFB),ms,max,548.38
+2,HTTP Waiting (TTFB),ms,sum,26547.93
+2,HTTP Waiting (TTFB),ms,p1,90.54
+2,HTTP Waiting (TTFB),ms,p5,96.55
+2,HTTP Waiting (TTFB),ms,p10,100.11
+2,HTTP Waiting (TTFB),ms,p25,108.88
+2,HTTP Waiting (TTFB),ms,p50,128.61
+2,HTTP Waiting (TTFB),ms,p75,180.13
+2,HTTP Waiting (TTFB),ms,p90,334.45
+2,HTTP Waiting (TTFB),ms,p95,448.68
+2,HTTP Waiting (TTFB),ms,p99,482.01
+2,HTTP Waiting (TTFB),ms,std,104.49
+2,Input Sequence Length,tokens,avg,2191.97
+2,Input Sequence Length,tokens,min,70.00
+2,Input Sequence Length,tokens,max,13472.00
+2,Input Sequence Length,tokens,sum,337563.00
+2,Input Sequence Length,tokens,p1,80.36
+2,Input Sequence Length,tokens,p5,118.00
+2,Input Sequence Length,tokens,p10,230.00
+2,Input Sequence Length,tokens,p25,342.00
+2,Input Sequence Length,tokens,p50,870.00
+2,Input Sequence Length,tokens,p75,1690.00
+2,Input Sequence Length,tokens,p90,7690.40
+2,Input Sequence Length,tokens,p95,12108.05
+2,Input Sequence Length,tokens,p99,13103.41
+2,Input Sequence Length,tokens,std,3456.45
+2,Inter Chunk Latency,ms,avg,22.01
+2,Inter Chunk Latency,ms,min,0.00
+2,Inter Chunk Latency,ms,max,753.41
+2,Inter Chunk Latency,ms,sum,1493354.12
+2,Inter Chunk Latency,ms,p1,0.00
+2,Inter Chunk Latency,ms,p5,5.96
+2,Inter Chunk Latency,ms,p10,13.06
+2,Inter Chunk Latency,ms,p25,16.99
+2,Inter Chunk Latency,ms,p50,19.10
+2,Inter Chunk Latency,ms,p75,21.30
+2,Inter Chunk Latency,ms,p90,25.12
+2,Inter Chunk Latency,ms,p95,36.83
+2,Inter Chunk Latency,ms,p99,128.90
+2,Inter Chunk Latency,ms,std,23.77
+2,Inter Token Latency,ms,avg,20.93
+2,Inter Token Latency,ms,min,0.00
+2,Inter Token Latency,ms,max,30.22
+2,Inter Token Latency,ms,sum,3034.74
+2,Inter Token Latency,ms,p1,15.06
+2,Inter Token Latency,ms,p5,18.43
+2,Inter Token Latency,ms,p10,18.68
+2,Inter Token Latency,ms,p25,19.77
+2,Inter Token Latency,ms,p50,21.04
+2,Inter Token Latency,ms,p75,21.97
+2,Inter Token Latency,ms,p90,23.30
+2,Inter Token Latency,ms,p95,24.40
+2,Inter Token Latency,ms,p99,28.34
+2,Inter Token Latency,ms,std,2.74
+2,OSL Mismatch Count,requests,avg,0.00
+2,OSL Mismatch Diff %,%,avg,0.00
+2,OSL Mismatch Diff %,%,min,0.00
+2,OSL Mismatch Diff %,%,max,0.00
+2,OSL Mismatch Diff %,%,sum,0.00
+2,OSL Mismatch Diff %,%,p1,0.00
+2,OSL Mismatch Diff %,%,p5,0.00
+2,OSL Mismatch Diff %,%,p10,0.00
+2,OSL Mismatch Diff %,%,p25,0.00
+2,OSL Mismatch Diff %,%,p50,0.00
+2,OSL Mismatch Diff %,%,p75,0.00
+2,OSL Mismatch Diff %,%,p90,0.00
+2,OSL Mismatch Diff %,%,p95,0.00
+2,OSL Mismatch Diff %,%,p99,0.00
+2,OSL Mismatch Diff %,%,std,0.00
+2,Output Sequence Length,tokens,avg,441.58
+2,Output Sequence Length,tokens,min,1.00
+2,Output Sequence Length,tokens,max,13906.00
+2,Output Sequence Length,tokens,sum,68004.00
+2,Output Sequence Length,tokens,p1,1.00
+2,Output Sequence Length,tokens,p5,1.00
+2,Output Sequence Length,tokens,p10,8.00
+2,Output Sequence Length,tokens,p25,30.25
+2,Output Sequence Length,tokens,p50,86.00
+2,Output Sequence Length,tokens,p75,248.25
+2,Output Sequence Length,tokens,p90,1045.90
+2,Output Sequence Length,tokens,p95,1917.10
+2,Output Sequence Length,tokens,p99,5811.37
+2,Output Sequence Length,tokens,std,1367.82
+2,Output Token Count,tokens,avg,441.58
+2,Output Token Count,tokens,min,1.00
+2,Output Token Count,tokens,max,13906.00
+2,Output Token Count,tokens,sum,68004.00
+2,Output Token Count,tokens,p1,1.00
+2,Output Token Count,tokens,p5,1.00
+2,Output Token Count,tokens,p10,8.00
+2,Output Token Count,tokens,p25,30.25
+2,Output Token Count,tokens,p50,86.00
+2,Output Token Count,tokens,p75,248.25
+2,Output Token Count,tokens,p90,1045.90
+2,Output Token Count,tokens,p95,1917.10
+2,Output Token Count,tokens,p99,5811.37
+2,Output Token Count,tokens,std,1367.82
+2,Output Token Throughput,tokens/sec,avg,205.80
+2,Output Token Throughput Per User,tokens/sec/user,avg,47.92
+2,Output Token Throughput Per User,tokens/sec/user,min,33.09
+2,Output Token Throughput Per User,tokens/sec/user,max,72.63
+2,Output Token Throughput Per User,tokens/sec/user,sum,6899.80
+2,Output Token Throughput Per User,tokens/sec/user,p1,35.31
+2,Output Token Throughput Per User,tokens/sec/user,p5,40.94
+2,Output Token Throughput Per User,tokens/sec/user,p10,42.90
+2,Output Token Throughput Per User,tokens/sec/user,p25,45.51
+2,Output Token Throughput Per User,tokens/sec/user,p50,47.53
+2,Output Token Throughput Per User,tokens/sec/user,p75,50.43
+2,Output Token Throughput Per User,tokens/sec/user,p90,53.39
+2,Output Token Throughput Per User,tokens/sec/user,p95,54.16
+2,Output Token Throughput Per User,tokens/sec/user,p99,58.61
+2,Output Token Throughput Per User,tokens/sec/user,std,4.74
+2,Prefill Throughput Per User,tokens/sec/user,avg,9527.98
+2,Prefill Throughput Per User,tokens/sec/user,min,582.15
+2,Prefill Throughput Per User,tokens/sec/user,max,71779.63
+2,Prefill Throughput Per User,tokens/sec/user,sum,1467308.36
+2,Prefill Throughput Per User,tokens/sec/user,p1,672.46
+2,Prefill Throughput Per User,tokens/sec/user,p5,970.91
+2,Prefill Throughput Per User,tokens/sec/user,p10,1632.65
+2,Prefill Throughput Per User,tokens/sec/user,p25,3002.88
+2,Prefill Throughput Per User,tokens/sec/user,p50,6340.30
+2,Prefill Throughput Per User,tokens/sec/user,p75,11564.24
+2,Prefill Throughput Per User,tokens/sec/user,p90,22782.51
+2,Prefill Throughput Per User,tokens/sec/user,p95,26729.55
+2,Prefill Throughput Per User,tokens/sec/user,p99,57221.92
+2,Prefill Throughput Per User,tokens/sec/user,std,10367.87
+2,Reasoning Token Count,tokens,avg,0.00
+2,Reasoning Token Count,tokens,min,0.00
+2,Reasoning Token Count,tokens,max,0.00
+2,Reasoning Token Count,tokens,sum,0.00
+2,Reasoning Token Count,tokens,p1,0.00
+2,Reasoning Token Count,tokens,p5,0.00
+2,Reasoning Token Count,tokens,p10,0.00
+2,Reasoning Token Count,tokens,p25,0.00
+2,Reasoning Token Count,tokens,p50,0.00
+2,Reasoning Token Count,tokens,p75,0.00
+2,Reasoning Token Count,tokens,p90,0.00
+2,Reasoning Token Count,tokens,p95,0.00
+2,Reasoning Token Count,tokens,p99,0.00
+2,Reasoning Token Count,tokens,std,0.00
+2,Request Count,requests,avg,154.00
+2,Request Latency,ms,avg,9869.59
+2,Request Latency,ms,min,91.40
+2,Request Latency,ms,max,315897.53
+2,Request Latency,ms,sum,1519917.02
+2,Request Latency,ms,p1,105.02
+2,Request Latency,ms,p5,130.97
+2,Request Latency,ms,p10,300.34
+2,Request Latency,ms,p25,717.66
+2,Request Latency,ms,p50,1875.86
+2,Request Latency,ms,p75,5311.55
+2,Request Latency,ms,p90,23106.95
+2,Request Latency,ms,p95,41923.47
+2,Request Latency,ms,p99,131153.36
+2,Request Latency,ms,std,30866.93
+2,Request Throughput,requests/sec,avg,0.47
+2,Time to First Output Token,ms,avg,172.49
+2,Time to First Output Token,ms,min,90.01
+2,Time to First Output Token,ms,max,548.48
+2,Time to First Output Token,ms,sum,26562.90
+2,Time to First Output Token,ms,p1,90.64
+2,Time to First Output Token,ms,p5,96.65
+2,Time to First Output Token,ms,p10,100.21
+2,Time to First Output Token,ms,p25,108.98
+2,Time to First Output Token,ms,p50,128.72
+2,Time to First Output Token,ms,p75,180.23
+2,Time to First Output Token,ms,p90,334.55
+2,Time to First Output Token,ms,p95,448.77
+2,Time to First Output Token,ms,p99,482.11
+2,Time to First Output Token,ms,std,104.49
+2,Time to First Token,ms,avg,172.49
+2,Time to First Token,ms,min,90.01
+2,Time to First Token,ms,max,548.48
+2,Time to First Token,ms,sum,26562.90
+2,Time to First Token,ms,p1,90.64
+2,Time to First Token,ms,p5,96.65
+2,Time to First Token,ms,p10,100.21
+2,Time to First Token,ms,p25,108.98
+2,Time to First Token,ms,p50,128.72
+2,Time to First Token,ms,p75,180.23
+2,Time to First Token,ms,p90,334.55
+2,Time to First Token,ms,p95,448.77
+2,Time to First Token,ms,p99,482.11
+2,Time to First Token,ms,std,104.49
+2,Time to Second Token,ms,avg,17.96
+2,Time to Second Token,ms,min,0.00
+2,Time to Second Token,ms,max,110.95
+2,Time to Second Token,ms,sum,2603.63
+2,Time to Second Token,ms,p1,0.00
+2,Time to Second Token,ms,p5,0.00
+2,Time to Second Token,ms,p10,5.61
+2,Time to Second Token,ms,p25,15.38
+2,Time to Second Token,ms,p50,17.42
+2,Time to Second Token,ms,p75,19.12
+2,Time to Second Token,ms,p90,23.06
+2,Time to Second Token,ms,p95,33.00
+2,Time to Second Token,ms,p99,77.36
+2,Time to Second Token,ms,std,12.85
+2,Total Input Sequence Length,tokens,avg,337563.00
+2,Total Output Sequence Length,tokens,avg,68004.00
+2,Total Output Tokens,tokens,avg,68004.00
+2,Total Reasoning Tokens,tokens,avg,0.00
+2,Total Token Throughput,tokens/sec,avg,1227.39
+2,Total Usage Completion Tokens,tokens,avg,68004.00
+2,Total Usage Prompt Tokens,tokens,avg,337563.00
+2,Total Usage Total Tokens,tokens,avg,405567.00
+2,Usage Completion Tokens,tokens,avg,441.58
+2,Usage Completion Tokens,tokens,min,1.00
+2,Usage Completion Tokens,tokens,max,13906.00
+2,Usage Completion Tokens,tokens,sum,68004.00
+2,Usage Completion Tokens,tokens,p1,1.00
+2,Usage Completion Tokens,tokens,p5,1.00
+2,Usage Completion Tokens,tokens,p10,8.00
+2,Usage Completion Tokens,tokens,p25,30.25
+2,Usage Completion Tokens,tokens,p50,86.00
+2,Usage Completion Tokens,tokens,p75,248.25
+2,Usage Completion Tokens,tokens,p90,1045.90
+2,Usage Completion Tokens,tokens,p95,1917.10
+2,Usage Completion Tokens,tokens,p99,5811.37
+2,Usage Completion Tokens,tokens,std,1367.82
+2,Usage Prompt Tokens,tokens,avg,2191.97
+2,Usage Prompt Tokens,tokens,min,70.00
+2,Usage Prompt Tokens,tokens,max,13472.00
+2,Usage Prompt Tokens,tokens,sum,337563.00
+2,Usage Prompt Tokens,tokens,p1,80.36
+2,Usage Prompt Tokens,tokens,p5,118.00
+2,Usage Prompt Tokens,tokens,p10,230.00
+2,Usage Prompt Tokens,tokens,p25,342.00
+2,Usage Prompt Tokens,tokens,p50,870.00
+2,Usage Prompt Tokens,tokens,p75,1690.00
+2,Usage Prompt Tokens,tokens,p90,7690.40
+2,Usage Prompt Tokens,tokens,p95,12108.05
+2,Usage Prompt Tokens,tokens,p99,13103.41
+2,Usage Prompt Tokens,tokens,std,3456.45
+2,Usage Reasoning Tokens,tokens,avg,0.00
+2,Usage Reasoning Tokens,tokens,min,0.00
+2,Usage Reasoning Tokens,tokens,max,0.00
+2,Usage Reasoning Tokens,tokens,sum,0.00
+2,Usage Reasoning Tokens,tokens,p1,0.00
+2,Usage Reasoning Tokens,tokens,p5,0.00
+2,Usage Reasoning Tokens,tokens,p10,0.00
+2,Usage Reasoning Tokens,tokens,p25,0.00
+2,Usage Reasoning Tokens,tokens,p50,0.00
+2,Usage Reasoning Tokens,tokens,p75,0.00
+2,Usage Reasoning Tokens,tokens,p90,0.00
+2,Usage Reasoning Tokens,tokens,p95,0.00
+2,Usage Reasoning Tokens,tokens,p99,0.00
+2,Usage Reasoning Tokens,tokens,std,0.00
+2,Usage Total Tokens,tokens,avg,2633.55
+2,Usage Total Tokens,tokens,min,71.00
+2,Usage Total Tokens,tokens,max,14713.00
+2,Usage Total Tokens,tokens,sum,405567.00
+2,Usage Total Tokens,tokens,p1,101.31
+2,Usage Total Tokens,tokens,p5,238.00
+2,Usage Total Tokens,tokens,p10,295.00
+2,Usage Total Tokens,tokens,p25,436.25
+2,Usage Total Tokens,tokens,p50,1205.50
+2,Usage Total Tokens,tokens,p75,2316.50
+2,Usage Total Tokens,tokens,p90,10382.60
+2,Usage Total Tokens,tokens,p95,12335.95
+2,Usage Total Tokens,tokens,p99,13986.15
+2,Usage Total Tokens,tokens,std,3752.95
+3,Benchmark Duration,sec,avg,282.42
+3,HTTP Blocked,ms,avg,0.00
+3,HTTP Blocked,ms,min,0.00
+3,HTTP Blocked,ms,max,0.00
+3,HTTP Blocked,ms,sum,0.00
+3,HTTP Blocked,ms,p1,0.00
+3,HTTP Blocked,ms,p5,0.00
+3,HTTP Blocked,ms,p10,0.00
+3,HTTP Blocked,ms,p25,0.00
+3,HTTP Blocked,ms,p50,0.00
+3,HTTP Blocked,ms,p75,0.00
+3,HTTP Blocked,ms,p90,0.00
+3,HTTP Blocked,ms,p95,0.00
+3,HTTP Blocked,ms,p99,0.00
+3,HTTP Blocked,ms,std,0.00
+3,HTTP Chunks Received,count,avg,387.47
+3,HTTP Chunks Received,count,min,1.00
+3,HTTP Chunks Received,count,max,11078.00
+3,HTTP Chunks Received,count,sum,50759.00
+3,HTTP Chunks Received,count,p1,1.00
+3,HTTP Chunks Received,count,p5,5.00
+3,HTTP Chunks Received,count,p10,8.00
+3,HTTP Chunks Received,count,p25,23.00
+3,HTTP Chunks Received,count,p50,76.00
+3,HTTP Chunks Received,count,p75,309.00
+3,HTTP Chunks Received,count,p90,852.00
+3,HTTP Chunks Received,count,p95,1657.50
+3,HTTP Chunks Received,count,p99,2832.60
+3,HTTP Chunks Received,count,std,1080.94
+3,HTTP Chunks Sent,count,avg,1.00
+3,HTTP Chunks Sent,count,min,1.00
+3,HTTP Chunks Sent,count,max,1.00
+3,HTTP Chunks Sent,count,sum,131.00
+3,HTTP Chunks Sent,count,p1,1.00
+3,HTTP Chunks Sent,count,p5,1.00
+3,HTTP Chunks Sent,count,p10,1.00
+3,HTTP Chunks Sent,count,p25,1.00
+3,HTTP Chunks Sent,count,p50,1.00
+3,HTTP Chunks Sent,count,p75,1.00
+3,HTTP Chunks Sent,count,p90,1.00
+3,HTTP Chunks Sent,count,p95,1.00
+3,HTTP Chunks Sent,count,p99,1.00
+3,HTTP Chunks Sent,count,std,0.00
+3,HTTP Connecting,ms,avg,0.00
+3,HTTP Connecting,ms,min,0.00
+3,HTTP Connecting,ms,max,0.00
+3,HTTP Connecting,ms,sum,0.00
+3,HTTP Connecting,ms,p1,0.00
+3,HTTP Connecting,ms,p5,0.00
+3,HTTP Connecting,ms,p10,0.00
+3,HTTP Connecting,ms,p25,0.00
+3,HTTP Connecting,ms,p50,0.00
+3,HTTP Connecting,ms,p75,0.00
+3,HTTP Connecting,ms,p90,0.00
+3,HTTP Connecting,ms,p95,0.00
+3,HTTP Connecting,ms,p99,0.00
+3,HTTP Connecting,ms,std,0.00
+3,HTTP Connection Overhead,ms,avg,0.00
+3,HTTP Connection Overhead,ms,min,0.00
+3,HTTP Connection Overhead,ms,max,0.00
+3,HTTP Connection Overhead,ms,sum,0.00
+3,HTTP Connection Overhead,ms,p1,0.00
+3,HTTP Connection Overhead,ms,p5,0.00
+3,HTTP Connection Overhead,ms,p10,0.00
+3,HTTP Connection Overhead,ms,p25,0.00
+3,HTTP Connection Overhead,ms,p50,0.00
+3,HTTP Connection Overhead,ms,p75,0.00
+3,HTTP Connection Overhead,ms,p90,0.00
+3,HTTP Connection Overhead,ms,p95,0.00
+3,HTTP Connection Overhead,ms,p99,0.00
+3,HTTP Connection Overhead,ms,std,0.00
+3,HTTP Connection Reused,ratio,avg,1.00
+3,HTTP Connection Reused,ratio,min,1.00
+3,HTTP Connection Reused,ratio,max,1.00
+3,HTTP Connection Reused,ratio,sum,131.00
+3,HTTP Connection Reused,ratio,p1,1.00
+3,HTTP Connection Reused,ratio,p5,1.00
+3,HTTP Connection Reused,ratio,p10,1.00
+3,HTTP Connection Reused,ratio,p25,1.00
+3,HTTP Connection Reused,ratio,p50,1.00
+3,HTTP Connection Reused,ratio,p75,1.00
+3,HTTP Connection Reused,ratio,p90,1.00
+3,HTTP Connection Reused,ratio,p95,1.00
+3,HTTP Connection Reused,ratio,p99,1.00
+3,HTTP Connection Reused,ratio,std,0.00
+3,HTTP Data Received,KB,avg,76.70
+3,HTTP Data Received,KB,min,0.72
+3,HTTP Data Received,KB,max,2175.40
+3,HTTP Data Received,KB,sum,10047.35
+3,HTTP Data Received,KB,p1,0.72
+3,HTTP Data Received,KB,p5,1.49
+3,HTTP Data Received,KB,p10,2.08
+3,HTTP Data Received,KB,p25,5.02
+3,HTTP Data Received,KB,p50,15.36
+3,HTTP Data Received,KB,p75,63.78
+3,HTTP Data Received,KB,p90,165.21
+3,HTTP Data Received,KB,p95,325.26
+3,HTTP Data Received,KB,p99,554.38
+3,HTTP Data Received,KB,std,211.99
+3,HTTP Data Sent,KB,avg,9.78
+3,HTTP Data Sent,KB,min,0.44
+3,HTTP Data Sent,KB,max,85.41
+3,HTTP Data Sent,KB,sum,1281.48
+3,HTTP Data Sent,KB,p1,0.48
+3,HTTP Data Sent,KB,p5,0.62
+3,HTTP Data Sent,KB,p10,0.98
+3,HTTP Data Sent,KB,p25,1.39
+3,HTTP Data Sent,KB,p50,3.56
+3,HTTP Data Sent,KB,p75,7.27
+3,HTTP Data Sent,KB,p90,28.24
+3,HTTP Data Sent,KB,p95,50.45
+3,HTTP Data Sent,KB,p99,60.92
+3,HTTP Data Sent,KB,std,15.27
+3,HTTP DNS Lookup,ms,avg,0.00
+3,HTTP DNS Lookup,ms,min,0.00
+3,HTTP DNS Lookup,ms,max,0.00
+3,HTTP DNS Lookup,ms,sum,0.00
+3,HTTP DNS Lookup,ms,p1,0.00
+3,HTTP DNS Lookup,ms,p5,0.00
+3,HTTP DNS Lookup,ms,p10,0.00
+3,HTTP DNS Lookup,ms,p25,0.00
+3,HTTP DNS Lookup,ms,p50,0.00
+3,HTTP DNS Lookup,ms,p75,0.00
+3,HTTP DNS Lookup,ms,p90,0.00
+3,HTTP DNS Lookup,ms,p95,0.00
+3,HTTP DNS Lookup,ms,p99,0.00
+3,HTTP DNS Lookup,ms,std,0.00
+3,HTTP Duration (excl. conn),ms,avg,9136.81
+3,HTTP Duration (excl. conn),ms,min,98.38
+3,HTTP Duration (excl. conn),ms,max,263565.34
+3,HTTP Duration (excl. conn),ms,sum,1196922.57
+3,HTTP Duration (excl. conn),ms,p1,104.93
+3,HTTP Duration (excl. conn),ms,p5,204.01
+3,HTTP Duration (excl. conn),ms,p10,287.91
+3,HTTP Duration (excl. conn),ms,p25,651.03
+3,HTTP Duration (excl. conn),ms,p50,1862.76
+3,HTTP Duration (excl. conn),ms,p75,7511.95
+3,HTTP Duration (excl. conn),ms,p90,19560.67
+3,HTTP Duration (excl. conn),ms,p95,38632.03
+3,HTTP Duration (excl. conn),ms,p99,67098.68
+3,HTTP Duration (excl. conn),ms,std,25573.22
+3,HTTP Receiving,ms,avg,8951.04
+3,HTTP Receiving,ms,min,0.00
+3,HTTP Receiving,ms,max,262805.07
+3,HTTP Receiving,ms,sum,1172585.74
+3,HTTP Receiving,ms,p1,0.00
+3,HTTP Receiving,ms,p5,84.34
+3,HTTP Receiving,ms,p10,159.03
+3,HTTP Receiving,ms,p25,458.92
+3,HTTP Receiving,ms,p50,1721.19
+3,HTTP Receiving,ms,p75,7321.08
+3,HTTP Receiving,ms,p90,19239.99
+3,HTTP Receiving,ms,p95,38341.47
+3,HTTP Receiving,ms,p99,66560.53
+3,HTTP Receiving,ms,std,25501.00
+3,HTTP Sending,ms,avg,0.07
+3,HTTP Sending,ms,min,0.06
+3,HTTP Sending,ms,max,0.08
+3,HTTP Sending,ms,sum,8.64
+3,HTTP Sending,ms,p1,0.06
+3,HTTP Sending,ms,p5,0.06
+3,HTTP Sending,ms,p10,0.06
+3,HTTP Sending,ms,p25,0.06
+3,HTTP Sending,ms,p50,0.07
+3,HTTP Sending,ms,p75,0.07
+3,HTTP Sending,ms,p90,0.07
+3,HTTP Sending,ms,p95,0.07
+3,HTTP Sending,ms,p99,0.08
+3,HTTP Sending,ms,std,0.00
+3,HTTP Total Time,ms,avg,9136.81
+3,HTTP Total Time,ms,min,98.38
+3,HTTP Total Time,ms,max,263565.34
+3,HTTP Total Time,ms,sum,1196922.57
+3,HTTP Total Time,ms,p1,104.93
+3,HTTP Total Time,ms,p5,204.01
+3,HTTP Total Time,ms,p10,287.91
+3,HTTP Total Time,ms,p25,651.03
+3,HTTP Total Time,ms,p50,1862.76
+3,HTTP Total Time,ms,p75,7511.95
+3,HTTP Total Time,ms,p90,19560.67
+3,HTTP Total Time,ms,p95,38632.03
+3,HTTP Total Time,ms,p99,67098.68
+3,HTTP Total Time,ms,std,25573.22
+3,HTTP Waiting (TTFB),ms,avg,185.71
+3,HTTP Waiting (TTFB),ms,min,90.13
+3,HTTP Waiting (TTFB),ms,max,760.21
+3,HTTP Waiting (TTFB),ms,sum,24328.19
+3,HTTP Waiting (TTFB),ms,p1,94.70
+3,HTTP Waiting (TTFB),ms,p5,100.55
+3,HTTP Waiting (TTFB),ms,p10,102.83
+3,HTTP Waiting (TTFB),ms,p25,108.98
+3,HTTP Waiting (TTFB),ms,p50,135.87
+3,HTTP Waiting (TTFB),ms,p75,175.76
+3,HTTP Waiting (TTFB),ms,p90,370.47
+3,HTTP Waiting (TTFB),ms,p95,467.57
+3,HTTP Waiting (TTFB),ms,p99,725.38
+3,HTTP Waiting (TTFB),ms,std,134.88
+3,Input Sequence Length,tokens,avg,2224.10
+3,Input Sequence Length,tokens,min,110.00
+3,Input Sequence Length,tokens,max,19344.00
+3,Input Sequence Length,tokens,sum,291357.00
+3,Input Sequence Length,tokens,p1,118.00
+3,Input Sequence Length,tokens,p5,150.00
+3,Input Sequence Length,tokens,p10,230.00
+3,Input Sequence Length,tokens,p25,326.00
+3,Input Sequence Length,tokens,p50,810.00
+3,Input Sequence Length,tokens,p75,1651.00
+3,Input Sequence Length,tokens,p90,6464.00
+3,Input Sequence Length,tokens,p95,11470.00
+3,Input Sequence Length,tokens,p99,13785.80
+3,Input Sequence Length,tokens,std,3464.34
+3,Inter Chunk Latency,ms,avg,22.51
+3,Inter Chunk Latency,ms,min,0.00
+3,Inter Chunk Latency,ms,max,1082.16
+3,Inter Chunk Latency,ms,sum,1172585.79
+3,Inter Chunk Latency,ms,p1,0.00
+3,Inter Chunk Latency,ms,p5,8.97
+3,Inter Chunk Latency,ms,p10,14.65
+3,Inter Chunk Latency,ms,p25,18.22
+3,Inter Chunk Latency,ms,p50,19.89
+3,Inter Chunk Latency,ms,p75,21.55
+3,Inter Chunk Latency,ms,p90,25.32
+3,Inter Chunk Latency,ms,p95,34.72
+3,Inter Chunk Latency,ms,p99,124.41
+3,Inter Chunk Latency,ms,std,23.98
+3,Inter Token Latency,ms,avg,23.52
+3,Inter Token Latency,ms,min,18.99
+3,Inter Token Latency,ms,max,195.74
+3,Inter Token Latency,ms,sum,2987.42
+3,Inter Token Latency,ms,p1,19.25
+3,Inter Token Latency,ms,p5,19.46
+3,Inter Token Latency,ms,p10,19.61
+3,Inter Token Latency,ms,p25,20.35
+3,Inter Token Latency,ms,p50,21.53
+3,Inter Token Latency,ms,p75,22.92
+3,Inter Token Latency,ms,p90,24.99
+3,Inter Token Latency,ms,p95,26.80
+3,Inter Token Latency,ms,p99,41.21
+3,Inter Token Latency,ms,std,15.64
+3,OSL Mismatch Count,requests,avg,0.00
+3,OSL Mismatch Diff %,%,avg,0.00
+3,OSL Mismatch Diff %,%,min,0.00
+3,OSL Mismatch Diff %,%,max,0.00
+3,OSL Mismatch Diff %,%,sum,0.00
+3,OSL Mismatch Diff %,%,p1,0.00
+3,OSL Mismatch Diff %,%,p5,0.00
+3,OSL Mismatch Diff %,%,p10,0.00
+3,OSL Mismatch Diff %,%,p25,0.00
+3,OSL Mismatch Diff %,%,p50,0.00
+3,OSL Mismatch Diff %,%,p75,0.00
+3,OSL Mismatch Diff %,%,p90,0.00
+3,OSL Mismatch Diff %,%,p95,0.00
+3,OSL Mismatch Diff %,%,p99,0.00
+3,OSL Mismatch Diff %,%,std,0.00
+3,Output Sequence Length,tokens,avg,399.12
+3,Output Sequence Length,tokens,min,1.00
+3,Output Sequence Length,tokens,max,11462.00
+3,Output Sequence Length,tokens,sum,52285.00
+3,Output Sequence Length,tokens,p1,1.00
+3,Output Sequence Length,tokens,p5,5.00
+3,Output Sequence Length,tokens,p10,8.00
+3,Output Sequence Length,tokens,p25,23.50
+3,Output Sequence Length,tokens,p50,78.00
+3,Output Sequence Length,tokens,p75,330.00
+3,Output Sequence Length,tokens,p90,859.00
+3,Output Sequence Length,tokens,p95,1703.00
+3,Output Sequence Length,tokens,p99,2899.80
+3,Output Sequence Length,tokens,std,1115.62
+3,Output Token Count,tokens,avg,399.12
+3,Output Token Count,tokens,min,1.00
+3,Output Token Count,tokens,max,11462.00
+3,Output Token Count,tokens,sum,52285.00
+3,Output Token Count,tokens,p1,1.00
+3,Output Token Count,tokens,p5,5.00
+3,Output Token Count,tokens,p10,8.00
+3,Output Token Count,tokens,p25,23.50
+3,Output Token Count,tokens,p50,78.00
+3,Output Token Count,tokens,p75,330.00
+3,Output Token Count,tokens,p90,859.00
+3,Output Token Count,tokens,p95,1703.00
+3,Output Token Count,tokens,p99,2899.80
+3,Output Token Count,tokens,std,1115.62
+3,Output Token Throughput,tokens/sec,avg,185.13
+3,Output Token Throughput Per User,tokens/sec/user,avg,45.45
+3,Output Token Throughput Per User,tokens/sec/user,min,5.11
+3,Output Token Throughput Per User,tokens/sec/user,max,52.67
+3,Output Token Throughput Per User,tokens/sec/user,sum,5771.73
+3,Output Token Throughput Per User,tokens/sec/user,p1,24.43
+3,Output Token Throughput Per User,tokens/sec/user,p5,37.31
+3,Output Token Throughput Per User,tokens/sec/user,p10,40.01
+3,Output Token Throughput Per User,tokens/sec/user,p25,43.64
+3,Output Token Throughput Per User,tokens/sec/user,p50,46.44
+3,Output Token Throughput Per User,tokens/sec/user,p75,49.15
+3,Output Token Throughput Per User,tokens/sec/user,p90,51.00
+3,Output Token Throughput Per User,tokens/sec/user,p95,51.39
+3,Output Token Throughput Per User,tokens/sec/user,p99,51.95
+3,Output Token Throughput Per User,tokens/sec/user,std,5.95
+3,Prefill Throughput Per User,tokens/sec/user,avg,9066.97
+3,Prefill Throughput Per User,tokens/sec/user,min,288.60
+3,Prefill Throughput Per User,tokens/sec/user,max,34222.44
+3,Prefill Throughput Per User,tokens/sec/user,sum,1187772.76
+3,Prefill Throughput Per User,tokens/sec/user,p1,553.93
+3,Prefill Throughput Per User,tokens/sec/user,p5,1289.18
+3,Prefill Throughput Per User,tokens/sec/user,p10,1748.39
+3,Prefill Throughput Per User,tokens/sec/user,p25,2637.35
+3,Prefill Throughput Per User,tokens/sec/user,p50,6172.83
+3,Prefill Throughput Per User,tokens/sec/user,p75,10968.82
+3,Prefill Throughput Per User,tokens/sec/user,p90,24393.93
+3,Prefill Throughput Per User,tokens/sec/user,p95,25581.86
+3,Prefill Throughput Per User,tokens/sec/user,p99,31867.80
+3,Prefill Throughput Per User,tokens/sec/user,std,8275.68
+3,Reasoning Token Count,tokens,avg,0.00
+3,Reasoning Token Count,tokens,min,0.00
+3,Reasoning Token Count,tokens,max,0.00
+3,Reasoning Token Count,tokens,sum,0.00
+3,Reasoning Token Count,tokens,p1,0.00
+3,Reasoning Token Count,tokens,p5,0.00
+3,Reasoning Token Count,tokens,p10,0.00
+3,Reasoning Token Count,tokens,p25,0.00
+3,Reasoning Token Count,tokens,p50,0.00
+3,Reasoning Token Count,tokens,p75,0.00
+3,Reasoning Token Count,tokens,p90,0.00
+3,Reasoning Token Count,tokens,p95,0.00
+3,Reasoning Token Count,tokens,p99,0.00
+3,Reasoning Token Count,tokens,std,0.00
+3,Request Count,requests,avg,131.00
+3,Request Latency,ms,avg,9136.84
+3,Request Latency,ms,min,98.40
+3,Request Latency,ms,max,263565.38
+3,Request Latency,ms,sum,1196926.53
+3,Request Latency,ms,p1,104.96
+3,Request Latency,ms,p5,204.04
+3,Request Latency,ms,p10,287.94
+3,Request Latency,ms,p25,651.06
+3,Request Latency,ms,p50,1862.79
+3,Request Latency,ms,p75,7511.98
+3,Request Latency,ms,p90,19560.69
+3,Request Latency,ms,p95,38632.06
+3,Request Latency,ms,p99,67098.71
+3,Request Latency,ms,std,25573.22
+3,Request Throughput,requests/sec,avg,0.46
+3,Time to First Output Token,ms,avg,185.81
+3,Time to First Output Token,ms,min,90.24
+3,Time to First Output Token,ms,max,760.30
+3,Time to First Output Token,ms,sum,24340.74
+3,Time to First Output Token,ms,p1,94.79
+3,Time to First Output Token,ms,p5,100.65
+3,Time to First Output Token,ms,p10,102.94
+3,Time to First Output Token,ms,p25,109.08
+3,Time to First Output Token,ms,p50,135.96
+3,Time to First Output Token,ms,p75,175.86
+3,Time to First Output Token,ms,p90,370.56
+3,Time to First Output Token,ms,p95,467.67
+3,Time to First Output Token,ms,p99,725.47
+3,Time to First Output Token,ms,std,134.88
+3,Time to First Token,ms,avg,185.81
+3,Time to First Token,ms,min,90.24
+3,Time to First Token,ms,max,760.30
+3,Time to First Token,ms,sum,24340.74
+3,Time to First Token,ms,p1,94.79
+3,Time to First Token,ms,p5,100.65
+3,Time to First Token,ms,p10,102.94
+3,Time to First Token,ms,p25,109.08
+3,Time to First Token,ms,p50,135.96
+3,Time to First Token,ms,p75,175.86
+3,Time to First Token,ms,p90,370.56
+3,Time to First Token,ms,p95,467.67
+3,Time to First Token,ms,p99,725.47
+3,Time to First Token,ms,std,134.88
+3,Time to Second Token,ms,avg,20.02
+3,Time to Second Token,ms,min,0.00
+3,Time to Second Token,ms,max,195.74
+3,Time to Second Token,ms,sum,2542.98
+3,Time to Second Token,ms,p1,0.86
+3,Time to Second Token,ms,p5,10.90
+3,Time to Second Token,ms,p10,11.90
+3,Time to Second Token,ms,p25,16.10
+3,Time to Second Token,ms,p50,17.95
+3,Time to Second Token,ms,p75,19.85
+3,Time to Second Token,ms,p90,23.45
+3,Time to Second Token,ms,p95,32.40
+3,Time to Second Token,ms,p99,59.84
+3,Time to Second Token,ms,std,17.52
+3,Total Input Sequence Length,tokens,avg,291357.00
+3,Total Output Sequence Length,tokens,avg,52285.00
+3,Total Output Tokens,tokens,avg,52285.00
+3,Total Reasoning Tokens,tokens,avg,0.00
+3,Total Token Throughput,tokens/sec,avg,1216.78
+3,Total Usage Completion Tokens,tokens,avg,52285.00
+3,Total Usage Prompt Tokens,tokens,avg,291357.00
+3,Total Usage Total Tokens,tokens,avg,343642.00
+3,Usage Completion Tokens,tokens,avg,399.12
+3,Usage Completion Tokens,tokens,min,1.00
+3,Usage Completion Tokens,tokens,max,11462.00
+3,Usage Completion Tokens,tokens,sum,52285.00
+3,Usage Completion Tokens,tokens,p1,1.00
+3,Usage Completion Tokens,tokens,p5,5.00
+3,Usage Completion Tokens,tokens,p10,8.00
+3,Usage Completion Tokens,tokens,p25,23.50
+3,Usage Completion Tokens,tokens,p50,78.00
+3,Usage Completion Tokens,tokens,p75,330.00
+3,Usage Completion Tokens,tokens,p90,859.00
+3,Usage Completion Tokens,tokens,p95,1703.00
+3,Usage Completion Tokens,tokens,p99,2899.80
+3,Usage Completion Tokens,tokens,std,1115.62
+3,Usage Prompt Tokens,tokens,avg,2224.10
+3,Usage Prompt Tokens,tokens,min,110.00
+3,Usage Prompt Tokens,tokens,max,19344.00
+3,Usage Prompt Tokens,tokens,sum,291357.00
+3,Usage Prompt Tokens,tokens,p1,118.00
+3,Usage Prompt Tokens,tokens,p5,150.00
+3,Usage Prompt Tokens,tokens,p10,230.00
+3,Usage Prompt Tokens,tokens,p25,326.00
+3,Usage Prompt Tokens,tokens,p50,810.00
+3,Usage Prompt Tokens,tokens,p75,1651.00
+3,Usage Prompt Tokens,tokens,p90,6464.00
+3,Usage Prompt Tokens,tokens,p95,11470.00
+3,Usage Prompt Tokens,tokens,p99,13785.80
+3,Usage Prompt Tokens,tokens,std,3464.34
+3,Usage Reasoning Tokens,tokens,avg,0.00
+3,Usage Reasoning Tokens,tokens,min,0.00
+3,Usage Reasoning Tokens,tokens,max,0.00
+3,Usage Reasoning Tokens,tokens,sum,0.00
+3,Usage Reasoning Tokens,tokens,p1,0.00
+3,Usage Reasoning Tokens,tokens,p5,0.00
+3,Usage Reasoning Tokens,tokens,p10,0.00
+3,Usage Reasoning Tokens,tokens,p25,0.00
+3,Usage Reasoning Tokens,tokens,p50,0.00
+3,Usage Reasoning Tokens,tokens,p75,0.00
+3,Usage Reasoning Tokens,tokens,p90,0.00
+3,Usage Reasoning Tokens,tokens,p95,0.00
+3,Usage Reasoning Tokens,tokens,p99,0.00
+3,Usage Reasoning Tokens,tokens,std,0.00
+3,Usage Total Tokens,tokens,avg,2623.22
+3,Usage Total Tokens,tokens,min,119.00
+3,Usage Total Tokens,tokens,max,30806.00
+3,Usage Total Tokens,tokens,sum,343642.00
+3,Usage Total Tokens,tokens,p1,137.40
+3,Usage Total Tokens,tokens,p5,190.50
+3,Usage Total Tokens,tokens,p10,251.00
+3,Usage Total Tokens,tokens,p25,413.50
+3,Usage Total Tokens,tokens,p50,945.00
+3,Usage Total Tokens,tokens,p75,1773.00
+3,Usage Total Tokens,tokens,p90,7189.00
+3,Usage Total Tokens,tokens,p95,12182.00
+3,Usage Total Tokens,tokens,p99,16412.00
+3,Usage Total Tokens,tokens,std,4277.93
+4,Benchmark Duration,sec,avg,439.06
+4,HTTP Blocked,ms,avg,0.00
+4,HTTP Blocked,ms,min,0.00
+4,HTTP Blocked,ms,max,0.00
+4,HTTP Blocked,ms,sum,0.00
+4,HTTP Blocked,ms,p1,0.00
+4,HTTP Blocked,ms,p5,0.00
+4,HTTP Blocked,ms,p10,0.00
+4,HTTP Blocked,ms,p25,0.00
+4,HTTP Blocked,ms,p50,0.00
+4,HTTP Blocked,ms,p75,0.00
+4,HTTP Blocked,ms,p90,0.00
+4,HTTP Blocked,ms,p95,0.00
+4,HTTP Blocked,ms,p99,0.00
+4,HTTP Blocked,ms,std,0.00
+4,HTTP Chunks Received,count,avg,451.34
+4,HTTP Chunks Received,count,min,1.00
+4,HTTP Chunks Received,count,max,18281.00
+4,HTTP Chunks Received,count,sum,58223.00
+4,HTTP Chunks Received,count,p1,1.00
+4,HTTP Chunks Received,count,p5,3.40
+4,HTTP Chunks Received,count,p10,5.00
+4,HTTP Chunks Received,count,p25,25.00
+4,HTTP Chunks Received,count,p50,85.00
+4,HTTP Chunks Received,count,p75,357.00
+4,HTTP Chunks Received,count,p90,791.20
+4,HTTP Chunks Received,count,p95,1355.60
+4,HTTP Chunks Received,count,p99,4170.64
+4,HTTP Chunks Received,count,std,1696.81
+4,HTTP Chunks Sent,count,avg,1.00
+4,HTTP Chunks Sent,count,min,1.00
+4,HTTP Chunks Sent,count,max,1.00
+4,HTTP Chunks Sent,count,sum,129.00
+4,HTTP Chunks Sent,count,p1,1.00
+4,HTTP Chunks Sent,count,p5,1.00
+4,HTTP Chunks Sent,count,p10,1.00
+4,HTTP Chunks Sent,count,p25,1.00
+4,HTTP Chunks Sent,count,p50,1.00
+4,HTTP Chunks Sent,count,p75,1.00
+4,HTTP Chunks Sent,count,p90,1.00
+4,HTTP Chunks Sent,count,p95,1.00
+4,HTTP Chunks Sent,count,p99,1.00
+4,HTTP Chunks Sent,count,std,0.00
+4,HTTP Connecting,ms,avg,0.00
+4,HTTP Connecting,ms,min,0.00
+4,HTTP Connecting,ms,max,0.00
+4,HTTP Connecting,ms,sum,0.00
+4,HTTP Connecting,ms,p1,0.00
+4,HTTP Connecting,ms,p5,0.00
+4,HTTP Connecting,ms,p10,0.00
+4,HTTP Connecting,ms,p25,0.00
+4,HTTP Connecting,ms,p50,0.00
+4,HTTP Connecting,ms,p75,0.00
+4,HTTP Connecting,ms,p90,0.00
+4,HTTP Connecting,ms,p95,0.00
+4,HTTP Connecting,ms,p99,0.00
+4,HTTP Connecting,ms,std,0.00
+4,HTTP Connection Overhead,ms,avg,0.00
+4,HTTP Connection Overhead,ms,min,0.00
+4,HTTP Connection Overhead,ms,max,0.00
+4,HTTP Connection Overhead,ms,sum,0.00
+4,HTTP Connection Overhead,ms,p1,0.00
+4,HTTP Connection Overhead,ms,p5,0.00
+4,HTTP Connection Overhead,ms,p10,0.00
+4,HTTP Connection Overhead,ms,p25,0.00
+4,HTTP Connection Overhead,ms,p50,0.00
+4,HTTP Connection Overhead,ms,p75,0.00
+4,HTTP Connection Overhead,ms,p90,0.00
+4,HTTP Connection Overhead,ms,p95,0.00
+4,HTTP Connection Overhead,ms,p99,0.00
+4,HTTP Connection Overhead,ms,std,0.00
+4,HTTP Connection Reused,ratio,avg,1.00
+4,HTTP Connection Reused,ratio,min,1.00
+4,HTTP Connection Reused,ratio,max,1.00
+4,HTTP Connection Reused,ratio,sum,129.00
+4,HTTP Connection Reused,ratio,p1,1.00
+4,HTTP Connection Reused,ratio,p5,1.00
+4,HTTP Connection Reused,ratio,p10,1.00
+4,HTTP Connection Reused,ratio,p25,1.00
+4,HTTP Connection Reused,ratio,p50,1.00
+4,HTTP Connection Reused,ratio,p75,1.00
+4,HTTP Connection Reused,ratio,p90,1.00
+4,HTTP Connection Reused,ratio,p95,1.00
+4,HTTP Connection Reused,ratio,p99,1.00
+4,HTTP Connection Reused,ratio,std,0.00
+4,HTTP Data Received,KB,avg,89.43
+4,HTTP Data Received,KB,min,0.72
+4,HTTP Data Received,KB,max,3616.92
+4,HTTP Data Received,KB,sum,11536.59
+4,HTTP Data Received,KB,p1,0.72
+4,HTTP Data Received,KB,p5,1.18
+4,HTTP Data Received,KB,p10,1.50
+4,HTTP Data Received,KB,p25,5.53
+4,HTTP Data Received,KB,p50,16.98
+4,HTTP Data Received,KB,p75,70.89
+4,HTTP Data Received,KB,p90,153.08
+4,HTTP Data Received,KB,p95,268.29
+4,HTTP Data Received,KB,p99,824.25
+4,HTTP Data Received,KB,std,335.51
+4,HTTP Data Sent,KB,avg,10.86
+4,HTTP Data Sent,KB,min,0.42
+4,HTTP Data Sent,KB,max,67.92
+4,HTTP Data Sent,KB,sum,1401.05
+4,HTTP Data Sent,KB,p1,0.49
+4,HTTP Data Sent,KB,p5,0.70
+4,HTTP Data Sent,KB,p10,1.05
+4,HTTP Data Sent,KB,p25,1.82
+4,HTTP Data Sent,KB,p50,3.60
+4,HTTP Data Sent,KB,p75,8.48
+4,HTTP Data Sent,KB,p90,40.70
+4,HTTP Data Sent,KB,p95,51.02
+4,HTTP Data Sent,KB,p99,58.77
+4,HTTP Data Sent,KB,std,15.87
+4,HTTP DNS Lookup,ms,avg,0.00
+4,HTTP DNS Lookup,ms,min,0.00
+4,HTTP DNS Lookup,ms,max,0.00
+4,HTTP DNS Lookup,ms,sum,0.00
+4,HTTP DNS Lookup,ms,p1,0.00
+4,HTTP DNS Lookup,ms,p5,0.00
+4,HTTP DNS Lookup,ms,p10,0.00
+4,HTTP DNS Lookup,ms,p25,0.00
+4,HTTP DNS Lookup,ms,p50,0.00
+4,HTTP DNS Lookup,ms,p75,0.00
+4,HTTP DNS Lookup,ms,p90,0.00
+4,HTTP DNS Lookup,ms,p95,0.00
+4,HTTP DNS Lookup,ms,p99,0.00
+4,HTTP DNS Lookup,ms,std,0.00
+4,HTTP Duration (excl. conn),ms,avg,10690.45
+4,HTTP Duration (excl. conn),ms,min,126.75
+4,HTTP Duration (excl. conn),ms,max,412000.14
+4,HTTP Duration (excl. conn),ms,sum,1379067.70
+4,HTTP Duration (excl. conn),ms,p1,129.59
+4,HTTP Duration (excl. conn),ms,p5,187.91
+4,HTTP Duration (excl. conn),ms,p10,258.47
+4,HTTP Duration (excl. conn),ms,p25,802.54
+4,HTTP Duration (excl. conn),ms,p50,2150.46
+4,HTTP Duration (excl. conn),ms,p75,8522.79
+4,HTTP Duration (excl. conn),ms,p90,18508.54
+4,HTTP Duration (excl. conn),ms,p95,33710.94
+4,HTTP Duration (excl. conn),ms,p99,99210.37
+4,HTTP Duration (excl. conn),ms,std,38485.79
+4,HTTP Receiving,ms,avg,10481.07
+4,HTTP Receiving,ms,min,0.00
+4,HTTP Receiving,ms,max,411619.16
+4,HTTP Receiving,ms,sum,1352057.78
+4,HTTP Receiving,ms,p1,0.00
+4,HTTP Receiving,ms,p5,48.85
+4,HTTP Receiving,ms,p10,113.88
+4,HTTP Receiving,ms,p25,589.44
+4,HTTP Receiving,ms,p50,2031.76
+4,HTTP Receiving,ms,p75,8330.19
+4,HTTP Receiving,ms,p90,18127.71
+4,HTTP Receiving,ms,p95,33488.61
+4,HTTP Receiving,ms,p99,98689.80
+4,HTTP Receiving,ms,std,38457.07
+4,HTTP Sending,ms,avg,0.07
+4,HTTP Sending,ms,min,0.06
+4,HTTP Sending,ms,max,0.08
+4,HTTP Sending,ms,sum,8.52
+4,HTTP Sending,ms,p1,0.06
+4,HTTP Sending,ms,p5,0.06
+4,HTTP Sending,ms,p10,0.06
+4,HTTP Sending,ms,p25,0.06
+4,HTTP Sending,ms,p50,0.07
+4,HTTP Sending,ms,p75,0.07
+4,HTTP Sending,ms,p90,0.07
+4,HTTP Sending,ms,p95,0.07
+4,HTTP Sending,ms,p99,0.08
+4,HTTP Sending,ms,std,0.00
+4,HTTP Total Time,ms,avg,10690.45
+4,HTTP Total Time,ms,min,126.75
+4,HTTP Total Time,ms,max,412000.14
+4,HTTP Total Time,ms,sum,1379067.70
+4,HTTP Total Time,ms,p1,129.59
+4,HTTP Total Time,ms,p5,187.91
+4,HTTP Total Time,ms,p10,258.47
+4,HTTP Total Time,ms,p25,802.54
+4,HTTP Total Time,ms,p50,2150.46
+4,HTTP Total Time,ms,p75,8522.79
+4,HTTP Total Time,ms,p90,18508.54
+4,HTTP Total Time,ms,p95,33710.94
+4,HTTP Total Time,ms,p99,99210.37
+4,HTTP Total Time,ms,std,38485.79
+4,HTTP Waiting (TTFB),ms,avg,209.31
+4,HTTP Waiting (TTFB),ms,min,100.29
+4,HTTP Waiting (TTFB),ms,max,697.07
+4,HTTP Waiting (TTFB),ms,sum,27001.40
+4,HTTP Waiting (TTFB),ms,p1,101.99
+4,HTTP Waiting (TTFB),ms,p5,106.08
+4,HTTP Waiting (TTFB),ms,p10,109.39
+4,HTTP Waiting (TTFB),ms,p25,119.87
+4,HTTP Waiting (TTFB),ms,p50,143.61
+4,HTTP Waiting (TTFB),ms,p75,259.51
+4,HTTP Waiting (TTFB),ms,p90,419.90
+4,HTTP Waiting (TTFB),ms,p95,486.58
+4,HTTP Waiting (TTFB),ms,p99,657.69
+4,HTTP Waiting (TTFB),ms,std,133.91
+4,Input Sequence Length,tokens,avg,2466.36
+4,Input Sequence Length,tokens,min,102.00
+4,Input Sequence Length,tokens,max,15282.00
+4,Input Sequence Length,tokens,sum,318161.00
+4,Input Sequence Length,tokens,p1,118.00
+4,Input Sequence Length,tokens,p5,166.00
+4,Input Sequence Length,tokens,p10,242.80
+4,Input Sequence Length,tokens,p25,406.00
+4,Input Sequence Length,tokens,p50,822.00
+4,Input Sequence Length,tokens,p75,1894.00
+4,Input Sequence Length,tokens,p90,9229.20
+4,Input Sequence Length,tokens,p95,11560.40
+4,Input Sequence Length,tokens,p99,13415.56
+4,Input Sequence Length,tokens,std,3597.42
+4,Inter Chunk Latency,ms,avg,22.61
+4,Inter Chunk Latency,ms,min,0.00
+4,Inter Chunk Latency,ms,max,1096.91
+4,Inter Chunk Latency,ms,sum,1352057.83
+4,Inter Chunk Latency,ms,p1,0.00
+4,Inter Chunk Latency,ms,p5,9.39
+4,Inter Chunk Latency,ms,p10,15.23
+4,Inter Chunk Latency,ms,p25,18.34
+4,Inter Chunk Latency,ms,p50,19.91
+4,Inter Chunk Latency,ms,p75,21.42
+4,Inter Chunk Latency,ms,p90,25.01
+4,Inter Chunk Latency,ms,p95,36.45
+4,Inter Chunk Latency,ms,p99,112.90
+4,Inter Chunk Latency,ms,std,24.29
+4,Inter Token Latency,ms,avg,22.58
+4,Inter Token Latency,ms,min,12.07
+4,Inter Token Latency,ms,max,33.52
+4,Inter Token Latency,ms,sum,2844.68
+4,Inter Token Latency,ms,p1,15.72
+4,Inter Token Latency,ms,p5,19.95
+4,Inter Token Latency,ms,p10,20.25
+4,Inter Token Latency,ms,p25,20.68
+4,Inter Token Latency,ms,p50,22.04
+4,Inter Token Latency,ms,p75,23.75
+4,Inter Token Latency,ms,p90,25.82
+4,Inter Token Latency,ms,p95,28.24
+4,Inter Token Latency,ms,p99,30.96
+4,Inter Token Latency,ms,std,2.85
+4,OSL Mismatch Count,requests,avg,0.00
+4,OSL Mismatch Diff %,%,avg,0.00
+4,OSL Mismatch Diff %,%,min,0.00
+4,OSL Mismatch Diff %,%,max,0.00
+4,OSL Mismatch Diff %,%,sum,0.00
+4,OSL Mismatch Diff %,%,p1,0.00
+4,OSL Mismatch Diff %,%,p5,0.00
+4,OSL Mismatch Diff %,%,p10,0.00
+4,OSL Mismatch Diff %,%,p25,0.00
+4,OSL Mismatch Diff %,%,p50,0.00
+4,OSL Mismatch Diff %,%,p75,0.00
+4,OSL Mismatch Diff %,%,p90,0.00
+4,OSL Mismatch Diff %,%,p95,0.00
+4,OSL Mismatch Diff %,%,p99,0.00
+4,OSL Mismatch Diff %,%,std,0.00
+4,Output Sequence Length,tokens,avg,464.64
+4,Output Sequence Length,tokens,min,1.00
+4,Output Sequence Length,tokens,max,18870.00
+4,Output Sequence Length,tokens,sum,59939.00
+4,Output Sequence Length,tokens,p1,1.00
+4,Output Sequence Length,tokens,p5,3.40
+4,Output Sequence Length,tokens,p10,5.00
+4,Output Sequence Length,tokens,p25,26.00
+4,Output Sequence Length,tokens,p50,86.00
+4,Output Sequence Length,tokens,p75,368.00
+4,Output Sequence Length,tokens,p90,797.20
+4,Output Sequence Length,tokens,p95,1402.40
+4,Output Sequence Length,tokens,p99,4317.48
+4,Output Sequence Length,tokens,std,1751.45
+4,Output Token Count,tokens,avg,464.64
+4,Output Token Count,tokens,min,1.00
+4,Output Token Count,tokens,max,18870.00
+4,Output Token Count,tokens,sum,59939.00
+4,Output Token Count,tokens,p1,1.00
+4,Output Token Count,tokens,p5,3.40
+4,Output Token Count,tokens,p10,5.00
+4,Output Token Count,tokens,p25,26.00
+4,Output Token Count,tokens,p50,86.00
+4,Output Token Count,tokens,p75,368.00
+4,Output Token Count,tokens,p90,797.20
+4,Output Token Count,tokens,p95,1402.40
+4,Output Token Count,tokens,p99,4317.48
+4,Output Token Count,tokens,std,1751.45
+4,Output Token Throughput,tokens/sec,avg,136.52
+4,Output Token Throughput Per User,tokens/sec/user,avg,45.01
+4,Output Token Throughput Per User,tokens/sec/user,min,29.83
+4,Output Token Throughput Per User,tokens/sec/user,max,82.88
+4,Output Token Throughput Per User,tokens/sec/user,sum,5671.30
+4,Output Token Throughput Per User,tokens/sec/user,p1,32.31
+4,Output Token Throughput Per User,tokens/sec/user,p5,35.41
+4,Output Token Throughput Per User,tokens/sec/user,p10,38.73
+4,Output Token Throughput Per User,tokens/sec/user,p25,42.11
+4,Output Token Throughput Per User,tokens/sec/user,p50,45.38
+4,Output Token Throughput Per User,tokens/sec/user,p75,48.35
+4,Output Token Throughput Per User,tokens/sec/user,p90,49.38
+4,Output Token Throughput Per User,tokens/sec/user,p95,50.12
+4,Output Token Throughput Per User,tokens/sec/user,p99,64.68
+4,Output Token Throughput Per User,tokens/sec/user,std,6.01
+4,Prefill Throughput Per User,tokens/sec/user,avg,9310.16
+4,Prefill Throughput Per User,tokens/sec/user,min,169.26
+4,Prefill Throughput Per User,tokens/sec/user,max,30775.72
+4,Prefill Throughput Per User,tokens/sec/user,sum,1201010.53
+4,Prefill Throughput Per User,tokens/sec/user,p1,291.68
+4,Prefill Throughput Per User,tokens/sec/user,p5,928.20
+4,Prefill Throughput Per User,tokens/sec/user,p10,1363.98
+4,Prefill Throughput Per User,tokens/sec/user,p25,3535.05
+4,Prefill Throughput Per User,tokens/sec/user,p50,5796.82
+4,Prefill Throughput Per User,tokens/sec/user,p75,11606.77
+4,Prefill Throughput Per User,tokens/sec/user,p90,24959.46
+4,Prefill Throughput Per User,tokens/sec/user,p95,26068.22
+4,Prefill Throughput Per User,tokens/sec/user,p99,27354.37
+4,Prefill Throughput Per User,tokens/sec/user,std,8298.73
+4,Reasoning Token Count,tokens,avg,0.00
+4,Reasoning Token Count,tokens,min,0.00
+4,Reasoning Token Count,tokens,max,0.00
+4,Reasoning Token Count,tokens,sum,0.00
+4,Reasoning Token Count,tokens,p1,0.00
+4,Reasoning Token Count,tokens,p5,0.00
+4,Reasoning Token Count,tokens,p10,0.00
+4,Reasoning Token Count,tokens,p25,0.00
+4,Reasoning Token Count,tokens,p50,0.00
+4,Reasoning Token Count,tokens,p75,0.00
+4,Reasoning Token Count,tokens,p90,0.00
+4,Reasoning Token Count,tokens,p95,0.00
+4,Reasoning Token Count,tokens,p99,0.00
+4,Reasoning Token Count,tokens,std,0.00
+4,Request Count,requests,avg,129.00
+4,Request Latency,ms,avg,10690.48
+4,Request Latency,ms,min,126.77
+4,Request Latency,ms,max,412000.18
+4,Request Latency,ms,sum,1379071.66
+4,Request Latency,ms,p1,129.62
+4,Request Latency,ms,p5,187.94
+4,Request Latency,ms,p10,258.50
+4,Request Latency,ms,p25,802.57
+4,Request Latency,ms,p50,2150.48
+4,Request Latency,ms,p75,8522.82
+4,Request Latency,ms,p90,18508.57
+4,Request Latency,ms,p95,33710.97
+4,Request Latency,ms,p99,99210.40
+4,Request Latency,ms,std,38485.79
+4,Request Throughput,requests/sec,avg,0.29
+4,Time to First Output Token,ms,avg,209.41
+4,Time to First Output Token,ms,min,100.39
+4,Time to First Output Token,ms,max,697.17
+4,Time to First Output Token,ms,sum,27013.82
+4,Time to First Output Token,ms,p1,102.09
+4,Time to First Output Token,ms,p5,106.18
+4,Time to First Output Token,ms,p10,109.48
+4,Time to First Output Token,ms,p25,119.96
+4,Time to First Output Token,ms,p50,143.70
+4,Time to First Output Token,ms,p75,259.61
+4,Time to First Output Token,ms,p90,420.01
+4,Time to First Output Token,ms,p95,486.67
+4,Time to First Output Token,ms,p99,657.78
+4,Time to First Output Token,ms,std,133.92
+4,Time to First Token,ms,avg,209.41
+4,Time to First Token,ms,min,100.39
+4,Time to First Token,ms,max,697.17
+4,Time to First Token,ms,sum,27013.82
+4,Time to First Token,ms,p1,102.09
+4,Time to First Token,ms,p5,106.18
+4,Time to First Token,ms,p10,109.48
+4,Time to First Token,ms,p25,119.96
+4,Time to First Token,ms,p50,143.70
+4,Time to First Token,ms,p75,259.61
+4,Time to First Token,ms,p90,420.01
+4,Time to First Token,ms,p95,486.67
+4,Time to First Token,ms,p99,657.78
+4,Time to First Token,ms,std,133.92
+4,Time to Second Token,ms,avg,21.47
+4,Time to Second Token,ms,min,0.00
+4,Time to Second Token,ms,max,221.91
+4,Time to Second Token,ms,sum,2705.59
+4,Time to Second Token,ms,p1,1.43
+4,Time to Second Token,ms,p5,10.50
+4,Time to Second Token,ms,p10,12.53
+4,Time to Second Token,ms,p25,16.50
+4,Time to Second Token,ms,p50,18.71
+4,Time to Second Token,ms,p75,20.13
+4,Time to Second Token,ms,p90,23.74
+4,Time to Second Token,ms,p95,29.83
+4,Time to Second Token,ms,p99,157.25
+4,Time to Second Token,ms,std,24.41
+4,Total Input Sequence Length,tokens,avg,318161.00
+4,Total Output Sequence Length,tokens,avg,59939.00
+4,Total Output Tokens,tokens,avg,59939.00
+4,Total Reasoning Tokens,tokens,avg,0.00
+4,Total Token Throughput,tokens/sec,avg,861.16
+4,Total Usage Completion Tokens,tokens,avg,59939.00
+4,Total Usage Prompt Tokens,tokens,avg,318161.00
+4,Total Usage Total Tokens,tokens,avg,378100.00
+4,Usage Completion Tokens,tokens,avg,464.64
+4,Usage Completion Tokens,tokens,min,1.00
+4,Usage Completion Tokens,tokens,max,18870.00
+4,Usage Completion Tokens,tokens,sum,59939.00
+4,Usage Completion Tokens,tokens,p1,1.00
+4,Usage Completion Tokens,tokens,p5,3.40
+4,Usage Completion Tokens,tokens,p10,5.00
+4,Usage Completion Tokens,tokens,p25,26.00
+4,Usage Completion Tokens,tokens,p50,86.00
+4,Usage Completion Tokens,tokens,p75,368.00
+4,Usage Completion Tokens,tokens,p90,797.20
+4,Usage Completion Tokens,tokens,p95,1402.40
+4,Usage Completion Tokens,tokens,p99,4317.48
+4,Usage Completion Tokens,tokens,std,1751.45
+4,Usage Prompt Tokens,tokens,avg,2466.36
+4,Usage Prompt Tokens,tokens,min,102.00
+4,Usage Prompt Tokens,tokens,max,15282.00
+4,Usage Prompt Tokens,tokens,sum,318161.00
+4,Usage Prompt Tokens,tokens,p1,118.00
+4,Usage Prompt Tokens,tokens,p5,166.00
+4,Usage Prompt Tokens,tokens,p10,242.80
+4,Usage Prompt Tokens,tokens,p25,406.00
+4,Usage Prompt Tokens,tokens,p50,822.00
+4,Usage Prompt Tokens,tokens,p75,1894.00
+4,Usage Prompt Tokens,tokens,p90,9229.20
+4,Usage Prompt Tokens,tokens,p95,11560.40
+4,Usage Prompt Tokens,tokens,p99,13415.56
+4,Usage Prompt Tokens,tokens,std,3597.42
+4,Usage Reasoning Tokens,tokens,avg,0.00
+4,Usage Reasoning Tokens,tokens,min,0.00
+4,Usage Reasoning Tokens,tokens,max,0.00
+4,Usage Reasoning Tokens,tokens,sum,0.00
+4,Usage Reasoning Tokens,tokens,p1,0.00
+4,Usage Reasoning Tokens,tokens,p5,0.00
+4,Usage Reasoning Tokens,tokens,p10,0.00
+4,Usage Reasoning Tokens,tokens,p25,0.00
+4,Usage Reasoning Tokens,tokens,p50,0.00
+4,Usage Reasoning Tokens,tokens,p75,0.00
+4,Usage Reasoning Tokens,tokens,p90,0.00
+4,Usage Reasoning Tokens,tokens,p95,0.00
+4,Usage Reasoning Tokens,tokens,p99,0.00
+4,Usage Reasoning Tokens,tokens,std,0.00
+4,Usage Total Tokens,tokens,avg,2931.01
+4,Usage Total Tokens,tokens,min,173.00
+4,Usage Total Tokens,tokens,max,19847.00
+4,Usage Total Tokens,tokens,sum,378100.00
+4,Usage Total Tokens,tokens,p1,176.68
+4,Usage Total Tokens,tokens,p5,242.60
+4,Usage Total Tokens,tokens,p10,335.80
+4,Usage Total Tokens,tokens,p25,578.00
+4,Usage Total Tokens,tokens,p50,1142.00
+4,Usage Total Tokens,tokens,p75,2508.00
+4,Usage Total Tokens,tokens,p90,9877.00
+4,Usage Total Tokens,tokens,p95,12785.60
+4,Usage Total Tokens,tokens,p99,17887.16
+4,Usage Total Tokens,tokens,std,4163.92
+5,Benchmark Duration,sec,avg,119.36
+5,HTTP Blocked,ms,avg,0.00
+5,HTTP Blocked,ms,min,0.00
+5,HTTP Blocked,ms,max,0.00
+5,HTTP Blocked,ms,sum,0.00
+5,HTTP Blocked,ms,p1,0.00
+5,HTTP Blocked,ms,p5,0.00
+5,HTTP Blocked,ms,p10,0.00
+5,HTTP Blocked,ms,p25,0.00
+5,HTTP Blocked,ms,p50,0.00
+5,HTTP Blocked,ms,p75,0.00
+5,HTTP Blocked,ms,p90,0.00
+5,HTTP Blocked,ms,p95,0.00
+5,HTTP Blocked,ms,p99,0.00
+5,HTTP Blocked,ms,std,0.00
+5,HTTP Chunks Received,count,avg,262.67
+5,HTTP Chunks Received,count,min,1.00
+5,HTTP Chunks Received,count,max,2643.00
+5,HTTP Chunks Received,count,sum,36774.00
+5,HTTP Chunks Received,count,p1,1.00
+5,HTTP Chunks Received,count,p5,1.00
+5,HTTP Chunks Received,count,p10,5.00
+5,HTTP Chunks Received,count,p25,21.75
+5,HTTP Chunks Received,count,p50,84.50
+5,HTTP Chunks Received,count,p75,264.75
+5,HTTP Chunks Received,count,p90,754.10
+5,HTTP Chunks Received,count,p95,1144.85
+5,HTTP Chunks Received,count,p99,2563.53
+5,HTTP Chunks Received,count,std,467.77
+5,HTTP Chunks Sent,count,avg,1.00
+5,HTTP Chunks Sent,count,min,1.00
+5,HTTP Chunks Sent,count,max,1.00
+5,HTTP Chunks Sent,count,sum,140.00
+5,HTTP Chunks Sent,count,p1,1.00
+5,HTTP Chunks Sent,count,p5,1.00
+5,HTTP Chunks Sent,count,p10,1.00
+5,HTTP Chunks Sent,count,p25,1.00
+5,HTTP Chunks Sent,count,p50,1.00
+5,HTTP Chunks Sent,count,p75,1.00
+5,HTTP Chunks Sent,count,p90,1.00
+5,HTTP Chunks Sent,count,p95,1.00
+5,HTTP Chunks Sent,count,p99,1.00
+5,HTTP Chunks Sent,count,std,0.00
+5,HTTP Connecting,ms,avg,0.00
+5,HTTP Connecting,ms,min,0.00
+5,HTTP Connecting,ms,max,0.00
+5,HTTP Connecting,ms,sum,0.00
+5,HTTP Connecting,ms,p1,0.00
+5,HTTP Connecting,ms,p5,0.00
+5,HTTP Connecting,ms,p10,0.00
+5,HTTP Connecting,ms,p25,0.00
+5,HTTP Connecting,ms,p50,0.00
+5,HTTP Connecting,ms,p75,0.00
+5,HTTP Connecting,ms,p90,0.00
+5,HTTP Connecting,ms,p95,0.00
+5,HTTP Connecting,ms,p99,0.00
+5,HTTP Connecting,ms,std,0.00
+5,HTTP Connection Overhead,ms,avg,0.00
+5,HTTP Connection Overhead,ms,min,0.00
+5,HTTP Connection Overhead,ms,max,0.00
+5,HTTP Connection Overhead,ms,sum,0.00
+5,HTTP Connection Overhead,ms,p1,0.00
+5,HTTP Connection Overhead,ms,p5,0.00
+5,HTTP Connection Overhead,ms,p10,0.00
+5,HTTP Connection Overhead,ms,p25,0.00
+5,HTTP Connection Overhead,ms,p50,0.00
+5,HTTP Connection Overhead,ms,p75,0.00
+5,HTTP Connection Overhead,ms,p90,0.00
+5,HTTP Connection Overhead,ms,p95,0.00
+5,HTTP Connection Overhead,ms,p99,0.00
+5,HTTP Connection Overhead,ms,std,0.00
+5,HTTP Connection Reused,ratio,avg,1.00
+5,HTTP Connection Reused,ratio,min,1.00
+5,HTTP Connection Reused,ratio,max,1.00
+5,HTTP Connection Reused,ratio,sum,140.00
+5,HTTP Connection Reused,ratio,p1,1.00
+5,HTTP Connection Reused,ratio,p5,1.00
+5,HTTP Connection Reused,ratio,p10,1.00
+5,HTTP Connection Reused,ratio,p25,1.00
+5,HTTP Connection Reused,ratio,p50,1.00
+5,HTTP Connection Reused,ratio,p75,1.00
+5,HTTP Connection Reused,ratio,p90,1.00
+5,HTTP Connection Reused,ratio,p95,1.00
+5,HTTP Connection Reused,ratio,p99,1.00
+5,HTTP Connection Reused,ratio,std,0.00
+5,HTTP Data Received,KB,avg,52.22
+5,HTTP Data Received,KB,min,0.72
+5,HTTP Data Received,KB,max,526.03
+5,HTTP Data Received,KB,sum,7310.49
+5,HTTP Data Received,KB,p1,0.72
+5,HTTP Data Received,KB,p5,0.72
+5,HTTP Data Received,KB,p10,1.49
+5,HTTP Data Received,KB,p25,4.70
+5,HTTP Data Received,KB,p50,16.96
+5,HTTP Data Received,KB,p75,51.42
+5,HTTP Data Received,KB,p90,144.87
+5,HTTP Data Received,KB,p95,220.47
+5,HTTP Data Received,KB,p99,508.10
+5,HTTP Data Received,KB,std,92.42
+5,HTTP Data Sent,KB,avg,7.42
+5,HTTP Data Sent,KB,min,0.33
+5,HTTP Data Sent,KB,max,69.29
+5,HTTP Data Sent,KB,sum,1039.01
+5,HTTP Data Sent,KB,p1,0.33
+5,HTTP Data Sent,KB,p5,0.51
+5,HTTP Data Sent,KB,p10,0.90
+5,HTTP Data Sent,KB,p25,1.61
+5,HTTP Data Sent,KB,p50,4.11
+5,HTTP Data Sent,KB,p75,6.77
+5,HTTP Data Sent,KB,p90,16.18
+5,HTTP Data Sent,KB,p95,26.72
+5,HTTP Data Sent,KB,p99,55.25
+5,HTTP Data Sent,KB,std,11.47
+5,HTTP DNS Lookup,ms,avg,0.00
+5,HTTP DNS Lookup,ms,min,0.00
+5,HTTP DNS Lookup,ms,max,0.00
+5,HTTP DNS Lookup,ms,sum,0.00
+5,HTTP DNS Lookup,ms,p1,0.00
+5,HTTP DNS Lookup,ms,p5,0.00
+5,HTTP DNS Lookup,ms,p10,0.00
+5,HTTP DNS Lookup,ms,p25,0.00
+5,HTTP DNS Lookup,ms,p50,0.00
+5,HTTP DNS Lookup,ms,p75,0.00
+5,HTTP DNS Lookup,ms,p90,0.00
+5,HTTP DNS Lookup,ms,p95,0.00
+5,HTTP DNS Lookup,ms,p99,0.00
+5,HTTP DNS Lookup,ms,std,0.00
+5,HTTP Duration (excl. conn),ms,avg,6278.86
+5,HTTP Duration (excl. conn),ms,min,100.13
+5,HTTP Duration (excl. conn),ms,max,64506.59
+5,HTTP Duration (excl. conn),ms,sum,879041.09
+5,HTTP Duration (excl. conn),ms,p1,102.05
+5,HTTP Duration (excl. conn),ms,p5,120.04
+5,HTTP Duration (excl. conn),ms,p10,199.53
+5,HTTP Duration (excl. conn),ms,p25,628.26
+5,HTTP Duration (excl. conn),ms,p50,1916.47
+5,HTTP Duration (excl. conn),ms,p75,6266.84
+5,HTTP Duration (excl. conn),ms,p90,17438.43
+5,HTTP Duration (excl. conn),ms,p95,26112.38
+5,HTTP Duration (excl. conn),ms,p99,60477.94
+5,HTTP Duration (excl. conn),ms,std,11120.59
+5,HTTP Receiving,ms,avg,6115.29
+5,HTTP Receiving,ms,min,0.00
+5,HTTP Receiving,ms,max,64316.98
+5,HTTP Receiving,ms,sum,856140.89
+5,HTTP Receiving,ms,p1,0.00
+5,HTTP Receiving,ms,p5,0.00
+5,HTTP Receiving,ms,p10,79.16
+5,HTTP Receiving,ms,p25,519.47
+5,HTTP Receiving,ms,p50,1791.13
+5,HTTP Receiving,ms,p75,6122.79
+5,HTTP Receiving,ms,p90,17152.92
+5,HTTP Receiving,ms,p95,25894.01
+5,HTTP Receiving,ms,p99,60171.99
+5,HTTP Receiving,ms,std,11096.17
+5,HTTP Sending,ms,avg,0.07
+5,HTTP Sending,ms,min,0.03
+5,HTTP Sending,ms,max,0.08
+5,HTTP Sending,ms,sum,9.19
+5,HTTP Sending,ms,p1,0.06
+5,HTTP Sending,ms,p5,0.06
+5,HTTP Sending,ms,p10,0.06
+5,HTTP Sending,ms,p25,0.06
+5,HTTP Sending,ms,p50,0.07
+5,HTTP Sending,ms,p75,0.07
+5,HTTP Sending,ms,p90,0.07
+5,HTTP Sending,ms,p95,0.07
+5,HTTP Sending,ms,p99,0.08
+5,HTTP Sending,ms,std,0.01
+5,HTTP Total Time,ms,avg,6278.86
+5,HTTP Total Time,ms,min,100.13
+5,HTTP Total Time,ms,max,64506.59
+5,HTTP Total Time,ms,sum,879041.09
+5,HTTP Total Time,ms,p1,102.05
+5,HTTP Total Time,ms,p5,120.04
+5,HTTP Total Time,ms,p10,199.53
+5,HTTP Total Time,ms,p25,628.26
+5,HTTP Total Time,ms,p50,1916.47
+5,HTTP Total Time,ms,p75,6266.84
+5,HTTP Total Time,ms,p90,17438.43
+5,HTTP Total Time,ms,p95,26112.38
+5,HTTP Total Time,ms,p99,60477.94
+5,HTTP Total Time,ms,std,11120.59
+5,HTTP Waiting (TTFB),ms,avg,163.51
+5,HTTP Waiting (TTFB),ms,min,96.84
+5,HTTP Waiting (TTFB),ms,max,560.67
+5,HTTP Waiting (TTFB),ms,sum,22891.01
+5,HTTP Waiting (TTFB),ms,p1,97.10
+5,HTTP Waiting (TTFB),ms,p5,102.35
+5,HTTP Waiting (TTFB),ms,p10,104.41
+5,HTTP Waiting (TTFB),ms,p25,111.13
+5,HTTP Waiting (TTFB),ms,p50,129.55
+5,HTTP Waiting (TTFB),ms,p75,164.87
+5,HTTP Waiting (TTFB),ms,p90,257.58
+5,HTTP Waiting (TTFB),ms,p95,393.74
+5,HTTP Waiting (TTFB),ms,p99,533.39
+5,HTTP Waiting (TTFB),ms,std,95.04
+5,Input Sequence Length,tokens,avg,1687.75
+5,Input Sequence Length,tokens,min,86.00
+5,Input Sequence Length,tokens,max,15730.00
+5,Input Sequence Length,tokens,sum,236285.00
+5,Input Sequence Length,tokens,p1,86.00
+5,Input Sequence Length,tokens,p5,118.00
+5,Input Sequence Length,tokens,p10,212.40
+5,Input Sequence Length,tokens,p25,358.00
+5,Input Sequence Length,tokens,p50,938.00
+5,Input Sequence Length,tokens,p75,1542.00
+5,Input Sequence Length,tokens,p90,3674.50
+5,Input Sequence Length,tokens,p95,6079.95
+5,Input Sequence Length,tokens,p99,12580.63
+5,Input Sequence Length,tokens,std,2603.15
+5,Inter Chunk Latency,ms,avg,22.70
+5,Inter Chunk Latency,ms,min,0.00
+5,Inter Chunk Latency,ms,max,775.35
+5,Inter Chunk Latency,ms,sum,856140.93
+5,Inter Chunk Latency,ms,p1,0.00
+5,Inter Chunk Latency,ms,p5,9.09
+5,Inter Chunk Latency,ms,p10,14.84
+5,Inter Chunk Latency,ms,p25,18.28
+5,Inter Chunk Latency,ms,p50,20.03
+5,Inter Chunk Latency,ms,p75,21.88
+5,Inter Chunk Latency,ms,p90,25.81
+5,Inter Chunk Latency,ms,p95,36.82
+5,Inter Chunk Latency,ms,p99,98.04
+5,Inter Chunk Latency,ms,std,23.84
+5,Inter Token Latency,ms,avg,22.20
+5,Inter Token Latency,ms,min,4.34
+5,Inter Token Latency,ms,max,38.94
+5,Inter Token Latency,ms,sum,2930.77
+5,Inter Token Latency,ms,p1,9.49
+5,Inter Token Latency,ms,p5,19.74
+5,Inter Token Latency,ms,p10,20.06
+5,Inter Token Latency,ms,p25,20.69
+5,Inter Token Latency,ms,p50,21.94
+5,Inter Token Latency,ms,p75,23.16
+5,Inter Token Latency,ms,p90,25.00
+5,Inter Token Latency,ms,p95,26.32
+5,Inter Token Latency,ms,p99,34.79
+5,Inter Token Latency,ms,std,3.56
+5,OSL Mismatch Count,requests,avg,0.00
+5,OSL Mismatch Diff %,%,avg,0.00
+5,OSL Mismatch Diff %,%,min,0.00
+5,OSL Mismatch Diff %,%,max,0.00
+5,OSL Mismatch Diff %,%,sum,0.00
+5,OSL Mismatch Diff %,%,p1,0.00
+5,OSL Mismatch Diff %,%,p5,0.00
+5,OSL Mismatch Diff %,%,p10,0.00
+5,OSL Mismatch Diff %,%,p25,0.00
+5,OSL Mismatch Diff %,%,p50,0.00
+5,OSL Mismatch Diff %,%,p75,0.00
+5,OSL Mismatch Diff %,%,p90,0.00
+5,OSL Mismatch Diff %,%,p95,0.00
+5,OSL Mismatch Diff %,%,p99,0.00
+5,OSL Mismatch Diff %,%,std,0.00
+5,Output Sequence Length,tokens,avg,270.54
+5,Output Sequence Length,tokens,min,1.00
+5,Output Sequence Length,tokens,max,2758.00
+5,Output Sequence Length,tokens,sum,37876.00
+5,Output Sequence Length,tokens,p1,1.00
+5,Output Sequence Length,tokens,p5,1.00
+5,Output Sequence Length,tokens,p10,5.00
+5,Output Sequence Length,tokens,p25,21.75
+5,Output Sequence Length,tokens,p50,86.00
+5,Output Sequence Length,tokens,p75,265.75
+5,Output Sequence Length,tokens,p90,755.60
+5,Output Sequence Length,tokens,p95,1150.10
+5,Output Sequence Length,tokens,p99,2649.88
+5,Output Sequence Length,tokens,std,483.87
+5,Output Token Count,tokens,avg,270.54
+5,Output Token Count,tokens,min,1.00
+5,Output Token Count,tokens,max,2758.00
+5,Output Token Count,tokens,sum,37876.00
+5,Output Token Count,tokens,p1,1.00
+5,Output Token Count,tokens,p5,1.00
+5,Output Token Count,tokens,p10,5.00
+5,Output Token Count,tokens,p25,21.75
+5,Output Token Count,tokens,p50,86.00
+5,Output Token Count,tokens,p75,265.75
+5,Output Token Count,tokens,p90,755.60
+5,Output Token Count,tokens,p95,1150.10
+5,Output Token Count,tokens,p99,2649.88
+5,Output Token Count,tokens,std,483.87
+5,Output Token Throughput,tokens/sec,avg,317.32
+5,Output Token Throughput Per User,tokens/sec/user,avg,47.40
+5,Output Token Throughput Per User,tokens/sec/user,min,25.68
+5,Output Token Throughput Per User,tokens/sec/user,max,230.60
+5,Output Token Throughput Per User,tokens/sec/user,sum,6256.33
+5,Output Token Throughput Per User,tokens/sec/user,p1,28.78
+5,Output Token Throughput Per User,tokens/sec/user,p5,38.00
+5,Output Token Throughput Per User,tokens/sec/user,p10,40.00
+5,Output Token Throughput Per User,tokens/sec/user,p25,43.18
+5,Output Token Throughput Per User,tokens/sec/user,p50,45.59
+5,Output Token Throughput Per User,tokens/sec/user,p75,48.33
+5,Output Token Throughput Per User,tokens/sec/user,p90,49.86
+5,Output Token Throughput Per User,tokens/sec/user,p95,50.65
+5,Output Token Throughput Per User,tokens/sec/user,p99,131.05
+5,Output Token Throughput Per User,tokens/sec/user,std,19.56
+5,Prefill Throughput Per User,tokens/sec/user,avg,8120.01
+5,Prefill Throughput Per User,tokens/sec/user,min,778.20
+5,Prefill Throughput Per User,tokens/sec/user,max,28051.12
+5,Prefill Throughput Per User,tokens/sec/user,sum,1136800.76
+5,Prefill Throughput Per User,tokens/sec/user,p1,824.22
+5,Prefill Throughput Per User,tokens/sec/user,p5,1015.29
+5,Prefill Throughput Per User,tokens/sec/user,p10,1700.87
+5,Prefill Throughput Per User,tokens/sec/user,p25,3059.54
+5,Prefill Throughput Per User,tokens/sec/user,p50,6941.55
+5,Prefill Throughput Per User,tokens/sec/user,p75,11061.90
+5,Prefill Throughput Per User,tokens/sec/user,p90,16900.61
+5,Prefill Throughput Per User,tokens/sec/user,p95,22563.96
+5,Prefill Throughput Per User,tokens/sec/user,p99,27088.44
+5,Prefill Throughput Per User,tokens/sec/user,std,6414.51
+5,Reasoning Token Count,tokens,avg,0.00
+5,Reasoning Token Count,tokens,min,0.00
+5,Reasoning Token Count,tokens,max,0.00
+5,Reasoning Token Count,tokens,sum,0.00
+5,Reasoning Token Count,tokens,p1,0.00
+5,Reasoning Token Count,tokens,p5,0.00
+5,Reasoning Token Count,tokens,p10,0.00
+5,Reasoning Token Count,tokens,p25,0.00
+5,Reasoning Token Count,tokens,p50,0.00
+5,Reasoning Token Count,tokens,p75,0.00
+5,Reasoning Token Count,tokens,p90,0.00
+5,Reasoning Token Count,tokens,p95,0.00
+5,Reasoning Token Count,tokens,p99,0.00
+5,Reasoning Token Count,tokens,std,0.00
+5,Request Count,requests,avg,140.00
+5,Request Latency,ms,avg,6278.90
+5,Request Latency,ms,min,100.16
+5,Request Latency,ms,max,64506.63
+5,Request Latency,ms,sum,879045.33
+5,Request Latency,ms,p1,102.08
+5,Request Latency,ms,p5,120.07
+5,Request Latency,ms,p10,199.56
+5,Request Latency,ms,p25,628.29
+5,Request Latency,ms,p50,1916.50
+5,Request Latency,ms,p75,6266.87
+5,Request Latency,ms,p90,17438.46
+5,Request Latency,ms,p95,26112.41
+5,Request Latency,ms,p99,60477.97
+5,Request Latency,ms,std,11120.59
+5,Request Throughput,requests/sec,avg,1.17
+5,Time to First Output Token,ms,avg,163.60
+5,Time to First Output Token,ms,min,96.94
+5,Time to First Output Token,ms,max,560.76
+5,Time to First Output Token,ms,sum,22904.40
+5,Time to First Output Token,ms,p1,97.20
+5,Time to First Output Token,ms,p5,102.45
+5,Time to First Output Token,ms,p10,104.50
+5,Time to First Output Token,ms,p25,111.23
+5,Time to First Output Token,ms,p50,129.64
+5,Time to First Output Token,ms,p75,164.97
+5,Time to First Output Token,ms,p90,257.67
+5,Time to First Output Token,ms,p95,393.84
+5,Time to First Output Token,ms,p99,533.48
+5,Time to First Output Token,ms,std,95.04
+5,Time to First Token,ms,avg,163.60
+5,Time to First Token,ms,min,96.94
+5,Time to First Token,ms,max,560.76
+5,Time to First Token,ms,sum,22904.40
+5,Time to First Token,ms,p1,97.20
+5,Time to First Token,ms,p5,102.45
+5,Time to First Token,ms,p10,104.50
+5,Time to First Token,ms,p25,111.23
+5,Time to First Token,ms,p50,129.64
+5,Time to First Token,ms,p75,164.97
+5,Time to First Token,ms,p90,257.67
+5,Time to First Token,ms,p95,393.84
+5,Time to First Token,ms,p99,533.48
+5,Time to First Token,ms,std,95.04
+5,Time to Second Token,ms,avg,19.00
+5,Time to Second Token,ms,min,0.00
+5,Time to Second Token,ms,max,63.40
+5,Time to Second Token,ms,sum,2508.52
+5,Time to Second Token,ms,p1,0.00
+5,Time to Second Token,ms,p5,7.84
+5,Time to Second Token,ms,p10,12.73
+5,Time to Second Token,ms,p25,16.14
+5,Time to Second Token,ms,p50,19.08
+5,Time to Second Token,ms,p75,20.70
+5,Time to Second Token,ms,p90,24.21
+5,Time to Second Token,ms,p95,27.88
+5,Time to Second Token,ms,p99,53.89
+5,Time to Second Token,ms,std,7.81
+5,Total Input Sequence Length,tokens,avg,236285.00
+5,Total Output Sequence Length,tokens,avg,37876.00
+5,Total Output Tokens,tokens,avg,37876.00
+5,Total Reasoning Tokens,tokens,avg,0.00
+5,Total Token Throughput,tokens/sec,avg,2296.89
+5,Total Usage Completion Tokens,tokens,avg,37876.00
+5,Total Usage Prompt Tokens,tokens,avg,236285.00
+5,Total Usage Total Tokens,tokens,avg,274161.00
+5,Usage Completion Tokens,tokens,avg,270.54
+5,Usage Completion Tokens,tokens,min,1.00
+5,Usage Completion Tokens,tokens,max,2758.00
+5,Usage Completion Tokens,tokens,sum,37876.00
+5,Usage Completion Tokens,tokens,p1,1.00
+5,Usage Completion Tokens,tokens,p5,1.00
+5,Usage Completion Tokens,tokens,p10,5.00
+5,Usage Completion Tokens,tokens,p25,21.75
+5,Usage Completion Tokens,tokens,p50,86.00
+5,Usage Completion Tokens,tokens,p75,265.75
+5,Usage Completion Tokens,tokens,p90,755.60
+5,Usage Completion Tokens,tokens,p95,1150.10
+5,Usage Completion Tokens,tokens,p99,2649.88
+5,Usage Completion Tokens,tokens,std,483.87
+5,Usage Prompt Tokens,tokens,avg,1687.75
+5,Usage Prompt Tokens,tokens,min,86.00
+5,Usage Prompt Tokens,tokens,max,15730.00
+5,Usage Prompt Tokens,tokens,sum,236285.00
+5,Usage Prompt Tokens,tokens,p1,86.00
+5,Usage Prompt Tokens,tokens,p5,118.00
+5,Usage Prompt Tokens,tokens,p10,212.40
+5,Usage Prompt Tokens,tokens,p25,358.00
+5,Usage Prompt Tokens,tokens,p50,938.00
+5,Usage Prompt Tokens,tokens,p75,1542.00
+5,Usage Prompt Tokens,tokens,p90,3674.50
+5,Usage Prompt Tokens,tokens,p95,6079.95
+5,Usage Prompt Tokens,tokens,p99,12580.63
+5,Usage Prompt Tokens,tokens,std,2603.15
+5,Usage Reasoning Tokens,tokens,avg,0.00
+5,Usage Reasoning Tokens,tokens,min,0.00
+5,Usage Reasoning Tokens,tokens,max,0.00
+5,Usage Reasoning Tokens,tokens,sum,0.00
+5,Usage Reasoning Tokens,tokens,p1,0.00
+5,Usage Reasoning Tokens,tokens,p5,0.00
+5,Usage Reasoning Tokens,tokens,p10,0.00
+5,Usage Reasoning Tokens,tokens,p25,0.00
+5,Usage Reasoning Tokens,tokens,p50,0.00
+5,Usage Reasoning Tokens,tokens,p75,0.00
+5,Usage Reasoning Tokens,tokens,p90,0.00
+5,Usage Reasoning Tokens,tokens,p95,0.00
+5,Usage Reasoning Tokens,tokens,p99,0.00
+5,Usage Reasoning Tokens,tokens,std,0.00
+5,Usage Total Tokens,tokens,avg,1958.29
+5,Usage Total Tokens,tokens,min,87.00
+5,Usage Total Tokens,tokens,max,16485.00
+5,Usage Total Tokens,tokens,sum,274161.00
+5,Usage Total Tokens,tokens,p1,87.00
+5,Usage Total Tokens,tokens,p5,167.95
+5,Usage Total Tokens,tokens,p10,270.60
+5,Usage Total Tokens,tokens,p25,436.25
+5,Usage Total Tokens,tokens,p50,1207.00
+5,Usage Total Tokens,tokens,p75,1930.25
+5,Usage Total Tokens,tokens,p90,5053.40
+5,Usage Total Tokens,tokens,p95,6462.30
+5,Usage Total Tokens,tokens,p99,13784.86
+5,Usage Total Tokens,tokens,std,2786.28
+6,Benchmark Duration,sec,avg,271.07
+6,HTTP Blocked,ms,avg,0.00
+6,HTTP Blocked,ms,min,0.00
+6,HTTP Blocked,ms,max,0.00
+6,HTTP Blocked,ms,sum,0.00
+6,HTTP Blocked,ms,p1,0.00
+6,HTTP Blocked,ms,p5,0.00
+6,HTTP Blocked,ms,p10,0.00
+6,HTTP Blocked,ms,p25,0.00
+6,HTTP Blocked,ms,p50,0.00
+6,HTTP Blocked,ms,p75,0.00
+6,HTTP Blocked,ms,p90,0.00
+6,HTTP Blocked,ms,p95,0.00
+6,HTTP Blocked,ms,p99,0.00
+6,HTTP Blocked,ms,std,0.00
+6,HTTP Chunks Received,count,avg,275.39
+6,HTTP Chunks Received,count,min,1.00
+6,HTTP Chunks Received,count,max,10391.00
+6,HTTP Chunks Received,count,sum,42685.00
+6,HTTP Chunks Received,count,p1,1.00
+6,HTTP Chunks Received,count,p5,2.00
+6,HTTP Chunks Received,count,p10,5.80
+6,HTTP Chunks Received,count,p25,22.50
+6,HTTP Chunks Received,count,p50,75.00
+6,HTTP Chunks Received,count,p75,183.50
+6,HTTP Chunks Received,count,p90,530.00
+6,HTTP Chunks Received,count,p95,1018.10
+6,HTTP Chunks Received,count,p99,2934.28
+6,HTTP Chunks Received,count,std,934.64
+6,HTTP Chunks Sent,count,avg,1.00
+6,HTTP Chunks Sent,count,min,1.00
+6,HTTP Chunks Sent,count,max,1.00
+6,HTTP Chunks Sent,count,sum,155.00
+6,HTTP Chunks Sent,count,p1,1.00
+6,HTTP Chunks Sent,count,p5,1.00
+6,HTTP Chunks Sent,count,p10,1.00
+6,HTTP Chunks Sent,count,p25,1.00
+6,HTTP Chunks Sent,count,p50,1.00
+6,HTTP Chunks Sent,count,p75,1.00
+6,HTTP Chunks Sent,count,p90,1.00
+6,HTTP Chunks Sent,count,p95,1.00
+6,HTTP Chunks Sent,count,p99,1.00
+6,HTTP Chunks Sent,count,std,0.00
+6,HTTP Connecting,ms,avg,0.00
+6,HTTP Connecting,ms,min,0.00
+6,HTTP Connecting,ms,max,0.00
+6,HTTP Connecting,ms,sum,0.00
+6,HTTP Connecting,ms,p1,0.00
+6,HTTP Connecting,ms,p5,0.00
+6,HTTP Connecting,ms,p10,0.00
+6,HTTP Connecting,ms,p25,0.00
+6,HTTP Connecting,ms,p50,0.00
+6,HTTP Connecting,ms,p75,0.00
+6,HTTP Connecting,ms,p90,0.00
+6,HTTP Connecting,ms,p95,0.00
+6,HTTP Connecting,ms,p99,0.00
+6,HTTP Connecting,ms,std,0.00
+6,HTTP Connection Overhead,ms,avg,0.00
+6,HTTP Connection Overhead,ms,min,0.00
+6,HTTP Connection Overhead,ms,max,0.00
+6,HTTP Connection Overhead,ms,sum,0.00
+6,HTTP Connection Overhead,ms,p1,0.00
+6,HTTP Connection Overhead,ms,p5,0.00
+6,HTTP Connection Overhead,ms,p10,0.00
+6,HTTP Connection Overhead,ms,p25,0.00
+6,HTTP Connection Overhead,ms,p50,0.00
+6,HTTP Connection Overhead,ms,p75,0.00
+6,HTTP Connection Overhead,ms,p90,0.00
+6,HTTP Connection Overhead,ms,p95,0.00
+6,HTTP Connection Overhead,ms,p99,0.00
+6,HTTP Connection Overhead,ms,std,0.00
+6,HTTP Connection Reused,ratio,avg,1.00
+6,HTTP Connection Reused,ratio,min,1.00
+6,HTTP Connection Reused,ratio,max,1.00
+6,HTTP Connection Reused,ratio,sum,155.00
+6,HTTP Connection Reused,ratio,p1,1.00
+6,HTTP Connection Reused,ratio,p5,1.00
+6,HTTP Connection Reused,ratio,p10,1.00
+6,HTTP Connection Reused,ratio,p25,1.00
+6,HTTP Connection Reused,ratio,p50,1.00
+6,HTTP Connection Reused,ratio,p75,1.00
+6,HTTP Connection Reused,ratio,p90,1.00
+6,HTTP Connection Reused,ratio,p95,1.00
+6,HTTP Connection Reused,ratio,p99,1.00
+6,HTTP Connection Reused,ratio,std,0.00
+6,HTTP Data Received,KB,avg,55.00
+6,HTTP Data Received,KB,min,0.72
+6,HTTP Data Received,KB,max,2050.79
+6,HTTP Data Received,KB,sum,8525.58
+6,HTTP Data Received,KB,p1,0.72
+6,HTTP Data Received,KB,p5,0.92
+6,HTTP Data Received,KB,p10,2.05
+6,HTTP Data Received,KB,p25,4.85
+6,HTTP Data Received,KB,p50,15.06
+6,HTTP Data Received,KB,p75,35.85
+6,HTTP Data Received,KB,p90,106.58
+6,HTTP Data Received,KB,p95,201.25
+6,HTTP Data Received,KB,p99,584.66
+6,HTTP Data Received,KB,std,184.57
+6,HTTP Data Sent,KB,avg,8.80
+6,HTTP Data Sent,KB,min,0.36
+6,HTTP Data Sent,KB,max,59.40
+6,HTTP Data Sent,KB,sum,1364.59
+6,HTTP Data Sent,KB,p1,0.50
+6,HTTP Data Sent,KB,p5,0.64
+6,HTTP Data Sent,KB,p10,1.00
+6,HTTP Data Sent,KB,p25,1.69
+6,HTTP Data Sent,KB,p50,4.16
+6,HTTP Data Sent,KB,p75,7.82
+6,HTTP Data Sent,KB,p90,22.02
+6,HTTP Data Sent,KB,p95,46.74
+6,HTTP Data Sent,KB,p99,58.95
+6,HTTP Data Sent,KB,std,13.26
+6,HTTP DNS Lookup,ms,avg,0.00
+6,HTTP DNS Lookup,ms,min,0.00
+6,HTTP DNS Lookup,ms,max,0.00
+6,HTTP DNS Lookup,ms,sum,0.00
+6,HTTP DNS Lookup,ms,p1,0.00
+6,HTTP DNS Lookup,ms,p5,0.00
+6,HTTP DNS Lookup,ms,p10,0.00
+6,HTTP DNS Lookup,ms,p25,0.00
+6,HTTP DNS Lookup,ms,p50,0.00
+6,HTTP DNS Lookup,ms,p75,0.00
+6,HTTP DNS Lookup,ms,p90,0.00
+6,HTTP DNS Lookup,ms,p95,0.00
+6,HTTP DNS Lookup,ms,p99,0.00
+6,HTTP DNS Lookup,ms,std,0.00
+6,HTTP Duration (excl. conn),ms,avg,6699.62
+6,HTTP Duration (excl. conn),ms,min,107.59
+6,HTTP Duration (excl. conn),ms,max,238658.71
+6,HTTP Duration (excl. conn),ms,sum,1038441.68
+6,HTTP Duration (excl. conn),ms,p1,124.88
+6,HTTP Duration (excl. conn),ms,p5,173.49
+6,HTTP Duration (excl. conn),ms,p10,261.46
+6,HTTP Duration (excl. conn),ms,p25,643.58
+6,HTTP Duration (excl. conn),ms,p50,2023.75
+6,HTTP Duration (excl. conn),ms,p75,4390.06
+6,HTTP Duration (excl. conn),ms,p90,13618.69
+6,HTTP Duration (excl. conn),ms,p95,24890.51
+6,HTTP Duration (excl. conn),ms,p99,69831.37
+6,HTTP Duration (excl. conn),ms,std,21653.72
+6,HTTP Receiving,ms,avg,6519.86
+6,HTTP Receiving,ms,min,0.00
+6,HTTP Receiving,ms,max,238509.67
+6,HTTP Receiving,ms,sum,1010578.18
+6,HTTP Receiving,ms,p1,0.00
+6,HTTP Receiving,ms,p5,29.70
+6,HTTP Receiving,ms,p10,128.81
+6,HTTP Receiving,ms,p25,509.71
+6,HTTP Receiving,ms,p50,1815.70
+6,HTTP Receiving,ms,p75,4206.58
+6,HTTP Receiving,ms,p90,13211.28
+6,HTTP Receiving,ms,p95,24665.95
+6,HTTP Receiving,ms,p99,69505.00
+6,HTTP Receiving,ms,std,21640.46
+6,HTTP Sending,ms,avg,0.07
+6,HTTP Sending,ms,min,0.06
+6,HTTP Sending,ms,max,0.08
+6,HTTP Sending,ms,sum,10.27
+6,HTTP Sending,ms,p1,0.06
+6,HTTP Sending,ms,p5,0.06
+6,HTTP Sending,ms,p10,0.06
+6,HTTP Sending,ms,p25,0.06
+6,HTTP Sending,ms,p50,0.07
+6,HTTP Sending,ms,p75,0.07
+6,HTTP Sending,ms,p90,0.07
+6,HTTP Sending,ms,p95,0.07
+6,HTTP Sending,ms,p99,0.08
+6,HTTP Sending,ms,std,0.00
+6,HTTP Total Time,ms,avg,6699.62
+6,HTTP Total Time,ms,min,107.59
+6,HTTP Total Time,ms,max,238658.71
+6,HTTP Total Time,ms,sum,1038441.68
+6,HTTP Total Time,ms,p1,124.88
+6,HTTP Total Time,ms,p5,173.49
+6,HTTP Total Time,ms,p10,261.46
+6,HTTP Total Time,ms,p25,643.58
+6,HTTP Total Time,ms,p50,2023.75
+6,HTTP Total Time,ms,p75,4390.06
+6,HTTP Total Time,ms,p90,13618.69
+6,HTTP Total Time,ms,p95,24890.51
+6,HTTP Total Time,ms,p99,69831.37
+6,HTTP Total Time,ms,std,21653.72
+6,HTTP Waiting (TTFB),ms,avg,179.70
+6,HTTP Waiting (TTFB),ms,min,91.36
+6,HTTP Waiting (TTFB),ms,max,670.71
+6,HTTP Waiting (TTFB),ms,sum,27853.23
+6,HTTP Waiting (TTFB),ms,p1,94.62
+6,HTTP Waiting (TTFB),ms,p5,100.95
+6,HTTP Waiting (TTFB),ms,p10,106.26
+6,HTTP Waiting (TTFB),ms,p25,112.59
+6,HTTP Waiting (TTFB),ms,p50,138.24
+6,HTTP Waiting (TTFB),ms,p75,206.49
+6,HTTP Waiting (TTFB),ms,p90,310.54
+6,HTTP Waiting (TTFB),ms,p95,423.09
+6,HTTP Waiting (TTFB),ms,p99,556.92
+6,HTTP Waiting (TTFB),ms,std,106.07
+6,Input Sequence Length,tokens,avg,2002.86
+6,Input Sequence Length,tokens,min,86.00
+6,Input Sequence Length,tokens,max,13499.00
+6,Input Sequence Length,tokens,sum,310444.00
+6,Input Sequence Length,tokens,p1,118.00
+6,Input Sequence Length,tokens,p5,150.00
+6,Input Sequence Length,tokens,p10,230.00
+6,Input Sequence Length,tokens,p25,390.00
+6,Input Sequence Length,tokens,p50,950.00
+6,Input Sequence Length,tokens,p75,1745.00
+6,Input Sequence Length,tokens,p90,4957.40
+6,Input Sequence Length,tokens,p95,10621.70
+6,Input Sequence Length,tokens,p99,13463.18
+6,Input Sequence Length,tokens,std,3023.54
+6,Inter Chunk Latency,ms,avg,22.94
+6,Inter Chunk Latency,ms,min,0.00
+6,Inter Chunk Latency,ms,max,1098.67
+6,Inter Chunk Latency,ms,sum,1010578.29
+6,Inter Chunk Latency,ms,p1,0.00
+6,Inter Chunk Latency,ms,p5,7.85
+6,Inter Chunk Latency,ms,p10,15.09
+6,Inter Chunk Latency,ms,p25,18.46
+6,Inter Chunk Latency,ms,p50,19.98
+6,Inter Chunk Latency,ms,p75,21.52
+6,Inter Chunk Latency,ms,p90,25.27
+6,Inter Chunk Latency,ms,p95,36.46
+6,Inter Chunk Latency,ms,p99,127.26
+6,Inter Chunk Latency,ms,std,27.44
+6,Inter Token Latency,ms,avg,23.36
+6,Inter Token Latency,ms,min,17.16
+6,Inter Token Latency,ms,max,41.99
+6,Inter Token Latency,ms,sum,3457.48
+6,Inter Token Latency,ms,p1,19.72
+6,Inter Token Latency,ms,p5,20.03
+6,Inter Token Latency,ms,p10,20.27
+6,Inter Token Latency,ms,p25,21.09
+6,Inter Token Latency,ms,p50,22.69
+6,Inter Token Latency,ms,p75,24.07
+6,Inter Token Latency,ms,p90,26.54
+6,Inter Token Latency,ms,p95,31.09
+6,Inter Token Latency,ms,p99,35.32
+6,Inter Token Latency,ms,std,3.49
+6,OSL Mismatch Count,requests,avg,0.00
+6,OSL Mismatch Diff %,%,avg,0.00
+6,OSL Mismatch Diff %,%,min,0.00
+6,OSL Mismatch Diff %,%,max,0.00
+6,OSL Mismatch Diff %,%,sum,0.00
+6,OSL Mismatch Diff %,%,p1,0.00
+6,OSL Mismatch Diff %,%,p5,0.00
+6,OSL Mismatch Diff %,%,p10,0.00
+6,OSL Mismatch Diff %,%,p25,0.00
+6,OSL Mismatch Diff %,%,p50,0.00
+6,OSL Mismatch Diff %,%,p75,0.00
+6,OSL Mismatch Diff %,%,p90,0.00
+6,OSL Mismatch Diff %,%,p95,0.00
+6,OSL Mismatch Diff %,%,p99,0.00
+6,OSL Mismatch Diff %,%,std,0.00
+6,Output Sequence Length,tokens,avg,285.29
+6,Output Sequence Length,tokens,min,1.00
+6,Output Sequence Length,tokens,max,10774.00
+6,Output Sequence Length,tokens,sum,44220.00
+6,Output Sequence Length,tokens,p1,1.00
+6,Output Sequence Length,tokens,p5,2.00
+6,Output Sequence Length,tokens,p10,8.00
+6,Output Sequence Length,tokens,p25,22.50
+6,Output Sequence Length,tokens,p50,76.00
+6,Output Sequence Length,tokens,p75,184.50
+6,Output Sequence Length,tokens,p90,556.20
+6,Output Sequence Length,tokens,p95,1044.40
+6,Output Sequence Length,tokens,p99,3066.98
+6,Output Sequence Length,tokens,std,969.22
+6,Output Token Count,tokens,avg,285.29
+6,Output Token Count,tokens,min,1.00
+6,Output Token Count,tokens,max,10774.00
+6,Output Token Count,tokens,sum,44220.00
+6,Output Token Count,tokens,p1,1.00
+6,Output Token Count,tokens,p5,2.00
+6,Output Token Count,tokens,p10,8.00
+6,Output Token Count,tokens,p25,22.50
+6,Output Token Count,tokens,p50,76.00
+6,Output Token Count,tokens,p75,184.50
+6,Output Token Count,tokens,p90,556.20
+6,Output Token Count,tokens,p95,1044.40
+6,Output Token Count,tokens,p99,3066.98
+6,Output Token Count,tokens,std,969.22
+6,Output Token Throughput,tokens/sec,avg,163.13
+6,Output Token Throughput Per User,tokens/sec/user,avg,43.57
+6,Output Token Throughput Per User,tokens/sec/user,min,23.82
+6,Output Token Throughput Per User,tokens/sec/user,max,58.29
+6,Output Token Throughput Per User,tokens/sec/user,sum,6447.91
+6,Output Token Throughput Per User,tokens/sec/user,p1,28.31
+6,Output Token Throughput Per User,tokens/sec/user,p5,32.18
+6,Output Token Throughput Per User,tokens/sec/user,p10,37.69
+6,Output Token Throughput Per User,tokens/sec/user,p25,41.55
+6,Output Token Throughput Per User,tokens/sec/user,p50,44.08
+6,Output Token Throughput Per User,tokens/sec/user,p75,47.42
+6,Output Token Throughput Per User,tokens/sec/user,p90,49.33
+6,Output Token Throughput Per User,tokens/sec/user,p95,49.92
+6,Output Token Throughput Per User,tokens/sec/user,p99,50.70
+6,Output Token Throughput Per User,tokens/sec/user,std,5.24
+6,Prefill Throughput Per User,tokens/sec/user,avg,8521.87
+6,Prefill Throughput Per User,tokens/sec/user,min,603.23
+6,Prefill Throughput Per User,tokens/sec/user,max,33767.19
+6,Prefill Throughput Per User,tokens/sec/user,sum,1320889.99
+6,Prefill Throughput Per User,tokens/sec/user,p1,912.12
+6,Prefill Throughput Per User,tokens/sec/user,p5,1320.71
+6,Prefill Throughput Per User,tokens/sec/user,p10,1781.74
+6,Prefill Throughput Per User,tokens/sec/user,p25,3267.11
+6,Prefill Throughput Per User,tokens/sec/user,p50,6375.56
+6,Prefill Throughput Per User,tokens/sec/user,p75,10996.59
+6,Prefill Throughput Per User,tokens/sec/user,p90,19991.04
+6,Prefill Throughput Per User,tokens/sec/user,p95,25021.01
+6,Prefill Throughput Per User,tokens/sec/user,p99,28279.88
+6,Prefill Throughput Per User,tokens/sec/user,std,7115.69
+6,Reasoning Token Count,tokens,avg,0.00
+6,Reasoning Token Count,tokens,min,0.00
+6,Reasoning Token Count,tokens,max,0.00
+6,Reasoning Token Count,tokens,sum,0.00
+6,Reasoning Token Count,tokens,p1,0.00
+6,Reasoning Token Count,tokens,p5,0.00
+6,Reasoning Token Count,tokens,p10,0.00
+6,Reasoning Token Count,tokens,p25,0.00
+6,Reasoning Token Count,tokens,p50,0.00
+6,Reasoning Token Count,tokens,p75,0.00
+6,Reasoning Token Count,tokens,p90,0.00
+6,Reasoning Token Count,tokens,p95,0.00
+6,Reasoning Token Count,tokens,p99,0.00
+6,Reasoning Token Count,tokens,std,0.00
+6,Request Count,requests,avg,155.00
+6,Request Latency,ms,avg,6699.65
+6,Request Latency,ms,min,107.62
+6,Request Latency,ms,max,238658.74
+6,Request Latency,ms,sum,1038446.45
+6,Request Latency,ms,p1,124.90
+6,Request Latency,ms,p5,173.52
+6,Request Latency,ms,p10,261.49
+6,Request Latency,ms,p25,643.61
+6,Request Latency,ms,p50,2023.78
+6,Request Latency,ms,p75,4390.09
+6,Request Latency,ms,p90,13618.72
+6,Request Latency,ms,p95,24890.54
+6,Request Latency,ms,p99,69831.40
+6,Request Latency,ms,std,21653.72
+6,Request Throughput,requests/sec,avg,0.57
+6,Time to First Output Token,ms,avg,179.79
+6,Time to First Output Token,ms,min,91.45
+6,Time to First Output Token,ms,max,670.80
+6,Time to First Output Token,ms,sum,27868.17
+6,Time to First Output Token,ms,p1,94.72
+6,Time to First Output Token,ms,p5,101.04
+6,Time to First Output Token,ms,p10,106.36
+6,Time to First Output Token,ms,p25,112.69
+6,Time to First Output Token,ms,p50,138.34
+6,Time to First Output Token,ms,p75,206.59
+6,Time to First Output Token,ms,p90,310.64
+6,Time to First Output Token,ms,p95,423.19
+6,Time to First Output Token,ms,p99,557.02
+6,Time to First Output Token,ms,std,106.07
+6,Time to First Token,ms,avg,179.79
+6,Time to First Token,ms,min,91.45
+6,Time to First Token,ms,max,670.80
+6,Time to First Token,ms,sum,27868.17
+6,Time to First Token,ms,p1,94.72
+6,Time to First Token,ms,p5,101.04
+6,Time to First Token,ms,p10,106.36
+6,Time to First Token,ms,p25,112.69
+6,Time to First Token,ms,p50,138.34
+6,Time to First Token,ms,p75,206.59
+6,Time to First Token,ms,p90,310.64
+6,Time to First Token,ms,p95,423.19
+6,Time to First Token,ms,p99,557.02
+6,Time to First Token,ms,std,106.07
+6,Time to Second Token,ms,avg,22.17
+6,Time to Second Token,ms,min,0.00
+6,Time to Second Token,ms,max,244.82
+6,Time to Second Token,ms,sum,3280.62
+6,Time to Second Token,ms,p1,0.00
+6,Time to Second Token,ms,p5,11.40
+6,Time to Second Token,ms,p10,14.04
+6,Time to Second Token,ms,p25,17.69
+6,Time to Second Token,ms,p50,18.81
+6,Time to Second Token,ms,p75,20.05
+6,Time to Second Token,ms,p90,23.41
+6,Time to Second Token,ms,p95,37.52
+6,Time to Second Token,ms,p99,88.47
+6,Time to Second Token,ms,std,22.13
+6,Total Input Sequence Length,tokens,avg,310444.00
+6,Total Output Sequence Length,tokens,avg,44220.00
+6,Total Output Tokens,tokens,avg,44220.00
+6,Total Reasoning Tokens,tokens,avg,0.00
+6,Total Token Throughput,tokens/sec,avg,1308.41
+6,Total Usage Completion Tokens,tokens,avg,44220.00
+6,Total Usage Prompt Tokens,tokens,avg,310444.00
+6,Total Usage Total Tokens,tokens,avg,354664.00
+6,Usage Completion Tokens,tokens,avg,285.29
+6,Usage Completion Tokens,tokens,min,1.00
+6,Usage Completion Tokens,tokens,max,10774.00
+6,Usage Completion Tokens,tokens,sum,44220.00
+6,Usage Completion Tokens,tokens,p1,1.00
+6,Usage Completion Tokens,tokens,p5,2.00
+6,Usage Completion Tokens,tokens,p10,8.00
+6,Usage Completion Tokens,tokens,p25,22.50
+6,Usage Completion Tokens,tokens,p50,76.00
+6,Usage Completion Tokens,tokens,p75,184.50
+6,Usage Completion Tokens,tokens,p90,556.20
+6,Usage Completion Tokens,tokens,p95,1044.40
+6,Usage Completion Tokens,tokens,p99,3066.98
+6,Usage Completion Tokens,tokens,std,969.22
+6,Usage Prompt Tokens,tokens,avg,2002.86
+6,Usage Prompt Tokens,tokens,min,86.00
+6,Usage Prompt Tokens,tokens,max,13499.00
+6,Usage Prompt Tokens,tokens,sum,310444.00
+6,Usage Prompt Tokens,tokens,p1,118.00
+6,Usage Prompt Tokens,tokens,p5,150.00
+6,Usage Prompt Tokens,tokens,p10,230.00
+6,Usage Prompt Tokens,tokens,p25,390.00
+6,Usage Prompt Tokens,tokens,p50,950.00
+6,Usage Prompt Tokens,tokens,p75,1745.00
+6,Usage Prompt Tokens,tokens,p90,4957.40
+6,Usage Prompt Tokens,tokens,p95,10621.70
+6,Usage Prompt Tokens,tokens,p99,13463.18
+6,Usage Prompt Tokens,tokens,std,3023.54
+6,Usage Reasoning Tokens,tokens,avg,0.00
+6,Usage Reasoning Tokens,tokens,min,0.00
+6,Usage Reasoning Tokens,tokens,max,0.00
+6,Usage Reasoning Tokens,tokens,sum,0.00
+6,Usage Reasoning Tokens,tokens,p1,0.00
+6,Usage Reasoning Tokens,tokens,p5,0.00
+6,Usage Reasoning Tokens,tokens,p10,0.00
+6,Usage Reasoning Tokens,tokens,p25,0.00
+6,Usage Reasoning Tokens,tokens,p50,0.00
+6,Usage Reasoning Tokens,tokens,p75,0.00
+6,Usage Reasoning Tokens,tokens,p90,0.00
+6,Usage Reasoning Tokens,tokens,p95,0.00
+6,Usage Reasoning Tokens,tokens,p99,0.00
+6,Usage Reasoning Tokens,tokens,std,0.00
+6,Usage Total Tokens,tokens,avg,2288.15
+6,Usage Total Tokens,tokens,min,89.00
+6,Usage Total Tokens,tokens,max,17842.00
+6,Usage Total Tokens,tokens,sum,354664.00
+6,Usage Total Tokens,tokens,p1,143.64
+6,Usage Total Tokens,tokens,p5,232.70
+6,Usage Total Tokens,tokens,p10,264.00
+6,Usage Total Tokens,tokens,p25,428.00
+6,Usage Total Tokens,tokens,p50,1191.00
+6,Usage Total Tokens,tokens,p75,2115.00
+6,Usage Total Tokens,tokens,p90,5458.00
+6,Usage Total Tokens,tokens,p95,11988.50
+6,Usage Total Tokens,tokens,p99,13519.62
+6,Usage Total Tokens,tokens,std,3310.74
+7,Benchmark Duration,sec,avg,179.77
+7,HTTP Blocked,ms,avg,0.00
+7,HTTP Blocked,ms,min,0.00
+7,HTTP Blocked,ms,max,0.00
+7,HTTP Blocked,ms,sum,0.00
+7,HTTP Blocked,ms,p1,0.00
+7,HTTP Blocked,ms,p5,0.00
+7,HTTP Blocked,ms,p10,0.00
+7,HTTP Blocked,ms,p25,0.00
+7,HTTP Blocked,ms,p50,0.00
+7,HTTP Blocked,ms,p75,0.00
+7,HTTP Blocked,ms,p90,0.00
+7,HTTP Blocked,ms,p95,0.00
+7,HTTP Blocked,ms,p99,0.00
+7,HTTP Blocked,ms,std,0.00
+7,HTTP Chunks Received,count,avg,304.19
+7,HTTP Chunks Received,count,min,1.00
+7,HTTP Chunks Received,count,max,7655.00
+7,HTTP Chunks Received,count,sum,40761.00
+7,HTTP Chunks Received,count,p1,1.00
+7,HTTP Chunks Received,count,p5,1.00
+7,HTTP Chunks Received,count,p10,5.00
+7,HTTP Chunks Received,count,p25,22.25
+7,HTTP Chunks Received,count,p50,58.50
+7,HTTP Chunks Received,count,p75,252.25
+7,HTTP Chunks Received,count,p90,701.40
+7,HTTP Chunks Received,count,p95,935.50
+7,HTTP Chunks Received,count,p99,3322.19
+7,HTTP Chunks Received,count,std,816.84
+7,HTTP Chunks Sent,count,avg,1.00
+7,HTTP Chunks Sent,count,min,1.00
+7,HTTP Chunks Sent,count,max,1.00
+7,HTTP Chunks Sent,count,sum,134.00
+7,HTTP Chunks Sent,count,p1,1.00
+7,HTTP Chunks Sent,count,p5,1.00
+7,HTTP Chunks Sent,count,p10,1.00
+7,HTTP Chunks Sent,count,p25,1.00
+7,HTTP Chunks Sent,count,p50,1.00
+7,HTTP Chunks Sent,count,p75,1.00
+7,HTTP Chunks Sent,count,p90,1.00
+7,HTTP Chunks Sent,count,p95,1.00
+7,HTTP Chunks Sent,count,p99,1.00
+7,HTTP Chunks Sent,count,std,0.00
+7,HTTP Connecting,ms,avg,0.00
+7,HTTP Connecting,ms,min,0.00
+7,HTTP Connecting,ms,max,0.00
+7,HTTP Connecting,ms,sum,0.00
+7,HTTP Connecting,ms,p1,0.00
+7,HTTP Connecting,ms,p5,0.00
+7,HTTP Connecting,ms,p10,0.00
+7,HTTP Connecting,ms,p25,0.00
+7,HTTP Connecting,ms,p50,0.00
+7,HTTP Connecting,ms,p75,0.00
+7,HTTP Connecting,ms,p90,0.00
+7,HTTP Connecting,ms,p95,0.00
+7,HTTP Connecting,ms,p99,0.00
+7,HTTP Connecting,ms,std,0.00
+7,HTTP Connection Overhead,ms,avg,0.00
+7,HTTP Connection Overhead,ms,min,0.00
+7,HTTP Connection Overhead,ms,max,0.00
+7,HTTP Connection Overhead,ms,sum,0.00
+7,HTTP Connection Overhead,ms,p1,0.00
+7,HTTP Connection Overhead,ms,p5,0.00
+7,HTTP Connection Overhead,ms,p10,0.00
+7,HTTP Connection Overhead,ms,p25,0.00
+7,HTTP Connection Overhead,ms,p50,0.00
+7,HTTP Connection Overhead,ms,p75,0.00
+7,HTTP Connection Overhead,ms,p90,0.00
+7,HTTP Connection Overhead,ms,p95,0.00
+7,HTTP Connection Overhead,ms,p99,0.00
+7,HTTP Connection Overhead,ms,std,0.00
+7,HTTP Connection Reused,ratio,avg,1.00
+7,HTTP Connection Reused,ratio,min,1.00
+7,HTTP Connection Reused,ratio,max,1.00
+7,HTTP Connection Reused,ratio,sum,134.00
+7,HTTP Connection Reused,ratio,p1,1.00
+7,HTTP Connection Reused,ratio,p5,1.00
+7,HTTP Connection Reused,ratio,p10,1.00
+7,HTTP Connection Reused,ratio,p25,1.00
+7,HTTP Connection Reused,ratio,p50,1.00
+7,HTTP Connection Reused,ratio,p75,1.00
+7,HTTP Connection Reused,ratio,p90,1.00
+7,HTTP Connection Reused,ratio,p95,1.00
+7,HTTP Connection Reused,ratio,p99,1.00
+7,HTTP Connection Reused,ratio,std,0.00
+7,HTTP Data Received,KB,avg,61.00
+7,HTTP Data Received,KB,min,0.72
+7,HTTP Data Received,KB,max,1515.79
+7,HTTP Data Received,KB,sum,8174.28
+7,HTTP Data Received,KB,p1,0.72
+7,HTTP Data Received,KB,p5,0.85
+7,HTTP Data Received,KB,p10,1.50
+7,HTTP Data Received,KB,p25,4.95
+7,HTTP Data Received,KB,p50,12.80
+7,HTTP Data Received,KB,p75,51.79
+7,HTTP Data Received,KB,p90,141.33
+7,HTTP Data Received,KB,p95,182.81
+7,HTTP Data Received,KB,p99,655.60
+7,HTTP Data Received,KB,std,161.48
+7,HTTP Data Sent,KB,avg,8.53
+7,HTTP Data Sent,KB,min,0.34
+7,HTTP Data Sent,KB,max,64.01
+7,HTTP Data Sent,KB,sum,1143.61
+7,HTTP Data Sent,KB,p1,0.40
+7,HTTP Data Sent,KB,p5,0.55
+7,HTTP Data Sent,KB,p10,0.99
+7,HTTP Data Sent,KB,p25,1.42
+7,HTTP Data Sent,KB,p50,3.69
+7,HTTP Data Sent,KB,p75,7.49
+7,HTTP Data Sent,KB,p90,21.16
+7,HTTP Data Sent,KB,p95,44.36
+7,HTTP Data Sent,KB,p99,63.83
+7,HTTP Data Sent,KB,std,13.69
+7,HTTP DNS Lookup,ms,avg,0.00
+7,HTTP DNS Lookup,ms,min,0.00
+7,HTTP DNS Lookup,ms,max,0.00
+7,HTTP DNS Lookup,ms,sum,0.00
+7,HTTP DNS Lookup,ms,p1,0.00
+7,HTTP DNS Lookup,ms,p5,0.00
+7,HTTP DNS Lookup,ms,p10,0.00
+7,HTTP DNS Lookup,ms,p25,0.00
+7,HTTP DNS Lookup,ms,p50,0.00
+7,HTTP DNS Lookup,ms,p75,0.00
+7,HTTP DNS Lookup,ms,p90,0.00
+7,HTTP DNS Lookup,ms,p95,0.00
+7,HTTP DNS Lookup,ms,p99,0.00
+7,HTTP DNS Lookup,ms,std,0.00
+7,HTTP Duration (excl. conn),ms,avg,7084.27
+7,HTTP Duration (excl. conn),ms,min,103.83
+7,HTTP Duration (excl. conn),ms,max,171911.45
+7,HTTP Duration (excl. conn),ms,sum,949291.94
+7,HTTP Duration (excl. conn),ms,p1,114.22
+7,HTTP Duration (excl. conn),ms,p5,139.50
+7,HTTP Duration (excl. conn),ms,p10,243.02
+7,HTTP Duration (excl. conn),ms,p25,614.99
+7,HTTP Duration (excl. conn),ms,p50,1432.15
+7,HTTP Duration (excl. conn),ms,p75,6410.69
+7,HTTP Duration (excl. conn),ms,p90,16604.98
+7,HTTP Duration (excl. conn),ms,p95,21345.01
+7,HTTP Duration (excl. conn),ms,p99,73886.53
+7,HTTP Duration (excl. conn),ms,std,18302.37
+7,HTTP Receiving,ms,avg,6903.16
+7,HTTP Receiving,ms,min,0.00
+7,HTTP Receiving,ms,max,171810.88
+7,HTTP Receiving,ms,sum,925022.93
+7,HTTP Receiving,ms,p1,0.00
+7,HTTP Receiving,ms,p5,0.00
+7,HTTP Receiving,ms,p10,96.73
+7,HTTP Receiving,ms,p25,467.16
+7,HTTP Receiving,ms,p50,1289.19
+7,HTTP Receiving,ms,p75,6270.91
+7,HTTP Receiving,ms,p90,16438.54
+7,HTTP Receiving,ms,p95,21076.03
+7,HTTP Receiving,ms,p99,73712.65
+7,HTTP Receiving,ms,std,18294.07
+7,HTTP Sending,ms,avg,0.07
+7,HTTP Sending,ms,min,0.03
+7,HTTP Sending,ms,max,0.08
+7,HTTP Sending,ms,sum,8.80
+7,HTTP Sending,ms,p1,0.06
+7,HTTP Sending,ms,p5,0.06
+7,HTTP Sending,ms,p10,0.06
+7,HTTP Sending,ms,p25,0.06
+7,HTTP Sending,ms,p50,0.06
+7,HTTP Sending,ms,p75,0.07
+7,HTTP Sending,ms,p90,0.07
+7,HTTP Sending,ms,p95,0.07
+7,HTTP Sending,ms,p99,0.08
+7,HTTP Sending,ms,std,0.01
+7,HTTP Total Time,ms,avg,7084.27
+7,HTTP Total Time,ms,min,103.83
+7,HTTP Total Time,ms,max,171911.45
+7,HTTP Total Time,ms,sum,949291.94
+7,HTTP Total Time,ms,p1,114.22
+7,HTTP Total Time,ms,p5,139.50
+7,HTTP Total Time,ms,p10,243.02
+7,HTTP Total Time,ms,p25,614.99
+7,HTTP Total Time,ms,p50,1432.15
+7,HTTP Total Time,ms,p75,6410.69
+7,HTTP Total Time,ms,p90,16604.98
+7,HTTP Total Time,ms,p95,21345.01
+7,HTTP Total Time,ms,p99,73886.53
+7,HTTP Total Time,ms,std,18302.37
+7,HTTP Waiting (TTFB),ms,avg,181.05
+7,HTTP Waiting (TTFB),ms,min,95.43
+7,HTTP Waiting (TTFB),ms,max,587.21
+7,HTTP Waiting (TTFB),ms,sum,24260.22
+7,HTTP Waiting (TTFB),ms,p1,96.52
+7,HTTP Waiting (TTFB),ms,p5,100.51
+7,HTTP Waiting (TTFB),ms,p10,103.38
+7,HTTP Waiting (TTFB),ms,p25,111.11
+7,HTTP Waiting (TTFB),ms,p50,139.29
+7,HTTP Waiting (TTFB),ms,p75,192.88
+7,HTTP Waiting (TTFB),ms,p90,330.13
+7,HTTP Waiting (TTFB),ms,p95,452.75
+7,HTTP Waiting (TTFB),ms,p99,543.94
+7,HTTP Waiting (TTFB),ms,std,110.22
+7,Input Sequence Length,tokens,avg,1942.79
+7,Input Sequence Length,tokens,min,84.00
+7,Input Sequence Length,tokens,max,14536.00
+7,Input Sequence Length,tokens,sum,260334.00
+7,Input Sequence Length,tokens,p1,96.56
+7,Input Sequence Length,tokens,p5,134.00
+7,Input Sequence Length,tokens,p10,230.00
+7,Input Sequence Length,tokens,p25,326.00
+7,Input Sequence Length,tokens,p50,838.00
+7,Input Sequence Length,tokens,p75,1666.00
+7,Input Sequence Length,tokens,p90,4727.40
+7,Input Sequence Length,tokens,p95,10071.05
+7,Input Sequence Length,tokens,p99,14519.39
+7,Input Sequence Length,tokens,std,3116.38
+7,Inter Chunk Latency,ms,avg,21.92
+7,Inter Chunk Latency,ms,min,0.00
+7,Inter Chunk Latency,ms,max,1099.03
+7,Inter Chunk Latency,ms,sum,925022.93
+7,Inter Chunk Latency,ms,p1,0.00
+7,Inter Chunk Latency,ms,p5,7.38
+7,Inter Chunk Latency,ms,p10,13.70
+7,Inter Chunk Latency,ms,p25,17.37
+7,Inter Chunk Latency,ms,p50,19.51
+7,Inter Chunk Latency,ms,p75,21.57
+7,Inter Chunk Latency,ms,p90,25.23
+7,Inter Chunk Latency,ms,p95,33.51
+7,Inter Chunk Latency,ms,p99,103.20
+7,Inter Chunk Latency,ms,std,27.64
+7,Inter Token Latency,ms,avg,21.96
+7,Inter Token Latency,ms,min,0.00
+7,Inter Token Latency,ms,max,75.02
+7,Inter Token Latency,ms,sum,2789.35
+7,Inter Token Latency,ms,p1,18.82
+7,Inter Token Latency,ms,p5,19.29
+7,Inter Token Latency,ms,p10,19.57
+7,Inter Token Latency,ms,p25,20.08
+7,Inter Token Latency,ms,p50,21.65
+7,Inter Token Latency,ms,p75,22.59
+7,Inter Token Latency,ms,p90,24.60
+7,Inter Token Latency,ms,p95,25.20
+7,Inter Token Latency,ms,p99,29.01
+7,Inter Token Latency,ms,std,5.46
+7,OSL Mismatch Count,requests,avg,0.00
+7,OSL Mismatch Diff %,%,avg,0.00
+7,OSL Mismatch Diff %,%,min,0.00
+7,OSL Mismatch Diff %,%,max,0.00
+7,OSL Mismatch Diff %,%,sum,0.00
+7,OSL Mismatch Diff %,%,p1,0.00
+7,OSL Mismatch Diff %,%,p5,0.00
+7,OSL Mismatch Diff %,%,p10,0.00
+7,OSL Mismatch Diff %,%,p25,0.00
+7,OSL Mismatch Diff %,%,p50,0.00
+7,OSL Mismatch Diff %,%,p75,0.00
+7,OSL Mismatch Diff %,%,p90,0.00
+7,OSL Mismatch Diff %,%,p95,0.00
+7,OSL Mismatch Diff %,%,p99,0.00
+7,OSL Mismatch Diff %,%,std,0.00
+7,Output Sequence Length,tokens,avg,315.91
+7,Output Sequence Length,tokens,min,1.00
+7,Output Sequence Length,tokens,max,7897.00
+7,Output Sequence Length,tokens,sum,42332.00
+7,Output Sequence Length,tokens,p1,1.00
+7,Output Sequence Length,tokens,p5,1.65
+7,Output Sequence Length,tokens,p10,5.00
+7,Output Sequence Length,tokens,p25,23.00
+7,Output Sequence Length,tokens,p50,64.00
+7,Output Sequence Length,tokens,p75,268.00
+7,Output Sequence Length,tokens,p90,734.60
+7,Output Sequence Length,tokens,p95,955.65
+7,Output Sequence Length,tokens,p99,3424.20
+7,Output Sequence Length,tokens,std,842.49
+7,Output Token Count,tokens,avg,315.91
+7,Output Token Count,tokens,min,1.00
+7,Output Token Count,tokens,max,7897.00
+7,Output Token Count,tokens,sum,42332.00
+7,Output Token Count,tokens,p1,1.00
+7,Output Token Count,tokens,p5,1.65
+7,Output Token Count,tokens,p10,5.00
+7,Output Token Count,tokens,p25,23.00
+7,Output Token Count,tokens,p50,64.00
+7,Output Token Count,tokens,p75,268.00
+7,Output Token Count,tokens,p90,734.60
+7,Output Token Count,tokens,p95,955.65
+7,Output Token Count,tokens,p99,3424.20
+7,Output Token Count,tokens,std,842.49
+7,Output Token Throughput,tokens/sec,avg,235.48
+7,Output Token Throughput Per User,tokens/sec/user,avg,46.14
+7,Output Token Throughput Per User,tokens/sec/user,min,13.33
+7,Output Token Throughput Per User,tokens/sec/user,max,53.15
+7,Output Token Throughput Per User,tokens/sec/user,sum,5813.28
+7,Output Token Throughput Per User,tokens/sec/user,p1,34.47
+7,Output Token Throughput Per User,tokens/sec/user,p5,39.68
+7,Output Token Throughput Per User,tokens/sec/user,p10,40.61
+7,Output Token Throughput Per User,tokens/sec/user,p25,44.27
+7,Output Token Throughput Per User,tokens/sec/user,p50,46.19
+7,Output Token Throughput Per User,tokens/sec/user,p75,49.68
+7,Output Token Throughput Per User,tokens/sec/user,p90,51.09
+7,Output Token Throughput Per User,tokens/sec/user,p95,51.79
+7,Output Token Throughput Per User,tokens/sec/user,p99,53.01
+7,Output Token Throughput Per User,tokens/sec/user,std,4.86
+7,Prefill Throughput Per User,tokens/sec/user,avg,8110.19
+7,Prefill Throughput Per User,tokens/sec/user,min,215.99
+7,Prefill Throughput Per User,tokens/sec/user,max,26783.33
+7,Prefill Throughput Per User,tokens/sec/user,sum,1086765.79
+7,Prefill Throughput Per User,tokens/sec/user,p1,611.16
+7,Prefill Throughput Per User,tokens/sec/user,p5,1030.82
+7,Prefill Throughput Per User,tokens/sec/user,p10,1718.25
+7,Prefill Throughput Per User,tokens/sec/user,p25,2819.31
+7,Prefill Throughput Per User,tokens/sec/user,p50,5497.06
+7,Prefill Throughput Per User,tokens/sec/user,p75,11465.80
+7,Prefill Throughput Per User,tokens/sec/user,p90,19133.79
+7,Prefill Throughput Per User,tokens/sec/user,p95,24677.54
+7,Prefill Throughput Per User,tokens/sec/user,p99,26673.96
+7,Prefill Throughput Per User,tokens/sec/user,std,6924.00
+7,Reasoning Token Count,tokens,avg,0.00
+7,Reasoning Token Count,tokens,min,0.00
+7,Reasoning Token Count,tokens,max,0.00
+7,Reasoning Token Count,tokens,sum,0.00
+7,Reasoning Token Count,tokens,p1,0.00
+7,Reasoning Token Count,tokens,p5,0.00
+7,Reasoning Token Count,tokens,p10,0.00
+7,Reasoning Token Count,tokens,p25,0.00
+7,Reasoning Token Count,tokens,p50,0.00
+7,Reasoning Token Count,tokens,p75,0.00
+7,Reasoning Token Count,tokens,p90,0.00
+7,Reasoning Token Count,tokens,p95,0.00
+7,Reasoning Token Count,tokens,p99,0.00
+7,Reasoning Token Count,tokens,std,0.00
+7,Request Count,requests,avg,134.00
+7,Request Latency,ms,avg,7084.30
+7,Request Latency,ms,min,103.86
+7,Request Latency,ms,max,171911.48
+7,Request Latency,ms,sum,949295.96
+7,Request Latency,ms,p1,114.25
+7,Request Latency,ms,p5,139.53
+7,Request Latency,ms,p10,243.05
+7,Request Latency,ms,p25,615.02
+7,Request Latency,ms,p50,1432.18
+7,Request Latency,ms,p75,6410.72
+7,Request Latency,ms,p90,16605.01
+7,Request Latency,ms,p95,21345.04
+7,Request Latency,ms,p99,73886.56
+7,Request Latency,ms,std,18302.37
+7,Request Throughput,requests/sec,avg,0.75
+7,Time to First Output Token,ms,avg,181.14
+7,Time to First Output Token,ms,min,95.53
+7,Time to First Output Token,ms,max,587.31
+7,Time to First Output Token,ms,sum,24273.02
+7,Time to First Output Token,ms,p1,96.62
+7,Time to First Output Token,ms,p5,100.61
+7,Time to First Output Token,ms,p10,103.47
+7,Time to First Output Token,ms,p25,111.21
+7,Time to First Output Token,ms,p50,139.38
+7,Time to First Output Token,ms,p75,192.98
+7,Time to First Output Token,ms,p90,330.23
+7,Time to First Output Token,ms,p95,452.85
+7,Time to First Output Token,ms,p99,544.04
+7,Time to First Output Token,ms,std,110.22
+7,Time to First Token,ms,avg,181.14
+7,Time to First Token,ms,min,95.53
+7,Time to First Token,ms,max,587.31
+7,Time to First Token,ms,sum,24273.02
+7,Time to First Token,ms,p1,96.62
+7,Time to First Token,ms,p5,100.61
+7,Time to First Token,ms,p10,103.47
+7,Time to First Token,ms,p25,111.21
+7,Time to First Token,ms,p50,139.38
+7,Time to First Token,ms,p75,192.98
+7,Time to First Token,ms,p90,330.23
+7,Time to First Token,ms,p95,452.85
+7,Time to First Token,ms,p99,544.04
+7,Time to First Token,ms,std,110.22
+7,Time to Second Token,ms,avg,24.67
+7,Time to Second Token,ms,min,0.00
+7,Time to Second Token,ms,max,238.57
+7,Time to Second Token,ms,sum,3132.99
+7,Time to Second Token,ms,p1,0.00
+7,Time to Second Token,ms,p5,6.67
+7,Time to Second Token,ms,p10,10.34
+7,Time to Second Token,ms,p25,14.60
+7,Time to Second Token,ms,p50,18.24
+7,Time to Second Token,ms,p75,19.77
+7,Time to Second Token,ms,p90,24.49
+7,Time to Second Token,ms,p95,42.94
+7,Time to Second Token,ms,p99,221.24
+7,Time to Second Token,ms,std,36.78
+7,Total Input Sequence Length,tokens,avg,260334.00
+7,Total Output Sequence Length,tokens,avg,42332.00
+7,Total Output Tokens,tokens,avg,42332.00
+7,Total Reasoning Tokens,tokens,avg,0.00
+7,Total Token Throughput,tokens/sec,avg,1683.62
+7,Total Usage Completion Tokens,tokens,avg,42332.00
+7,Total Usage Prompt Tokens,tokens,avg,260334.00
+7,Total Usage Total Tokens,tokens,avg,302666.00
+7,Usage Completion Tokens,tokens,avg,315.91
+7,Usage Completion Tokens,tokens,min,1.00
+7,Usage Completion Tokens,tokens,max,7897.00
+7,Usage Completion Tokens,tokens,sum,42332.00
+7,Usage Completion Tokens,tokens,p1,1.00
+7,Usage Completion Tokens,tokens,p5,1.65
+7,Usage Completion Tokens,tokens,p10,5.00
+7,Usage Completion Tokens,tokens,p25,23.00
+7,Usage Completion Tokens,tokens,p50,64.00
+7,Usage Completion Tokens,tokens,p75,268.00
+7,Usage Completion Tokens,tokens,p90,734.60
+7,Usage Completion Tokens,tokens,p95,955.65
+7,Usage Completion Tokens,tokens,p99,3424.20
+7,Usage Completion Tokens,tokens,std,842.49
+7,Usage Prompt Tokens,tokens,avg,1942.79
+7,Usage Prompt Tokens,tokens,min,84.00
+7,Usage Prompt Tokens,tokens,max,14536.00
+7,Usage Prompt Tokens,tokens,sum,260334.00
+7,Usage Prompt Tokens,tokens,p1,96.56
+7,Usage Prompt Tokens,tokens,p5,134.00
+7,Usage Prompt Tokens,tokens,p10,230.00
+7,Usage Prompt Tokens,tokens,p25,326.00
+7,Usage Prompt Tokens,tokens,p50,838.00
+7,Usage Prompt Tokens,tokens,p75,1666.00
+7,Usage Prompt Tokens,tokens,p90,4727.40
+7,Usage Prompt Tokens,tokens,p95,10071.05
+7,Usage Prompt Tokens,tokens,p99,14519.39
+7,Usage Prompt Tokens,tokens,std,3116.38
+7,Usage Reasoning Tokens,tokens,avg,0.00
+7,Usage Reasoning Tokens,tokens,min,0.00
+7,Usage Reasoning Tokens,tokens,max,0.00
+7,Usage Reasoning Tokens,tokens,sum,0.00
+7,Usage Reasoning Tokens,tokens,p1,0.00
+7,Usage Reasoning Tokens,tokens,p5,0.00
+7,Usage Reasoning Tokens,tokens,p10,0.00
+7,Usage Reasoning Tokens,tokens,p25,0.00
+7,Usage Reasoning Tokens,tokens,p50,0.00
+7,Usage Reasoning Tokens,tokens,p75,0.00
+7,Usage Reasoning Tokens,tokens,p90,0.00
+7,Usage Reasoning Tokens,tokens,p95,0.00
+7,Usage Reasoning Tokens,tokens,p99,0.00
+7,Usage Reasoning Tokens,tokens,std,0.00
+7,Usage Total Tokens,tokens,avg,2258.70
+7,Usage Total Tokens,tokens,min,97.00
+7,Usage Total Tokens,tokens,max,15282.00
+7,Usage Total Tokens,tokens,sum,302666.00
+7,Usage Total Tokens,tokens,p1,119.00
+7,Usage Total Tokens,tokens,p5,183.00
+7,Usage Total Tokens,tokens,p10,257.00
+7,Usage Total Tokens,tokens,p25,377.50
+7,Usage Total Tokens,tokens,p50,1021.00
+7,Usage Total Tokens,tokens,p75,2067.75
+7,Usage Total Tokens,tokens,p90,6381.70
+7,Usage Total Tokens,tokens,p95,10719.95
+7,Usage Total Tokens,tokens,p99,14657.42
+7,Usage Total Tokens,tokens,std,3305.14
+8,Benchmark Duration,sec,avg,144.58
+8,HTTP Blocked,ms,avg,0.00
+8,HTTP Blocked,ms,min,0.00
+8,HTTP Blocked,ms,max,0.00
+8,HTTP Blocked,ms,sum,0.00
+8,HTTP Blocked,ms,p1,0.00
+8,HTTP Blocked,ms,p5,0.00
+8,HTTP Blocked,ms,p10,0.00
+8,HTTP Blocked,ms,p25,0.00
+8,HTTP Blocked,ms,p50,0.00
+8,HTTP Blocked,ms,p75,0.00
+8,HTTP Blocked,ms,p90,0.00
+8,HTTP Blocked,ms,p95,0.00
+8,HTTP Blocked,ms,p99,0.00
+8,HTTP Blocked,ms,std,0.00
+8,HTTP Chunks Received,count,avg,287.01
+8,HTTP Chunks Received,count,min,1.00
+8,HTTP Chunks Received,count,max,4183.00
+8,HTTP Chunks Received,count,sum,33006.00
+8,HTTP Chunks Received,count,p1,1.14
+8,HTTP Chunks Received,count,p5,4.70
+8,HTTP Chunks Received,count,p10,6.80
+8,HTTP Chunks Received,count,p25,19.00
+8,HTTP Chunks Received,count,p50,91.00
+8,HTTP Chunks Received,count,p75,287.00
+8,HTTP Chunks Received,count,p90,702.20
+8,HTTP Chunks Received,count,p95,1311.90
+8,HTTP Chunks Received,count,p99,2043.20
+8,HTTP Chunks Received,count,std,545.86
+8,HTTP Chunks Sent,count,avg,1.00
+8,HTTP Chunks Sent,count,min,1.00
+8,HTTP Chunks Sent,count,max,1.00
+8,HTTP Chunks Sent,count,sum,115.00
+8,HTTP Chunks Sent,count,p1,1.00
+8,HTTP Chunks Sent,count,p5,1.00
+8,HTTP Chunks Sent,count,p10,1.00
+8,HTTP Chunks Sent,count,p25,1.00
+8,HTTP Chunks Sent,count,p50,1.00
+8,HTTP Chunks Sent,count,p75,1.00
+8,HTTP Chunks Sent,count,p90,1.00
+8,HTTP Chunks Sent,count,p95,1.00
+8,HTTP Chunks Sent,count,p99,1.00
+8,HTTP Chunks Sent,count,std,0.00
+8,HTTP Connecting,ms,avg,0.00
+8,HTTP Connecting,ms,min,0.00
+8,HTTP Connecting,ms,max,0.00
+8,HTTP Connecting,ms,sum,0.00
+8,HTTP Connecting,ms,p1,0.00
+8,HTTP Connecting,ms,p5,0.00
+8,HTTP Connecting,ms,p10,0.00
+8,HTTP Connecting,ms,p25,0.00
+8,HTTP Connecting,ms,p50,0.00
+8,HTTP Connecting,ms,p75,0.00
+8,HTTP Connecting,ms,p90,0.00
+8,HTTP Connecting,ms,p95,0.00
+8,HTTP Connecting,ms,p99,0.00
+8,HTTP Connecting,ms,std,0.00
+8,HTTP Connection Overhead,ms,avg,0.00
+8,HTTP Connection Overhead,ms,min,0.00
+8,HTTP Connection Overhead,ms,max,0.00
+8,HTTP Connection Overhead,ms,sum,0.00
+8,HTTP Connection Overhead,ms,p1,0.00
+8,HTTP Connection Overhead,ms,p5,0.00
+8,HTTP Connection Overhead,ms,p10,0.00
+8,HTTP Connection Overhead,ms,p25,0.00
+8,HTTP Connection Overhead,ms,p50,0.00
+8,HTTP Connection Overhead,ms,p75,0.00
+8,HTTP Connection Overhead,ms,p90,0.00
+8,HTTP Connection Overhead,ms,p95,0.00
+8,HTTP Connection Overhead,ms,p99,0.00
+8,HTTP Connection Overhead,ms,std,0.00
+8,HTTP Connection Reused,ratio,avg,1.00
+8,HTTP Connection Reused,ratio,min,1.00
+8,HTTP Connection Reused,ratio,max,1.00
+8,HTTP Connection Reused,ratio,sum,115.00
+8,HTTP Connection Reused,ratio,p1,1.00
+8,HTTP Connection Reused,ratio,p5,1.00
+8,HTTP Connection Reused,ratio,p10,1.00
+8,HTTP Connection Reused,ratio,p25,1.00
+8,HTTP Connection Reused,ratio,p50,1.00
+8,HTTP Connection Reused,ratio,p75,1.00
+8,HTTP Connection Reused,ratio,p90,1.00
+8,HTTP Connection Reused,ratio,p95,1.00
+8,HTTP Connection Reused,ratio,p99,1.00
+8,HTTP Connection Reused,ratio,std,0.00
+8,HTTP Data Received,KB,avg,57.19
+8,HTTP Data Received,KB,min,0.72
+8,HTTP Data Received,KB,max,819.36
+8,HTTP Data Received,KB,sum,6576.29
+8,HTTP Data Received,KB,p1,0.75
+8,HTTP Data Received,KB,p5,1.43
+8,HTTP Data Received,KB,p10,1.84
+8,HTTP Data Received,KB,p25,4.18
+8,HTTP Data Received,KB,p50,18.75
+8,HTTP Data Received,KB,p75,56.00
+8,HTTP Data Received,KB,p90,143.32
+8,HTTP Data Received,KB,p95,260.92
+8,HTTP Data Received,KB,p99,404.31
+8,HTTP Data Received,KB,std,107.20
+8,HTTP Data Sent,KB,avg,10.85
+8,HTTP Data Sent,KB,min,0.32
+8,HTTP Data Sent,KB,max,77.27
+8,HTTP Data Sent,KB,sum,1247.27
+8,HTTP Data Sent,KB,p1,0.37
+8,HTTP Data Sent,KB,p5,0.55
+8,HTTP Data Sent,KB,p10,1.01
+8,HTTP Data Sent,KB,p25,1.53
+8,HTTP Data Sent,KB,p50,5.16
+8,HTTP Data Sent,KB,p75,10.87
+8,HTTP Data Sent,KB,p90,35.53
+8,HTTP Data Sent,KB,p95,52.83
+8,HTTP Data Sent,KB,p99,59.32
+8,HTTP Data Sent,KB,std,15.72
+8,HTTP DNS Lookup,ms,avg,0.00
+8,HTTP DNS Lookup,ms,min,0.00
+8,HTTP DNS Lookup,ms,max,0.00
+8,HTTP DNS Lookup,ms,sum,0.00
+8,HTTP DNS Lookup,ms,p1,0.00
+8,HTTP DNS Lookup,ms,p5,0.00
+8,HTTP DNS Lookup,ms,p10,0.00
+8,HTTP DNS Lookup,ms,p25,0.00
+8,HTTP DNS Lookup,ms,p50,0.00
+8,HTTP DNS Lookup,ms,p75,0.00
+8,HTTP DNS Lookup,ms,p90,0.00
+8,HTTP DNS Lookup,ms,p95,0.00
+8,HTTP DNS Lookup,ms,p99,0.00
+8,HTTP DNS Lookup,ms,std,0.00
+8,HTTP Duration (excl. conn),ms,avg,6492.74
+8,HTTP Duration (excl. conn),ms,min,125.33
+8,HTTP Duration (excl. conn),ms,max,94804.01
+8,HTTP Duration (excl. conn),ms,sum,746665.54
+8,HTTP Duration (excl. conn),ms,p1,132.00
+8,HTTP Duration (excl. conn),ms,p5,204.82
+8,HTTP Duration (excl. conn),ms,p10,269.67
+8,HTTP Duration (excl. conn),ms,p25,509.77
+8,HTTP Duration (excl. conn),ms,p50,2239.04
+8,HTTP Duration (excl. conn),ms,p75,6445.40
+8,HTTP Duration (excl. conn),ms,p90,15674.94
+8,HTTP Duration (excl. conn),ms,p95,28836.58
+8,HTTP Duration (excl. conn),ms,p99,45422.71
+8,HTTP Duration (excl. conn),ms,std,12160.71
+8,HTTP Receiving,ms,avg,6300.74
+8,HTTP Receiving,ms,min,0.00
+8,HTTP Receiving,ms,max,94080.91
+8,HTTP Receiving,ms,sum,724584.80
+8,HTTP Receiving,ms,p1,2.50
+8,HTTP Receiving,ms,p5,74.84
+8,HTTP Receiving,ms,p10,140.00
+8,HTTP Receiving,ms,p25,361.99
+8,HTTP Receiving,ms,p50,1951.90
+8,HTTP Receiving,ms,p75,6231.15
+8,HTTP Receiving,ms,p90,15511.04
+8,HTTP Receiving,ms,p95,28587.96
+8,HTTP Receiving,ms,p99,45257.38
+8,HTTP Receiving,ms,std,12114.15
+8,HTTP Sending,ms,avg,0.07
+8,HTTP Sending,ms,min,0.03
+8,HTTP Sending,ms,max,0.08
+8,HTTP Sending,ms,sum,7.59
+8,HTTP Sending,ms,p1,0.06
+8,HTTP Sending,ms,p5,0.06
+8,HTTP Sending,ms,p10,0.06
+8,HTTP Sending,ms,p25,0.06
+8,HTTP Sending,ms,p50,0.07
+8,HTTP Sending,ms,p75,0.07
+8,HTTP Sending,ms,p90,0.07
+8,HTTP Sending,ms,p95,0.08
+8,HTTP Sending,ms,p99,0.08
+8,HTTP Sending,ms,std,0.01
+8,HTTP Total Time,ms,avg,6492.74
+8,HTTP Total Time,ms,min,125.33
+8,HTTP Total Time,ms,max,94804.01
+8,HTTP Total Time,ms,sum,746665.54
+8,HTTP Total Time,ms,p1,132.00
+8,HTTP Total Time,ms,p5,204.82
+8,HTTP Total Time,ms,p10,269.67
+8,HTTP Total Time,ms,p25,509.77
+8,HTTP Total Time,ms,p50,2239.04
+8,HTTP Total Time,ms,p75,6445.40
+8,HTTP Total Time,ms,p90,15674.94
+8,HTTP Total Time,ms,p95,28836.58
+8,HTTP Total Time,ms,p99,45422.71
+8,HTTP Total Time,ms,std,12160.71
+8,HTTP Waiting (TTFB),ms,avg,191.94
+8,HTTP Waiting (TTFB),ms,min,94.38
+8,HTTP Waiting (TTFB),ms,max,892.26
+8,HTTP Waiting (TTFB),ms,sum,22073.15
+8,HTTP Waiting (TTFB),ms,p1,96.56
+8,HTTP Waiting (TTFB),ms,p5,100.78
+8,HTTP Waiting (TTFB),ms,p10,102.96
+8,HTTP Waiting (TTFB),ms,p25,107.55
+8,HTTP Waiting (TTFB),ms,p50,131.02
+8,HTTP Waiting (TTFB),ms,p75,201.20
+8,HTTP Waiting (TTFB),ms,p90,389.50
+8,HTTP Waiting (TTFB),ms,p95,473.15
+8,HTTP Waiting (TTFB),ms,p99,720.65
+8,HTTP Waiting (TTFB),ms,std,147.19
+8,Input Sequence Length,tokens,avg,2463.46
+8,Input Sequence Length,tokens,min,76.00
+8,Input Sequence Length,tokens,max,17539.00
+8,Input Sequence Length,tokens,sum,283298.00
+8,Input Sequence Length,tokens,p1,86.00
+8,Input Sequence Length,tokens,p5,134.00
+8,Input Sequence Length,tokens,p10,230.00
+8,Input Sequence Length,tokens,p25,347.50
+8,Input Sequence Length,tokens,p50,1158.00
+8,Input Sequence Length,tokens,p75,2494.00
+8,Input Sequence Length,tokens,p90,8070.60
+8,Input Sequence Length,tokens,p95,12101.30
+8,Input Sequence Length,tokens,p99,13563.92
+8,Input Sequence Length,tokens,std,3572.56
+8,Inter Chunk Latency,ms,avg,21.33
+8,Inter Chunk Latency,ms,min,0.00
+8,Inter Chunk Latency,ms,max,940.87
+8,Inter Chunk Latency,ms,sum,724584.88
+8,Inter Chunk Latency,ms,p1,0.00
+8,Inter Chunk Latency,ms,p5,8.18
+8,Inter Chunk Latency,ms,p10,13.83
+8,Inter Chunk Latency,ms,p25,17.26
+8,Inter Chunk Latency,ms,p50,19.30
+8,Inter Chunk Latency,ms,p75,21.38
+8,Inter Chunk Latency,ms,p90,24.87
+8,Inter Chunk Latency,ms,p95,31.84
+8,Inter Chunk Latency,ms,p99,85.43
+8,Inter Chunk Latency,ms,std,24.09
+8,Inter Token Latency,ms,avg,21.44
+8,Inter Token Latency,ms,min,13.51
+8,Inter Token Latency,ms,max,44.87
+8,Inter Token Latency,ms,sum,2422.78
+8,Inter Token Latency,ms,p1,17.38
+8,Inter Token Latency,ms,p5,19.06
+8,Inter Token Latency,ms,p10,19.26
+8,Inter Token Latency,ms,p25,19.78
+8,Inter Token Latency,ms,p50,20.63
+8,Inter Token Latency,ms,p75,21.81
+8,Inter Token Latency,ms,p90,23.70
+8,Inter Token Latency,ms,p95,26.78
+8,Inter Token Latency,ms,p99,35.73
+8,Inter Token Latency,ms,std,3.64
+8,OSL Mismatch Count,requests,avg,0.00
+8,OSL Mismatch Diff %,%,avg,0.00
+8,OSL Mismatch Diff %,%,min,0.00
+8,OSL Mismatch Diff %,%,max,0.00
+8,OSL Mismatch Diff %,%,sum,0.00
+8,OSL Mismatch Diff %,%,p1,0.00
+8,OSL Mismatch Diff %,%,p5,0.00
+8,OSL Mismatch Diff %,%,p10,0.00
+8,OSL Mismatch Diff %,%,p25,0.00
+8,OSL Mismatch Diff %,%,p50,0.00
+8,OSL Mismatch Diff %,%,p75,0.00
+8,OSL Mismatch Diff %,%,p90,0.00
+8,OSL Mismatch Diff %,%,p95,0.00
+8,OSL Mismatch Diff %,%,p99,0.00
+8,OSL Mismatch Diff %,%,std,0.00
+8,Output Sequence Length,tokens,avg,296.40
+8,Output Sequence Length,tokens,min,1.00
+8,Output Sequence Length,tokens,max,4279.00
+8,Output Sequence Length,tokens,sum,34086.00
+8,Output Sequence Length,tokens,p1,1.14
+8,Output Sequence Length,tokens,p5,4.70
+8,Output Sequence Length,tokens,p10,6.80
+8,Output Sequence Length,tokens,p25,19.00
+8,Output Sequence Length,tokens,p50,95.00
+8,Output Sequence Length,tokens,p75,290.00
+8,Output Sequence Length,tokens,p90,745.20
+8,Output Sequence Length,tokens,p95,1360.60
+8,Output Sequence Length,tokens,p99,2124.86
+8,Output Sequence Length,tokens,std,561.09
+8,Output Token Count,tokens,avg,296.40
+8,Output Token Count,tokens,min,1.00
+8,Output Token Count,tokens,max,4279.00
+8,Output Token Count,tokens,sum,34086.00
+8,Output Token Count,tokens,p1,1.14
+8,Output Token Count,tokens,p5,4.70
+8,Output Token Count,tokens,p10,6.80
+8,Output Token Count,tokens,p25,19.00
+8,Output Token Count,tokens,p50,95.00
+8,Output Token Count,tokens,p75,290.00
+8,Output Token Count,tokens,p90,745.20
+8,Output Token Count,tokens,p95,1360.60
+8,Output Token Count,tokens,p99,2124.86
+8,Output Token Count,tokens,std,561.09
+8,Output Token Throughput,tokens/sec,avg,235.75
+8,Output Token Throughput Per User,tokens/sec/user,avg,47.58
+8,Output Token Throughput Per User,tokens/sec/user,min,22.29
+8,Output Token Throughput Per User,tokens/sec/user,max,74.04
+8,Output Token Throughput Per User,tokens/sec/user,sum,5376.02
+8,Output Token Throughput Per User,tokens/sec/user,p1,27.99
+8,Output Token Throughput Per User,tokens/sec/user,p5,37.42
+8,Output Token Throughput Per User,tokens/sec/user,p10,42.19
+8,Output Token Throughput Per User,tokens/sec/user,p25,45.85
+8,Output Token Throughput Per User,tokens/sec/user,p50,48.48
+8,Output Token Throughput Per User,tokens/sec/user,p75,50.55
+8,Output Token Throughput Per User,tokens/sec/user,p90,51.92
+8,Output Token Throughput Per User,tokens/sec/user,p95,52.48
+8,Output Token Throughput Per User,tokens/sec/user,p99,57.55
+8,Output Token Throughput Per User,tokens/sec/user,std,5.85
+8,Prefill Throughput Per User,tokens/sec/user,avg,10190.58
+8,Prefill Throughput Per User,tokens/sec/user,min,615.76
+8,Prefill Throughput Per User,tokens/sec/user,max,74947.95
+8,Prefill Throughput Per User,tokens/sec/user,sum,1171916.43
+8,Prefill Throughput Per User,tokens/sec/user,p1,684.72
+8,Prefill Throughput Per User,tokens/sec/user,p5,962.20
+8,Prefill Throughput Per User,tokens/sec/user,p10,1755.18
+8,Prefill Throughput Per User,tokens/sec/user,p25,3097.42
+8,Prefill Throughput Per User,tokens/sec/user,p50,8361.31
+8,Prefill Throughput Per User,tokens/sec/user,p75,12678.13
+8,Prefill Throughput Per User,tokens/sec/user,p90,23253.50
+8,Prefill Throughput Per User,tokens/sec/user,p95,27219.17
+8,Prefill Throughput Per User,tokens/sec/user,p99,35014.34
+8,Prefill Throughput Per User,tokens/sec/user,std,10251.76
+8,Reasoning Token Count,tokens,avg,0.00
+8,Reasoning Token Count,tokens,min,0.00
+8,Reasoning Token Count,tokens,max,0.00
+8,Reasoning Token Count,tokens,sum,0.00
+8,Reasoning Token Count,tokens,p1,0.00
+8,Reasoning Token Count,tokens,p5,0.00
+8,Reasoning Token Count,tokens,p10,0.00
+8,Reasoning Token Count,tokens,p25,0.00
+8,Reasoning Token Count,tokens,p50,0.00
+8,Reasoning Token Count,tokens,p75,0.00
+8,Reasoning Token Count,tokens,p90,0.00
+8,Reasoning Token Count,tokens,p95,0.00
+8,Reasoning Token Count,tokens,p99,0.00
+8,Reasoning Token Count,tokens,std,0.00
+8,Request Count,requests,avg,115.00
+8,Request Latency,ms,avg,6492.77
+8,Request Latency,ms,min,125.36
+8,Request Latency,ms,max,94804.04
+8,Request Latency,ms,sum,746669.03
+8,Request Latency,ms,p1,132.03
+8,Request Latency,ms,p5,204.85
+8,Request Latency,ms,p10,269.70
+8,Request Latency,ms,p25,509.80
+8,Request Latency,ms,p50,2239.07
+8,Request Latency,ms,p75,6445.43
+8,Request Latency,ms,p90,15674.97
+8,Request Latency,ms,p95,28836.61
+8,Request Latency,ms,p99,45422.74
+8,Request Latency,ms,std,12160.71
+8,Request Throughput,requests/sec,avg,0.80
+8,Time to First Output Token,ms,avg,192.04
+8,Time to First Output Token,ms,min,94.48
+8,Time to First Output Token,ms,max,892.35
+8,Time to First Output Token,ms,sum,22084.15
+8,Time to First Output Token,ms,p1,96.65
+8,Time to First Output Token,ms,p5,100.89
+8,Time to First Output Token,ms,p10,103.05
+8,Time to First Output Token,ms,p25,107.64
+8,Time to First Output Token,ms,p50,131.12
+8,Time to First Output Token,ms,p75,201.30
+8,Time to First Output Token,ms,p90,389.60
+8,Time to First Output Token,ms,p95,473.25
+8,Time to First Output Token,ms,p99,720.74
+8,Time to First Output Token,ms,std,147.19
+8,Time to First Token,ms,avg,192.04
+8,Time to First Token,ms,min,94.48
+8,Time to First Token,ms,max,892.35
+8,Time to First Token,ms,sum,22084.15
+8,Time to First Token,ms,p1,96.65
+8,Time to First Token,ms,p5,100.89
+8,Time to First Token,ms,p10,103.05
+8,Time to First Token,ms,p25,107.64
+8,Time to First Token,ms,p50,131.12
+8,Time to First Token,ms,p75,201.30
+8,Time to First Token,ms,p90,389.60
+8,Time to First Token,ms,p95,473.25
+8,Time to First Token,ms,p99,720.74
+8,Time to First Token,ms,std,147.19
+8,Time to Second Token,ms,avg,19.23
+8,Time to Second Token,ms,min,0.00
+8,Time to Second Token,ms,max,84.55
+8,Time to Second Token,ms,sum,2173.30
+8,Time to Second Token,ms,p1,1.08
+8,Time to Second Token,ms,p5,12.09
+8,Time to Second Token,ms,p10,13.42
+8,Time to Second Token,ms,p25,15.62
+8,Time to Second Token,ms,p50,18.00
+8,Time to Second Token,ms,p75,19.83
+8,Time to Second Token,ms,p90,23.95
+8,Time to Second Token,ms,p95,33.14
+8,Time to Second Token,ms,p99,59.17
+8,Time to Second Token,ms,std,9.54
+8,Total Input Sequence Length,tokens,avg,283298.00
+8,Total Output Sequence Length,tokens,avg,34086.00
+8,Total Output Tokens,tokens,avg,34086.00
+8,Total Reasoning Tokens,tokens,avg,0.00
+8,Total Token Throughput,tokens/sec,avg,2195.17
+8,Total Usage Completion Tokens,tokens,avg,34086.00
+8,Total Usage Prompt Tokens,tokens,avg,283298.00
+8,Total Usage Total Tokens,tokens,avg,317384.00
+8,Usage Completion Tokens,tokens,avg,296.40
+8,Usage Completion Tokens,tokens,min,1.00
+8,Usage Completion Tokens,tokens,max,4279.00
+8,Usage Completion Tokens,tokens,sum,34086.00
+8,Usage Completion Tokens,tokens,p1,1.14
+8,Usage Completion Tokens,tokens,p5,4.70
+8,Usage Completion Tokens,tokens,p10,6.80
+8,Usage Completion Tokens,tokens,p25,19.00
+8,Usage Completion Tokens,tokens,p50,95.00
+8,Usage Completion Tokens,tokens,p75,290.00
+8,Usage Completion Tokens,tokens,p90,745.20
+8,Usage Completion Tokens,tokens,p95,1360.60
+8,Usage Completion Tokens,tokens,p99,2124.86
+8,Usage Completion Tokens,tokens,std,561.09
+8,Usage Prompt Tokens,tokens,avg,2463.46
+8,Usage Prompt Tokens,tokens,min,76.00
+8,Usage Prompt Tokens,tokens,max,17539.00
+8,Usage Prompt Tokens,tokens,sum,283298.00
+8,Usage Prompt Tokens,tokens,p1,86.00
+8,Usage Prompt Tokens,tokens,p5,134.00
+8,Usage Prompt Tokens,tokens,p10,230.00
+8,Usage Prompt Tokens,tokens,p25,347.50
+8,Usage Prompt Tokens,tokens,p50,1158.00
+8,Usage Prompt Tokens,tokens,p75,2494.00
+8,Usage Prompt Tokens,tokens,p90,8070.60
+8,Usage Prompt Tokens,tokens,p95,12101.30
+8,Usage Prompt Tokens,tokens,p99,13563.92
+8,Usage Prompt Tokens,tokens,std,3572.56
+8,Usage Reasoning Tokens,tokens,avg,0.00
+8,Usage Reasoning Tokens,tokens,min,0.00
+8,Usage Reasoning Tokens,tokens,max,0.00
+8,Usage Reasoning Tokens,tokens,sum,0.00
+8,Usage Reasoning Tokens,tokens,p1,0.00
+8,Usage Reasoning Tokens,tokens,p5,0.00
+8,Usage Reasoning Tokens,tokens,p10,0.00
+8,Usage Reasoning Tokens,tokens,p25,0.00
+8,Usage Reasoning Tokens,tokens,p50,0.00
+8,Usage Reasoning Tokens,tokens,p75,0.00
+8,Usage Reasoning Tokens,tokens,p90,0.00
+8,Usage Reasoning Tokens,tokens,p95,0.00
+8,Usage Reasoning Tokens,tokens,p99,0.00
+8,Usage Reasoning Tokens,tokens,std,0.00
+8,Usage Total Tokens,tokens,avg,2759.86
+8,Usage Total Tokens,tokens,min,87.00
+8,Usage Total Tokens,tokens,max,18136.00
+8,Usage Total Tokens,tokens,sum,317384.00
+8,Usage Total Tokens,tokens,p1,124.34
+8,Usage Total Tokens,tokens,p5,251.30
+8,Usage Total Tokens,tokens,p10,322.00
+8,Usage Total Tokens,tokens,p25,423.00
+8,Usage Total Tokens,tokens,p50,1278.00
+8,Usage Total Tokens,tokens,p75,2737.50
+8,Usage Total Tokens,tokens,p90,8563.00
+8,Usage Total Tokens,tokens,p95,12424.00
+8,Usage Total Tokens,tokens,p99,13621.32
+8,Usage Total Tokens,tokens,std,3740.92
+9,Benchmark Duration,sec,avg,77.85
+9,HTTP Blocked,ms,avg,0.00
+9,HTTP Blocked,ms,min,0.00
+9,HTTP Blocked,ms,max,0.00
+9,HTTP Blocked,ms,sum,0.00
+9,HTTP Blocked,ms,p1,0.00
+9,HTTP Blocked,ms,p5,0.00
+9,HTTP Blocked,ms,p10,0.00
+9,HTTP Blocked,ms,p25,0.00
+9,HTTP Blocked,ms,p50,0.00
+9,HTTP Blocked,ms,p75,0.00
+9,HTTP Blocked,ms,p90,0.00
+9,HTTP Blocked,ms,p95,0.00
+9,HTTP Blocked,ms,p99,0.00
+9,HTTP Blocked,ms,std,0.00
+9,HTTP Chunks Received,count,avg,284.47
+9,HTTP Chunks Received,count,min,1.00
+9,HTTP Chunks Received,count,max,1696.00
+9,HTTP Chunks Received,count,sum,25033.00
+9,HTTP Chunks Received,count,p1,1.00
+9,HTTP Chunks Received,count,p5,1.35
+9,HTTP Chunks Received,count,p10,4.00
+9,HTTP Chunks Received,count,p25,21.75
+9,HTTP Chunks Received,count,p50,101.50
+9,HTTP Chunks Received,count,p75,387.25
+9,HTTP Chunks Received,count,p90,833.10
+9,HTTP Chunks Received,count,p95,1218.00
+9,HTTP Chunks Received,count,p99,1556.80
+9,HTTP Chunks Received,count,std,388.87
+9,HTTP Chunks Sent,count,avg,1.00
+9,HTTP Chunks Sent,count,min,1.00
+9,HTTP Chunks Sent,count,max,1.00
+9,HTTP Chunks Sent,count,sum,88.00
+9,HTTP Chunks Sent,count,p1,1.00
+9,HTTP Chunks Sent,count,p5,1.00
+9,HTTP Chunks Sent,count,p10,1.00
+9,HTTP Chunks Sent,count,p25,1.00
+9,HTTP Chunks Sent,count,p50,1.00
+9,HTTP Chunks Sent,count,p75,1.00
+9,HTTP Chunks Sent,count,p90,1.00
+9,HTTP Chunks Sent,count,p95,1.00
+9,HTTP Chunks Sent,count,p99,1.00
+9,HTTP Chunks Sent,count,std,0.00
+9,HTTP Connecting,ms,avg,0.00
+9,HTTP Connecting,ms,min,0.00
+9,HTTP Connecting,ms,max,0.00
+9,HTTP Connecting,ms,sum,0.00
+9,HTTP Connecting,ms,p1,0.00
+9,HTTP Connecting,ms,p5,0.00
+9,HTTP Connecting,ms,p10,0.00
+9,HTTP Connecting,ms,p25,0.00
+9,HTTP Connecting,ms,p50,0.00
+9,HTTP Connecting,ms,p75,0.00
+9,HTTP Connecting,ms,p90,0.00
+9,HTTP Connecting,ms,p95,0.00
+9,HTTP Connecting,ms,p99,0.00
+9,HTTP Connecting,ms,std,0.00
+9,HTTP Connection Overhead,ms,avg,0.00
+9,HTTP Connection Overhead,ms,min,0.00
+9,HTTP Connection Overhead,ms,max,0.00
+9,HTTP Connection Overhead,ms,sum,0.00
+9,HTTP Connection Overhead,ms,p1,0.00
+9,HTTP Connection Overhead,ms,p5,0.00
+9,HTTP Connection Overhead,ms,p10,0.00
+9,HTTP Connection Overhead,ms,p25,0.00
+9,HTTP Connection Overhead,ms,p50,0.00
+9,HTTP Connection Overhead,ms,p75,0.00
+9,HTTP Connection Overhead,ms,p90,0.00
+9,HTTP Connection Overhead,ms,p95,0.00
+9,HTTP Connection Overhead,ms,p99,0.00
+9,HTTP Connection Overhead,ms,std,0.00
+9,HTTP Connection Reused,ratio,avg,1.00
+9,HTTP Connection Reused,ratio,min,1.00
+9,HTTP Connection Reused,ratio,max,1.00
+9,HTTP Connection Reused,ratio,sum,88.00
+9,HTTP Connection Reused,ratio,p1,1.00
+9,HTTP Connection Reused,ratio,p5,1.00
+9,HTTP Connection Reused,ratio,p10,1.00
+9,HTTP Connection Reused,ratio,p25,1.00
+9,HTTP Connection Reused,ratio,p50,1.00
+9,HTTP Connection Reused,ratio,p75,1.00
+9,HTTP Connection Reused,ratio,p90,1.00
+9,HTTP Connection Reused,ratio,p95,1.00
+9,HTTP Connection Reused,ratio,p99,1.00
+9,HTTP Connection Reused,ratio,std,0.00
+9,HTTP Data Received,KB,avg,56.12
+9,HTTP Data Received,KB,min,0.72
+9,HTTP Data Received,KB,max,333.61
+9,HTTP Data Received,KB,sum,4938.76
+9,HTTP Data Received,KB,p1,0.72
+9,HTTP Data Received,KB,p5,0.79
+9,HTTP Data Received,KB,p10,1.30
+9,HTTP Data Received,KB,p25,4.71
+9,HTTP Data Received,KB,p50,20.10
+9,HTTP Data Received,KB,p75,78.75
+9,HTTP Data Received,KB,p90,163.98
+9,HTTP Data Received,KB,p95,234.72
+9,HTTP Data Received,KB,p99,308.26
+9,HTTP Data Received,KB,std,76.26
+9,HTTP Data Sent,KB,avg,7.73
+9,HTTP Data Sent,KB,min,0.35
+9,HTTP Data Sent,KB,max,62.99
+9,HTTP Data Sent,KB,sum,680.04
+9,HTTP Data Sent,KB,p1,0.44
+9,HTTP Data Sent,KB,p5,0.77
+9,HTTP Data Sent,KB,p10,0.96
+9,HTTP Data Sent,KB,p25,1.38
+9,HTTP Data Sent,KB,p50,3.59
+9,HTTP Data Sent,KB,p75,6.99
+9,HTTP Data Sent,KB,p90,14.72
+9,HTTP Data Sent,KB,p95,42.17
+9,HTTP Data Sent,KB,p99,61.68
+9,HTTP Data Sent,KB,std,13.33
+9,HTTP DNS Lookup,ms,avg,0.00
+9,HTTP DNS Lookup,ms,min,0.00
+9,HTTP DNS Lookup,ms,max,0.00
+9,HTTP DNS Lookup,ms,sum,0.00
+9,HTTP DNS Lookup,ms,p1,0.00
+9,HTTP DNS Lookup,ms,p5,0.00
+9,HTTP DNS Lookup,ms,p10,0.00
+9,HTTP DNS Lookup,ms,p25,0.00
+9,HTTP DNS Lookup,ms,p50,0.00
+9,HTTP DNS Lookup,ms,p75,0.00
+9,HTTP DNS Lookup,ms,p90,0.00
+9,HTTP DNS Lookup,ms,p95,0.00
+9,HTTP DNS Lookup,ms,p99,0.00
+9,HTTP DNS Lookup,ms,std,0.00
+9,HTTP Duration (excl. conn),ms,avg,6465.57
+9,HTTP Duration (excl. conn),ms,min,100.69
+9,HTTP Duration (excl. conn),ms,max,38817.15
+9,HTTP Duration (excl. conn),ms,sum,568970.59
+9,HTTP Duration (excl. conn),ms,p1,117.42
+9,HTTP Duration (excl. conn),ms,p5,130.53
+9,HTTP Duration (excl. conn),ms,p10,183.44
+9,HTTP Duration (excl. conn),ms,p25,554.27
+9,HTTP Duration (excl. conn),ms,p50,2206.74
+9,HTTP Duration (excl. conn),ms,p75,8494.90
+9,HTTP Duration (excl. conn),ms,p90,18116.21
+9,HTTP Duration (excl. conn),ms,p95,27777.40
+9,HTTP Duration (excl. conn),ms,p99,35643.74
+9,HTTP Duration (excl. conn),ms,std,8862.21
+9,HTTP Receiving,ms,avg,6306.70
+9,HTTP Receiving,ms,min,0.00
+9,HTTP Receiving,ms,max,38618.20
+9,HTTP Receiving,ms,sum,554989.46
+9,HTTP Receiving,ms,p1,0.00
+9,HTTP Receiving,ms,p5,7.69
+9,HTTP Receiving,ms,p10,64.13
+9,HTTP Receiving,ms,p25,435.53
+9,HTTP Receiving,ms,p50,2074.05
+9,HTTP Receiving,ms,p75,8310.62
+9,HTTP Receiving,ms,p90,17965.83
+9,HTTP Receiving,ms,p95,27266.75
+9,HTTP Receiving,ms,p99,35504.93
+9,HTTP Receiving,ms,std,8809.66
+9,HTTP Sending,ms,avg,0.07
+9,HTTP Sending,ms,min,0.06
+9,HTTP Sending,ms,max,0.08
+9,HTTP Sending,ms,sum,5.86
+9,HTTP Sending,ms,p1,0.06
+9,HTTP Sending,ms,p5,0.06
+9,HTTP Sending,ms,p10,0.06
+9,HTTP Sending,ms,p25,0.06
+9,HTTP Sending,ms,p50,0.07
+9,HTTP Sending,ms,p75,0.07
+9,HTTP Sending,ms,p90,0.07
+9,HTTP Sending,ms,p95,0.07
+9,HTTP Sending,ms,p99,0.07
+9,HTTP Sending,ms,std,0.00
+9,HTTP Total Time,ms,avg,6465.57
+9,HTTP Total Time,ms,min,100.69
+9,HTTP Total Time,ms,max,38817.15
+9,HTTP Total Time,ms,sum,568970.59
+9,HTTP Total Time,ms,p1,117.42
+9,HTTP Total Time,ms,p5,130.53
+9,HTTP Total Time,ms,p10,183.44
+9,HTTP Total Time,ms,p25,554.27
+9,HTTP Total Time,ms,p50,2206.74
+9,HTTP Total Time,ms,p75,8494.90
+9,HTTP Total Time,ms,p90,18116.21
+9,HTTP Total Time,ms,p95,27777.40
+9,HTTP Total Time,ms,p99,35643.74
+9,HTTP Total Time,ms,std,8862.21
+9,HTTP Waiting (TTFB),ms,avg,158.81
+9,HTTP Waiting (TTFB),ms,min,95.18
+9,HTTP Waiting (TTFB),ms,max,534.91
+9,HTTP Waiting (TTFB),ms,sum,13975.27
+9,HTTP Waiting (TTFB),ms,p1,95.71
+9,HTTP Waiting (TTFB),ms,p5,99.20
+9,HTTP Waiting (TTFB),ms,p10,102.04
+9,HTTP Waiting (TTFB),ms,p25,110.29
+9,HTTP Waiting (TTFB),ms,p50,124.31
+9,HTTP Waiting (TTFB),ms,p75,162.47
+9,HTTP Waiting (TTFB),ms,p90,205.47
+9,HTTP Waiting (TTFB),ms,p95,474.18
+9,HTTP Waiting (TTFB),ms,p99,523.12
+9,HTTP Waiting (TTFB),ms,std,98.92
+9,Input Sequence Length,tokens,avg,1757.07
+9,Input Sequence Length,tokens,min,86.00
+9,Input Sequence Length,tokens,max,14313.00
+9,Input Sequence Length,tokens,sum,154622.00
+9,Input Sequence Length,tokens,p1,99.92
+9,Input Sequence Length,tokens,p5,171.60
+9,Input Sequence Length,tokens,p10,214.00
+9,Input Sequence Length,tokens,p25,326.00
+9,Input Sequence Length,tokens,p50,814.00
+9,Input Sequence Length,tokens,p75,1587.75
+9,Input Sequence Length,tokens,p90,3354.80
+9,Input Sequence Length,tokens,p95,9601.65
+9,Input Sequence Length,tokens,p99,14024.16
+9,Input Sequence Length,tokens,std,3033.54
+9,Inter Chunk Latency,ms,avg,21.78
+9,Inter Chunk Latency,ms,min,0.00
+9,Inter Chunk Latency,ms,max,940.91
+9,Inter Chunk Latency,ms,sum,554989.49
+9,Inter Chunk Latency,ms,p1,0.00
+9,Inter Chunk Latency,ms,p5,11.96
+9,Inter Chunk Latency,ms,p10,15.48
+9,Inter Chunk Latency,ms,p25,18.53
+9,Inter Chunk Latency,ms,p50,20.13
+9,Inter Chunk Latency,ms,p75,21.80
+9,Inter Chunk Latency,ms,p90,25.17
+9,Inter Chunk Latency,ms,p95,30.82
+9,Inter Chunk Latency,ms,p99,72.22
+9,Inter Chunk Latency,ms,std,22.08
+9,Inter Token Latency,ms,avg,21.87
+9,Inter Token Latency,ms,min,18.45
+9,Inter Token Latency,ms,max,39.04
+9,Inter Token Latency,ms,sum,1815.37
+9,Inter Token Latency,ms,p1,19.01
+9,Inter Token Latency,ms,p5,19.57
+9,Inter Token Latency,ms,p10,19.80
+9,Inter Token Latency,ms,p25,20.46
+9,Inter Token Latency,ms,p50,21.46
+9,Inter Token Latency,ms,p75,22.16
+9,Inter Token Latency,ms,p90,23.35
+9,Inter Token Latency,ms,p95,26.98
+9,Inter Token Latency,ms,p99,33.20
+9,Inter Token Latency,ms,std,2.79
+9,OSL Mismatch Count,requests,avg,0.00
+9,OSL Mismatch Diff %,%,avg,0.00
+9,OSL Mismatch Diff %,%,min,0.00
+9,OSL Mismatch Diff %,%,max,0.00
+9,OSL Mismatch Diff %,%,sum,0.00
+9,OSL Mismatch Diff %,%,p1,0.00
+9,OSL Mismatch Diff %,%,p5,0.00
+9,OSL Mismatch Diff %,%,p10,0.00
+9,OSL Mismatch Diff %,%,p25,0.00
+9,OSL Mismatch Diff %,%,p50,0.00
+9,OSL Mismatch Diff %,%,p75,0.00
+9,OSL Mismatch Diff %,%,p90,0.00
+9,OSL Mismatch Diff %,%,p95,0.00
+9,OSL Mismatch Diff %,%,p99,0.00
+9,OSL Mismatch Diff %,%,std,0.00
+9,Output Sequence Length,tokens,avg,290.65
+9,Output Sequence Length,tokens,min,1.00
+9,Output Sequence Length,tokens,max,1745.00
+9,Output Sequence Length,tokens,sum,25577.00
+9,Output Sequence Length,tokens,p1,1.00
+9,Output Sequence Length,tokens,p5,1.35
+9,Output Sequence Length,tokens,p10,4.00
+9,Output Sequence Length,tokens,p25,21.75
+9,Output Sequence Length,tokens,p50,102.50
+9,Output Sequence Length,tokens,p75,407.00
+9,Output Sequence Length,tokens,p90,854.80
+9,Output Sequence Length,tokens,p95,1227.70
+9,Output Sequence Length,tokens,p99,1607.54
+9,Output Sequence Length,tokens,std,398.85
+9,Output Token Count,tokens,avg,290.65
+9,Output Token Count,tokens,min,1.00
+9,Output Token Count,tokens,max,1745.00
+9,Output Token Count,tokens,sum,25577.00
+9,Output Token Count,tokens,p1,1.00
+9,Output Token Count,tokens,p5,1.35
+9,Output Token Count,tokens,p10,4.00
+9,Output Token Count,tokens,p25,21.75
+9,Output Token Count,tokens,p50,102.50
+9,Output Token Count,tokens,p75,407.00
+9,Output Token Count,tokens,p90,854.80
+9,Output Token Count,tokens,p95,1227.70
+9,Output Token Count,tokens,p99,1607.54
+9,Output Token Count,tokens,std,398.85
+9,Output Token Throughput,tokens/sec,avg,328.56
+9,Output Token Throughput Per User,tokens/sec/user,avg,46.26
+9,Output Token Throughput Per User,tokens/sec/user,min,25.62
+9,Output Token Throughput Per User,tokens/sec/user,max,54.19
+9,Output Token Throughput Per User,tokens/sec/user,sum,3839.73
+9,Output Token Throughput Per User,tokens/sec/user,p1,30.31
+9,Output Token Throughput Per User,tokens/sec/user,p5,37.08
+9,Output Token Throughput Per User,tokens/sec/user,p10,42.83
+9,Output Token Throughput Per User,tokens/sec/user,p25,45.12
+9,Output Token Throughput Per User,tokens/sec/user,p50,46.59
+9,Output Token Throughput Per User,tokens/sec/user,p75,48.87
+9,Output Token Throughput Per User,tokens/sec/user,p90,50.50
+9,Output Token Throughput Per User,tokens/sec/user,p95,51.10
+9,Output Token Throughput Per User,tokens/sec/user,p99,52.61
+9,Output Token Throughput Per User,tokens/sec/user,std,4.37
+9,Prefill Throughput Per User,tokens/sec/user,avg,7947.44
+9,Prefill Throughput Per User,tokens/sec/user,min,819.53
+9,Prefill Throughput Per User,tokens/sec/user,max,26811.70
+9,Prefill Throughput Per User,tokens/sec/user,sum,699374.98
+9,Prefill Throughput Per User,tokens/sec/user,p1,1025.18
+9,Prefill Throughput Per User,tokens/sec/user,p5,1479.79
+9,Prefill Throughput Per User,tokens/sec/user,p10,1885.99
+9,Prefill Throughput Per User,tokens/sec/user,p25,2886.61
+9,Prefill Throughput Per User,tokens/sec/user,p50,5325.87
+9,Prefill Throughput Per User,tokens/sec/user,p75,10850.42
+9,Prefill Throughput Per User,tokens/sec/user,p90,17254.39
+9,Prefill Throughput Per User,tokens/sec/user,p95,25487.86
+9,Prefill Throughput Per User,tokens/sec/user,p99,26760.75
+9,Prefill Throughput Per User,tokens/sec/user,std,6705.90
+9,Reasoning Token Count,tokens,avg,0.00
+9,Reasoning Token Count,tokens,min,0.00
+9,Reasoning Token Count,tokens,max,0.00
+9,Reasoning Token Count,tokens,sum,0.00
+9,Reasoning Token Count,tokens,p1,0.00
+9,Reasoning Token Count,tokens,p5,0.00
+9,Reasoning Token Count,tokens,p10,0.00
+9,Reasoning Token Count,tokens,p25,0.00
+9,Reasoning Token Count,tokens,p50,0.00
+9,Reasoning Token Count,tokens,p75,0.00
+9,Reasoning Token Count,tokens,p90,0.00
+9,Reasoning Token Count,tokens,p95,0.00
+9,Reasoning Token Count,tokens,p99,0.00
+9,Reasoning Token Count,tokens,std,0.00
+9,Request Count,requests,avg,88.00
+9,Request Latency,ms,avg,6465.61
+9,Request Latency,ms,min,100.72
+9,Request Latency,ms,max,38817.19
+9,Request Latency,ms,sum,568973.29
+9,Request Latency,ms,p1,117.45
+9,Request Latency,ms,p5,130.56
+9,Request Latency,ms,p10,183.47
+9,Request Latency,ms,p25,554.30
+9,Request Latency,ms,p50,2206.77
+9,Request Latency,ms,p75,8494.93
+9,Request Latency,ms,p90,18116.24
+9,Request Latency,ms,p95,27777.43
+9,Request Latency,ms,p99,35643.78
+9,Request Latency,ms,std,8862.21
+9,Request Throughput,requests/sec,avg,1.13
+9,Time to First Output Token,ms,avg,158.91
+9,Time to First Output Token,ms,min,95.27
+9,Time to First Output Token,ms,max,535.00
+9,Time to First Output Token,ms,sum,13983.80
+9,Time to First Output Token,ms,p1,95.80
+9,Time to First Output Token,ms,p5,99.30
+9,Time to First Output Token,ms,p10,102.14
+9,Time to First Output Token,ms,p25,110.39
+9,Time to First Output Token,ms,p50,124.41
+9,Time to First Output Token,ms,p75,162.57
+9,Time to First Output Token,ms,p90,205.57
+9,Time to First Output Token,ms,p95,474.27
+9,Time to First Output Token,ms,p99,523.21
+9,Time to First Output Token,ms,std,98.91
+9,Time to First Token,ms,avg,158.91
+9,Time to First Token,ms,min,95.27
+9,Time to First Token,ms,max,535.00
+9,Time to First Token,ms,sum,13983.80
+9,Time to First Token,ms,p1,95.80
+9,Time to First Token,ms,p5,99.30
+9,Time to First Token,ms,p10,102.14
+9,Time to First Token,ms,p25,110.39
+9,Time to First Token,ms,p50,124.41
+9,Time to First Token,ms,p75,162.57
+9,Time to First Token,ms,p90,205.57
+9,Time to First Token,ms,p95,474.27
+9,Time to First Token,ms,p99,523.21
+9,Time to First Token,ms,std,98.91
+9,Time to Second Token,ms,avg,19.46
+9,Time to Second Token,ms,min,1.26
+9,Time to Second Token,ms,max,74.85
+9,Time to Second Token,ms,sum,1615.02
+9,Time to Second Token,ms,p1,5.83
+9,Time to Second Token,ms,p5,10.82
+9,Time to Second Token,ms,p10,13.18
+9,Time to Second Token,ms,p25,17.02
+9,Time to Second Token,ms,p50,18.76
+9,Time to Second Token,ms,p75,20.39
+9,Time to Second Token,ms,p90,23.60
+9,Time to Second Token,ms,p95,25.95
+9,Time to Second Token,ms,p99,55.85
+9,Time to Second Token,ms,std,8.50
+9,Total Input Sequence Length,tokens,avg,154622.00
+9,Total Output Sequence Length,tokens,avg,25577.00
+9,Total Output Tokens,tokens,avg,25577.00
+9,Total Reasoning Tokens,tokens,avg,0.00
+9,Total Token Throughput,tokens/sec,avg,2314.82
+9,Total Usage Completion Tokens,tokens,avg,25577.00
+9,Total Usage Prompt Tokens,tokens,avg,154622.00
+9,Total Usage Total Tokens,tokens,avg,180199.00
+9,Usage Completion Tokens,tokens,avg,290.65
+9,Usage Completion Tokens,tokens,min,1.00
+9,Usage Completion Tokens,tokens,max,1745.00
+9,Usage Completion Tokens,tokens,sum,25577.00
+9,Usage Completion Tokens,tokens,p1,1.00
+9,Usage Completion Tokens,tokens,p5,1.35
+9,Usage Completion Tokens,tokens,p10,4.00
+9,Usage Completion Tokens,tokens,p25,21.75
+9,Usage Completion Tokens,tokens,p50,102.50
+9,Usage Completion Tokens,tokens,p75,407.00
+9,Usage Completion Tokens,tokens,p90,854.80
+9,Usage Completion Tokens,tokens,p95,1227.70
+9,Usage Completion Tokens,tokens,p99,1607.54
+9,Usage Completion Tokens,tokens,std,398.85
+9,Usage Prompt Tokens,tokens,avg,1757.07
+9,Usage Prompt Tokens,tokens,min,86.00
+9,Usage Prompt Tokens,tokens,max,14313.00
+9,Usage Prompt Tokens,tokens,sum,154622.00
+9,Usage Prompt Tokens,tokens,p1,99.92
+9,Usage Prompt Tokens,tokens,p5,171.60
+9,Usage Prompt Tokens,tokens,p10,214.00
+9,Usage Prompt Tokens,tokens,p25,326.00
+9,Usage Prompt Tokens,tokens,p50,814.00
+9,Usage Prompt Tokens,tokens,p75,1587.75
+9,Usage Prompt Tokens,tokens,p90,3354.80
+9,Usage Prompt Tokens,tokens,p95,9601.65
+9,Usage Prompt Tokens,tokens,p99,14024.16
+9,Usage Prompt Tokens,tokens,std,3033.54
+9,Usage Reasoning Tokens,tokens,avg,0.00
+9,Usage Reasoning Tokens,tokens,min,0.00
+9,Usage Reasoning Tokens,tokens,max,0.00
+9,Usage Reasoning Tokens,tokens,sum,0.00
+9,Usage Reasoning Tokens,tokens,p1,0.00
+9,Usage Reasoning Tokens,tokens,p5,0.00
+9,Usage Reasoning Tokens,tokens,p10,0.00
+9,Usage Reasoning Tokens,tokens,p25,0.00
+9,Usage Reasoning Tokens,tokens,p50,0.00
+9,Usage Reasoning Tokens,tokens,p75,0.00
+9,Usage Reasoning Tokens,tokens,p90,0.00
+9,Usage Reasoning Tokens,tokens,p95,0.00
+9,Usage Reasoning Tokens,tokens,p99,0.00
+9,Usage Reasoning Tokens,tokens,std,0.00
+9,Usage Total Tokens,tokens,avg,2047.72
+9,Usage Total Tokens,tokens,min,90.00
+9,Usage Total Tokens,tokens,max,15119.00
+9,Usage Total Tokens,tokens,sum,180199.00
+9,Usage Total Tokens,tokens,p1,140.46
+9,Usage Total Tokens,tokens,p5,220.60
+9,Usage Total Tokens,tokens,p10,272.40
+9,Usage Total Tokens,tokens,p25,433.25
+9,Usage Total Tokens,tokens,p50,1074.50
+9,Usage Total Tokens,tokens,p75,2008.00
+9,Usage Total Tokens,tokens,p90,3942.20
+9,Usage Total Tokens,tokens,p95,10507.70
+9,Usage Total Tokens,tokens,p99,15096.38
+9,Usage Total Tokens,tokens,std,3242.84
+10,Benchmark Duration,sec,avg,78.98
+10,Error Request Count,requests,avg,1.00
+10,HTTP Blocked,ms,avg,0.00
+10,HTTP Blocked,ms,min,0.00
+10,HTTP Blocked,ms,max,0.00
+10,HTTP Blocked,ms,sum,0.00
+10,HTTP Blocked,ms,p1,0.00
+10,HTTP Blocked,ms,p5,0.00
+10,HTTP Blocked,ms,p10,0.00
+10,HTTP Blocked,ms,p25,0.00
+10,HTTP Blocked,ms,p50,0.00
+10,HTTP Blocked,ms,p75,0.00
+10,HTTP Blocked,ms,p90,0.00
+10,HTTP Blocked,ms,p95,0.00
+10,HTTP Blocked,ms,p99,0.00
+10,HTTP Blocked,ms,std,0.00
+10,HTTP Chunks Received,count,avg,269.03
+10,HTTP Chunks Received,count,min,1.00
+10,HTTP Chunks Received,count,max,3126.00
+10,HTTP Chunks Received,count,sum,20984.00
+10,HTTP Chunks Received,count,p1,1.00
+10,HTTP Chunks Received,count,p5,1.00
+10,HTTP Chunks Received,count,p10,5.00
+10,HTTP Chunks Received,count,p25,17.25
+10,HTTP Chunks Received,count,p50,87.50
+10,HTTP Chunks Received,count,p75,275.25
+10,HTTP Chunks Received,count,p90,733.50
+10,HTTP Chunks Received,count,p95,1271.15
+10,HTTP Chunks Received,count,p99,1806.99
+10,HTTP Chunks Received,count,std,473.29
+10,HTTP Chunks Sent,count,avg,1.00
+10,HTTP Chunks Sent,count,min,1.00
+10,HTTP Chunks Sent,count,max,1.00
+10,HTTP Chunks Sent,count,sum,78.00
+10,HTTP Chunks Sent,count,p1,1.00
+10,HTTP Chunks Sent,count,p5,1.00
+10,HTTP Chunks Sent,count,p10,1.00
+10,HTTP Chunks Sent,count,p25,1.00
+10,HTTP Chunks Sent,count,p50,1.00
+10,HTTP Chunks Sent,count,p75,1.00
+10,HTTP Chunks Sent,count,p90,1.00
+10,HTTP Chunks Sent,count,p95,1.00
+10,HTTP Chunks Sent,count,p99,1.00
+10,HTTP Chunks Sent,count,std,0.00
+10,HTTP Connecting,ms,avg,0.00
+10,HTTP Connecting,ms,min,0.00
+10,HTTP Connecting,ms,max,0.00
+10,HTTP Connecting,ms,sum,0.00
+10,HTTP Connecting,ms,p1,0.00
+10,HTTP Connecting,ms,p5,0.00
+10,HTTP Connecting,ms,p10,0.00
+10,HTTP Connecting,ms,p25,0.00
+10,HTTP Connecting,ms,p50,0.00
+10,HTTP Connecting,ms,p75,0.00
+10,HTTP Connecting,ms,p90,0.00
+10,HTTP Connecting,ms,p95,0.00
+10,HTTP Connecting,ms,p99,0.00
+10,HTTP Connecting,ms,std,0.00
+10,HTTP Connection Overhead,ms,avg,0.00
+10,HTTP Connection Overhead,ms,min,0.00
+10,HTTP Connection Overhead,ms,max,0.00
+10,HTTP Connection Overhead,ms,sum,0.00
+10,HTTP Connection Overhead,ms,p1,0.00
+10,HTTP Connection Overhead,ms,p5,0.00
+10,HTTP Connection Overhead,ms,p10,0.00
+10,HTTP Connection Overhead,ms,p25,0.00
+10,HTTP Connection Overhead,ms,p50,0.00
+10,HTTP Connection Overhead,ms,p75,0.00
+10,HTTP Connection Overhead,ms,p90,0.00
+10,HTTP Connection Overhead,ms,p95,0.00
+10,HTTP Connection Overhead,ms,p99,0.00
+10,HTTP Connection Overhead,ms,std,0.00
+10,HTTP Connection Reused,ratio,avg,1.00
+10,HTTP Connection Reused,ratio,min,1.00
+10,HTTP Connection Reused,ratio,max,1.00
+10,HTTP Connection Reused,ratio,sum,78.00
+10,HTTP Connection Reused,ratio,p1,1.00
+10,HTTP Connection Reused,ratio,p5,1.00
+10,HTTP Connection Reused,ratio,p10,1.00
+10,HTTP Connection Reused,ratio,p25,1.00
+10,HTTP Connection Reused,ratio,p50,1.00
+10,HTTP Connection Reused,ratio,p75,1.00
+10,HTTP Connection Reused,ratio,p90,1.00
+10,HTTP Connection Reused,ratio,p95,1.00
+10,HTTP Connection Reused,ratio,p99,1.00
+10,HTTP Connection Reused,ratio,std,0.00
+10,HTTP Data Received,KB,avg,53.19
+10,HTTP Data Received,KB,min,0.72
+10,HTTP Data Received,KB,max,605.10
+10,HTTP Data Received,KB,sum,4149.01
+10,HTTP Data Received,KB,p1,0.72
+10,HTTP Data Received,KB,p5,0.72
+10,HTTP Data Received,KB,p10,1.49
+10,HTTP Data Received,KB,p25,4.62
+10,HTTP Data Received,KB,p50,17.84
+10,HTTP Data Received,KB,p75,54.02
+10,HTTP Data Received,KB,p90,143.35
+10,HTTP Data Received,KB,p95,247.11
+10,HTTP Data Received,KB,p99,348.90
+10,HTTP Data Received,KB,std,91.61
+10,HTTP Data Sent,KB,avg,9.85
+10,HTTP Data Sent,KB,min,0.43
+10,HTTP Data Sent,KB,max,56.25
+10,HTTP Data Sent,KB,sum,768.65
+10,HTTP Data Sent,KB,p1,0.45
+10,HTTP Data Sent,KB,p5,0.50
+10,HTTP Data Sent,KB,p10,0.76
+10,HTTP Data Sent,KB,p25,1.64
+10,HTTP Data Sent,KB,p50,4.85
+10,HTTP Data Sent,KB,p75,10.23
+10,HTTP Data Sent,KB,p90,28.34
+10,HTTP Data Sent,KB,p95,46.16
+10,HTTP Data Sent,KB,p99,53.14
+10,HTTP Data Sent,KB,std,13.57
+10,HTTP DNS Lookup,ms,avg,0.00
+10,HTTP DNS Lookup,ms,min,0.00
+10,HTTP DNS Lookup,ms,max,0.00
+10,HTTP DNS Lookup,ms,sum,0.00
+10,HTTP DNS Lookup,ms,p1,0.00
+10,HTTP DNS Lookup,ms,p5,0.00
+10,HTTP DNS Lookup,ms,p10,0.00
+10,HTTP DNS Lookup,ms,p25,0.00
+10,HTTP DNS Lookup,ms,p50,0.00
+10,HTTP DNS Lookup,ms,p75,0.00
+10,HTTP DNS Lookup,ms,p90,0.00
+10,HTTP DNS Lookup,ms,p95,0.00
+10,HTTP DNS Lookup,ms,p99,0.00
+10,HTTP DNS Lookup,ms,std,0.00
+10,HTTP Duration (excl. conn),ms,avg,5901.67
+10,HTTP Duration (excl. conn),ms,min,107.85
+10,HTTP Duration (excl. conn),ms,max,58734.30
+10,HTTP Duration (excl. conn),ms,sum,460330.58
+10,HTTP Duration (excl. conn),ms,p1,109.93
+10,HTTP Duration (excl. conn),ms,p5,124.08
+10,HTTP Duration (excl. conn),ms,p10,228.81
+10,HTTP Duration (excl. conn),ms,p25,555.82
+10,HTTP Duration (excl. conn),ms,p50,2329.65
+10,HTTP Duration (excl. conn),ms,p75,6386.82
+10,HTTP Duration (excl. conn),ms,p90,16081.58
+10,HTTP Duration (excl. conn),ms,p95,24270.46
+10,HTTP Duration (excl. conn),ms,p99,35730.62
+10,HTTP Duration (excl. conn),ms,std,9300.04
+10,HTTP Receiving,ms,avg,5724.91
+10,HTTP Receiving,ms,min,0.00
+10,HTTP Receiving,ms,max,58528.74
+10,HTTP Receiving,ms,sum,446542.86
+10,HTTP Receiving,ms,p1,0.00
+10,HTTP Receiving,ms,p5,0.00
+10,HTTP Receiving,ms,p10,93.82
+10,HTTP Receiving,ms,p25,340.03
+10,HTTP Receiving,ms,p50,2088.60
+10,HTTP Receiving,ms,p75,6182.68
+10,HTTP Receiving,ms,p90,15787.59
+10,HTTP Receiving,ms,p95,23851.14
+10,HTTP Receiving,ms,p99,35538.72
+10,HTTP Receiving,ms,std,9276.83
+10,HTTP Sending,ms,avg,0.07
+10,HTTP Sending,ms,min,0.06
+10,HTTP Sending,ms,max,0.08
+10,HTTP Sending,ms,sum,5.15
+10,HTTP Sending,ms,p1,0.06
+10,HTTP Sending,ms,p5,0.06
+10,HTTP Sending,ms,p10,0.06
+10,HTTP Sending,ms,p25,0.06
+10,HTTP Sending,ms,p50,0.07
+10,HTTP Sending,ms,p75,0.07
+10,HTTP Sending,ms,p90,0.07
+10,HTTP Sending,ms,p95,0.07
+10,HTTP Sending,ms,p99,0.08
+10,HTTP Sending,ms,std,0.00
+10,HTTP Total Time,ms,avg,5901.67
+10,HTTP Total Time,ms,min,107.85
+10,HTTP Total Time,ms,max,58734.30
+10,HTTP Total Time,ms,sum,460330.58
+10,HTTP Total Time,ms,p1,109.93
+10,HTTP Total Time,ms,p5,124.08
+10,HTTP Total Time,ms,p10,228.81
+10,HTTP Total Time,ms,p25,555.82
+10,HTTP Total Time,ms,p50,2329.65
+10,HTTP Total Time,ms,p75,6386.82
+10,HTTP Total Time,ms,p90,16081.58
+10,HTTP Total Time,ms,p95,24270.46
+10,HTTP Total Time,ms,p99,35730.62
+10,HTTP Total Time,ms,std,9300.04
+10,HTTP Waiting (TTFB),ms,avg,176.70
+10,HTTP Waiting (TTFB),ms,min,97.68
+10,HTTP Waiting (TTFB),ms,max,982.57
+10,HTTP Waiting (TTFB),ms,sum,13782.57
+10,HTTP Waiting (TTFB),ms,p1,98.98
+10,HTTP Waiting (TTFB),ms,p5,101.62
+10,HTTP Waiting (TTFB),ms,p10,106.06
+10,HTTP Waiting (TTFB),ms,p25,111.59
+10,HTTP Waiting (TTFB),ms,p50,132.98
+10,HTTP Waiting (TTFB),ms,p75,188.96
+10,HTTP Waiting (TTFB),ms,p90,273.42
+10,HTTP Waiting (TTFB),ms,p95,427.89
+10,HTTP Waiting (TTFB),ms,p99,587.14
+10,HTTP Waiting (TTFB),ms,std,125.33
+10,Input Sequence Length,tokens,avg,2240.90
+10,Input Sequence Length,tokens,min,102.00
+10,Input Sequence Length,tokens,max,12874.00
+10,Input Sequence Length,tokens,sum,174790.00
+10,Input Sequence Length,tokens,p1,106.62
+10,Input Sequence Length,tokens,p5,118.00
+10,Input Sequence Length,tokens,p10,177.20
+10,Input Sequence Length,tokens,p25,374.00
+10,Input Sequence Length,tokens,p50,1118.00
+10,Input Sequence Length,tokens,p75,2311.25
+10,Input Sequence Length,tokens,p90,6373.10
+10,Input Sequence Length,tokens,p95,10459.50
+10,Input Sequence Length,tokens,p99,12177.15
+10,Input Sequence Length,tokens,std,3093.03
+10,Inter Chunk Latency,ms,avg,20.86
+10,Inter Chunk Latency,ms,min,0.00
+10,Inter Chunk Latency,ms,max,940.81
+10,Inter Chunk Latency,ms,sum,446542.94
+10,Inter Chunk Latency,ms,p1,0.00
+10,Inter Chunk Latency,ms,p5,10.29
+10,Inter Chunk Latency,ms,p10,13.67
+10,Inter Chunk Latency,ms,p25,16.84
+10,Inter Chunk Latency,ms,p50,19.18
+10,Inter Chunk Latency,ms,p75,21.29
+10,Inter Chunk Latency,ms,p90,24.72
+10,Inter Chunk Latency,ms,p95,29.00
+10,Inter Chunk Latency,ms,p99,79.06
+10,Inter Chunk Latency,ms,std,23.93
+10,Inter Token Latency,ms,avg,22.35
+10,Inter Token Latency,ms,min,6.01
+10,Inter Token Latency,ms,max,64.59
+10,Inter Token Latency,ms,sum,1631.28
+10,Inter Token Latency,ms,p1,14.66
+10,Inter Token Latency,ms,p5,19.05
+10,Inter Token Latency,ms,p10,19.56
+10,Inter Token Latency,ms,p25,20.29
+10,Inter Token Latency,ms,p50,22.18
+10,Inter Token Latency,ms,p75,23.28
+10,Inter Token Latency,ms,p90,24.74
+10,Inter Token Latency,ms,p95,25.10
+10,Inter Token Latency,ms,p99,36.92
+10,Inter Token Latency,ms,std,5.63
+10,OSL Mismatch Count,requests,avg,0.00
+10,OSL Mismatch Diff %,%,avg,0.00
+10,OSL Mismatch Diff %,%,min,0.00
+10,OSL Mismatch Diff %,%,max,0.00
+10,OSL Mismatch Diff %,%,sum,0.00
+10,OSL Mismatch Diff %,%,p1,0.00
+10,OSL Mismatch Diff %,%,p5,0.00
+10,OSL Mismatch Diff %,%,p10,0.00
+10,OSL Mismatch Diff %,%,p25,0.00
+10,OSL Mismatch Diff %,%,p50,0.00
+10,OSL Mismatch Diff %,%,p75,0.00
+10,OSL Mismatch Diff %,%,p90,0.00
+10,OSL Mismatch Diff %,%,p95,0.00
+10,OSL Mismatch Diff %,%,p99,0.00
+10,OSL Mismatch Diff %,%,std,0.00
+10,Output Sequence Length,tokens,avg,275.42
+10,Output Sequence Length,tokens,min,1.00
+10,Output Sequence Length,tokens,max,3162.00
+10,Output Sequence Length,tokens,sum,21483.00
+10,Output Sequence Length,tokens,p1,1.00
+10,Output Sequence Length,tokens,p5,1.00
+10,Output Sequence Length,tokens,p10,5.00
+10,Output Sequence Length,tokens,p25,21.25
+10,Output Sequence Length,tokens,p50,90.50
+10,Output Sequence Length,tokens,p75,279.00
+10,Output Sequence Length,tokens,p90,746.20
+10,Output Sequence Length,tokens,p95,1287.20
+10,Output Sequence Length,tokens,p99,1825.28
+10,Output Sequence Length,tokens,std,479.38
+10,Output Token Count,tokens,avg,275.42
+10,Output Token Count,tokens,min,1.00
+10,Output Token Count,tokens,max,3162.00
+10,Output Token Count,tokens,sum,21483.00
+10,Output Token Count,tokens,p1,1.00
+10,Output Token Count,tokens,p5,1.00
+10,Output Token Count,tokens,p10,5.00
+10,Output Token Count,tokens,p25,21.25
+10,Output Token Count,tokens,p50,90.50
+10,Output Token Count,tokens,p75,279.00
+10,Output Token Count,tokens,p90,746.20
+10,Output Token Count,tokens,p95,1287.20
+10,Output Token Count,tokens,p99,1825.28
+10,Output Token Count,tokens,std,479.38
+10,Output Token Throughput,tokens/sec,avg,272.00
+10,Output Token Throughput Per User,tokens/sec/user,avg,47.07
+10,Output Token Throughput Per User,tokens/sec/user,min,15.48
+10,Output Token Throughput Per User,tokens/sec/user,max,166.37
+10,Output Token Throughput Per User,tokens/sec/user,sum,3435.84
+10,Output Token Throughput Per User,tokens/sec/user,p1,31.86
+10,Output Token Throughput Per User,tokens/sec/user,p5,39.84
+10,Output Token Throughput Per User,tokens/sec/user,p10,40.42
+10,Output Token Throughput Per User,tokens/sec/user,p25,42.95
+10,Output Token Throughput Per User,tokens/sec/user,p50,45.09
+10,Output Token Throughput Per User,tokens/sec/user,p75,49.29
+10,Output Token Throughput Per User,tokens/sec/user,p90,51.12
+10,Output Token Throughput Per User,tokens/sec/user,p95,52.51
+10,Output Token Throughput Per User,tokens/sec/user,p99,86.53
+10,Output Token Throughput Per User,tokens/sec/user,std,15.01
+10,Prefill Throughput Per User,tokens/sec/user,avg,9485.97
+10,Prefill Throughput Per User,tokens/sec/user,min,911.92
+10,Prefill Throughput Per User,tokens/sec/user,max,26031.29
+10,Prefill Throughput Per User,tokens/sec/user,sum,739905.61
+10,Prefill Throughput Per User,tokens/sec/user,p1,978.44
+10,Prefill Throughput Per User,tokens/sec/user,p5,1137.25
+10,Prefill Throughput Per User,tokens/sec/user,p10,1528.82
+10,Prefill Throughput Per User,tokens/sec/user,p25,3370.16
+10,Prefill Throughput Per User,tokens/sec/user,p50,7644.93
+10,Prefill Throughput Per User,tokens/sec/user,p75,12910.18
+10,Prefill Throughput Per User,tokens/sec/user,p90,23218.49
+10,Prefill Throughput Per User,tokens/sec/user,p95,24564.73
+10,Prefill Throughput Per User,tokens/sec/user,p99,25985.59
+10,Prefill Throughput Per User,tokens/sec/user,std,7668.37
+10,Reasoning Token Count,tokens,avg,0.00
+10,Reasoning Token Count,tokens,min,0.00
+10,Reasoning Token Count,tokens,max,0.00
+10,Reasoning Token Count,tokens,sum,0.00
+10,Reasoning Token Count,tokens,p1,0.00
+10,Reasoning Token Count,tokens,p5,0.00
+10,Reasoning Token Count,tokens,p10,0.00
+10,Reasoning Token Count,tokens,p25,0.00
+10,Reasoning Token Count,tokens,p50,0.00
+10,Reasoning Token Count,tokens,p75,0.00
+10,Reasoning Token Count,tokens,p90,0.00
+10,Reasoning Token Count,tokens,p95,0.00
+10,Reasoning Token Count,tokens,p99,0.00
+10,Reasoning Token Count,tokens,std,0.00
+10,Request Count,requests,avg,78.00
+10,Request Latency,ms,avg,5901.70
+10,Request Latency,ms,min,107.88
+10,Request Latency,ms,max,58734.33
+10,Request Latency,ms,sum,460332.98
+10,Request Latency,ms,p1,109.95
+10,Request Latency,ms,p5,124.11
+10,Request Latency,ms,p10,228.84
+10,Request Latency,ms,p25,555.85
+10,Request Latency,ms,p50,2329.68
+10,Request Latency,ms,p75,6386.85
+10,Request Latency,ms,p90,16081.60
+10,Request Latency,ms,p95,24270.50
+10,Request Latency,ms,p99,35730.65
+10,Request Latency,ms,std,9300.04
+10,Request Throughput,requests/sec,avg,0.99
+10,Time to First Output Token,ms,avg,176.80
+10,Time to First Output Token,ms,min,97.79
+10,Time to First Output Token,ms,max,982.66
+10,Time to First Output Token,ms,sum,13790.04
+10,Time to First Output Token,ms,p1,99.07
+10,Time to First Output Token,ms,p5,101.72
+10,Time to First Output Token,ms,p10,106.15
+10,Time to First Output Token,ms,p25,111.68
+10,Time to First Output Token,ms,p50,133.08
+10,Time to First Output Token,ms,p75,189.05
+10,Time to First Output Token,ms,p90,273.52
+10,Time to First Output Token,ms,p95,427.99
+10,Time to First Output Token,ms,p99,587.24
+10,Time to First Output Token,ms,std,125.33
+10,Time to First Token,ms,avg,176.80
+10,Time to First Token,ms,min,97.79
+10,Time to First Token,ms,max,982.66
+10,Time to First Token,ms,sum,13790.04
+10,Time to First Token,ms,p1,99.07
+10,Time to First Token,ms,p5,101.72
+10,Time to First Token,ms,p10,106.15
+10,Time to First Token,ms,p25,111.68
+10,Time to First Token,ms,p50,133.08
+10,Time to First Token,ms,p75,189.05
+10,Time to First Token,ms,p90,273.52
+10,Time to First Token,ms,p95,427.99
+10,Time to First Token,ms,p99,587.24
+10,Time to First Token,ms,std,125.33
+10,Time to Second Token,ms,avg,18.27
+10,Time to Second Token,ms,min,0.00
+10,Time to Second Token,ms,max,34.50
+10,Time to Second Token,ms,sum,1333.56
+10,Time to Second Token,ms,p1,0.00
+10,Time to Second Token,ms,p5,11.72
+10,Time to Second Token,ms,p10,13.20
+10,Time to Second Token,ms,p25,15.55
+10,Time to Second Token,ms,p50,18.17
+10,Time to Second Token,ms,p75,20.71
+10,Time to Second Token,ms,p90,24.87
+10,Time to Second Token,ms,p95,27.33
+10,Time to Second Token,ms,p99,30.69
+10,Time to Second Token,ms,std,5.29
+10,Total Input Sequence Length,tokens,avg,174790.00
+10,Total Output Sequence Length,tokens,avg,21483.00
+10,Total Output Tokens,tokens,avg,21483.00
+10,Total Reasoning Tokens,tokens,avg,0.00
+10,Total Token Throughput,tokens/sec,avg,2485.02
+10,Total Usage Completion Tokens,tokens,avg,21483.00
+10,Total Usage Prompt Tokens,tokens,avg,174790.00
+10,Total Usage Total Tokens,tokens,avg,196273.00
+10,Usage Completion Tokens,tokens,avg,275.42
+10,Usage Completion Tokens,tokens,min,1.00
+10,Usage Completion Tokens,tokens,max,3162.00
+10,Usage Completion Tokens,tokens,sum,21483.00
+10,Usage Completion Tokens,tokens,p1,1.00
+10,Usage Completion Tokens,tokens,p5,1.00
+10,Usage Completion Tokens,tokens,p10,5.00
+10,Usage Completion Tokens,tokens,p25,21.25
+10,Usage Completion Tokens,tokens,p50,90.50
+10,Usage Completion Tokens,tokens,p75,279.00
+10,Usage Completion Tokens,tokens,p90,746.20
+10,Usage Completion Tokens,tokens,p95,1287.20
+10,Usage Completion Tokens,tokens,p99,1825.28
+10,Usage Completion Tokens,tokens,std,479.38
+10,Usage Prompt Tokens,tokens,avg,2240.90
+10,Usage Prompt Tokens,tokens,min,102.00
+10,Usage Prompt Tokens,tokens,max,12874.00
+10,Usage Prompt Tokens,tokens,sum,174790.00
+10,Usage Prompt Tokens,tokens,p1,106.62
+10,Usage Prompt Tokens,tokens,p5,118.00
+10,Usage Prompt Tokens,tokens,p10,177.20
+10,Usage Prompt Tokens,tokens,p25,374.00
+10,Usage Prompt Tokens,tokens,p50,1118.00
+10,Usage Prompt Tokens,tokens,p75,2311.25
+10,Usage Prompt Tokens,tokens,p90,6373.10
+10,Usage Prompt Tokens,tokens,p95,10459.50
+10,Usage Prompt Tokens,tokens,p99,12177.15
+10,Usage Prompt Tokens,tokens,std,3093.03
+10,Usage Reasoning Tokens,tokens,avg,0.00
+10,Usage Reasoning Tokens,tokens,min,0.00
+10,Usage Reasoning Tokens,tokens,max,0.00
+10,Usage Reasoning Tokens,tokens,sum,0.00
+10,Usage Reasoning Tokens,tokens,p1,0.00
+10,Usage Reasoning Tokens,tokens,p5,0.00
+10,Usage Reasoning Tokens,tokens,p10,0.00
+10,Usage Reasoning Tokens,tokens,p25,0.00
+10,Usage Reasoning Tokens,tokens,p50,0.00
+10,Usage Reasoning Tokens,tokens,p75,0.00
+10,Usage Reasoning Tokens,tokens,p90,0.00
+10,Usage Reasoning Tokens,tokens,p95,0.00
+10,Usage Reasoning Tokens,tokens,p99,0.00
+10,Usage Reasoning Tokens,tokens,std,0.00
+10,Usage Total Tokens,tokens,avg,2516.32
+10,Usage Total Tokens,tokens,min,117.00
+10,Usage Total Tokens,tokens,max,12908.00
+10,Usage Total Tokens,tokens,sum,196273.00
+10,Usage Total Tokens,tokens,p1,118.54
+10,Usage Total Tokens,tokens,p5,167.70
+10,Usage Total Tokens,tokens,p10,228.40
+10,Usage Total Tokens,tokens,p25,429.25
+10,Usage Total Tokens,tokens,p50,1273.00
+10,Usage Total Tokens,tokens,p75,2992.25
+10,Usage Total Tokens,tokens,p90,7311.80
+10,Usage Total Tokens,tokens,p95,11143.15
+10,Usage Total Tokens,tokens,p99,12850.25
+10,Usage Total Tokens,tokens,std,3275.64

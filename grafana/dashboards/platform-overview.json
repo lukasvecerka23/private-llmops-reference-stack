@@ -1,0 +1,547 @@
+{
+  "annotations": { "list": [] },
+  "editable": true,
+  "graphTooltip": 1,
+  "links": [
+    { "title": "LiteLLM Proxy", "type": "link", "url": "/d/llmops-litellm", "icon": "external link", "targetBlank": false },
+    { "title": "GPUStack Inference", "type": "link", "url": "/d/llmops-gpustack-inference", "icon": "external link", "targetBlank": false },
+    { "title": "GPUStack Workers", "type": "link", "url": "/d/llmops-gpustack-workers", "icon": "external link", "targetBlank": false }
+  ],
+  "panels": [
+    {
+      "type": "row",
+      "id": 100,
+      "title": "LiteLLM — Gateway Health",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 0 },
+      "collapsed": false
+    },
+    {
+      "type": "stat",
+      "id": 1,
+      "title": "Request Rate",
+      "gridPos": { "h": 4, "w": 4, "x": 0, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "reqps", "decimals": 2, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["max"] } },
+      "targets": [
+        { "expr": "sum(rate(litellm_proxy_total_requests_metric_total[$__rate_interval]))", "legendFormat": "req/s", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 2,
+      "title": "Error Rate",
+      "description": "5xx + non-2xx responses over total requests",
+      "gridPos": { "h": 4, "w": 4, "x": 4, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit",
+          "decimals": 2,
+          "color": { "mode": "thresholds" },
+          "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 0.01 }, { "color": "red", "value": 0.05 }] }
+        },
+        "overrides": []
+      },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "sum(rate(litellm_proxy_failed_requests_metric_total[$__rate_interval])) / clamp_min(sum(rate(litellm_proxy_total_requests_metric_total[$__rate_interval])), 1e-9)", "legendFormat": "error rate", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 3,
+      "title": "P99 Total Latency",
+      "description": "Full request latency observed at the LiteLLM proxy",
+      "gridPos": { "h": 4, "w": 4, "x": 8, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "decimals": 2,
+          "color": { "mode": "thresholds" },
+          "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 5 }, { "color": "red", "value": 15 }] }
+        },
+        "overrides": []
+      },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(litellm_request_total_latency_metric_bucket[$__rate_interval])))", "legendFormat": "P99", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 4,
+      "title": "In-flight Requests",
+      "description": "Most recent scraped value of litellm_in_flight_requests. Note: this gauge can leak (LiteLLM doesn't decrement on every error path), so over long uptime the value drifts upward. lastNotNull avoids amplifying the leak across the time range.",
+      "gridPos": { "h": 4, "w": 4, "x": 12, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 50 }, { "color": "red", "value": 200 }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(litellm_in_flight_requests)", "legendFormat": "in-flight", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 5,
+      "title": "Unhealthy Deployments",
+      "description": "Real deployments (model_id set) with state > 0. Excludes model-group aliases and deployments with no recent traffic to suppress stale series after restarts.",
+      "gridPos": { "h": 4, "w": 4, "x": 16, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "red", "value": 1 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "count(\n  litellm_deployment_state{model_id!=\"\"} > 0\n  and on (model_id)\n  (sum by (model_id) (increase(litellm_deployment_total_requests_total[10m])) > 0)\n) or vector(0)", "legendFormat": "unhealthy", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 6,
+      "title": "Fallbacks (5m)",
+      "gridPos": { "h": 4, "w": 4, "x": 20, "y": 1 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "(sum(increase(litellm_deployment_successful_fallbacks_total[5m])) or vector(0)) + (sum(increase(litellm_deployment_failed_fallbacks_total[5m])) or vector(0))", "legendFormat": "fallbacks", "refId": "A" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 101,
+      "title": "GPUStack — Inference Fleet",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 5 },
+      "collapsed": false
+    },
+    {
+      "type": "stat",
+      "id": 10,
+      "title": "Running / Desired Instances",
+      "gridPos": { "h": 4, "w": 4, "x": 0, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "none", "textMode": "value_and_name", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(gpustack:model_running_instances)", "legendFormat": "running", "refId": "A" },
+        { "expr": "sum(gpustack:model_desired_instances)", "legendFormat": "desired", "refId": "B" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 11,
+      "title": "Running Requests",
+      "gridPos": { "h": 4, "w": 4, "x": 4, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(gpustack:num_requests_running)", "legendFormat": "running", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 12,
+      "title": "Waiting Requests",
+      "description": "Requests queued by the inference runtime",
+      "gridPos": { "h": 4, "w": 4, "x": 8, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }, { "color": "red", "value": 20 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(gpustack:num_requests_waiting)", "legendFormat": "waiting", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 13,
+      "title": "Avg GPU Utilization",
+      "gridPos": { "h": 4, "w": 4, "x": 12, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 70 }, { "color": "red", "value": 90 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "avg(gpustack:worker_node_gpu_utilization_rate)", "legendFormat": "gpu util", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 14,
+      "title": "Avg VRAM Utilization",
+      "gridPos": { "h": 4, "w": 4, "x": 16, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 80 }, { "color": "red", "value": 95 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "avg(gpustack:worker_node_gram_utilization_rate)", "legendFormat": "vram util", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 15,
+      "title": "Active Workers",
+      "gridPos": { "h": 4, "w": 4, "x": 20, "y": 6 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "count(count by (worker_name) (gpustack:worker_status))", "legendFormat": "workers", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 16,
+      "title": "Total GPUs",
+      "description": "Count of GPUs across all workers in the fleet",
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 10 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "blue", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "count(gpustack:worker_node_gpu_cores)", "legendFormat": "gpus", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 17,
+      "title": "Total VRAM",
+      "description": "Sum of GPU memory capacity across the fleet — the headroom that VRAM utilization is measured against",
+      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 10 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "bytes", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "blue", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(gpustack:worker_node_gram_total_bytes)", "legendFormat": "total vram", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 18,
+      "title": "Avg GPU Temperature",
+      "description": "Mean GPU temperature across the fleet. High sustained values mean cooling is at its limit; pair with the saturation row's peak to catch hot-spot GPUs.",
+      "gridPos": { "h": 4, "w": 6, "x": 12, "y": 10 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "celsius", "decimals": 0, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 75 }, { "color": "red", "value": 85 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "avg(gpustack:worker_node_gpu_temperature_celsius)", "legendFormat": "gpu temp", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 19,
+      "title": "Active Models",
+      "description": "Distinct model names with running instances",
+      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 10 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "blue", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "count(count by (model_name) (gpustack:model_info))", "legendFormat": "models", "refId": "A" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 102,
+      "title": "Latency Correlation — LiteLLM ↔ GPUStack",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 14 },
+      "collapsed": false
+    },
+    {
+      "type": "timeseries",
+      "id": 20,
+      "title": "P99 Latency: Where is time spent?",
+      "description": "Decompose P99 latency into proxy + network + inference. Read top-down: (LiteLLM total − LLM API) = LiteLLM overhead; (LLM API − GPUStack e2e) = network RTT proxy↔GPU; GPUStack e2e = inference time on the worker; TTFT = until first token (high TTFT with low e2e means long generation, high TTFT alone means cold KV cache or queue). GPUStack lines only render for in-cluster routes.",
+      "gridPos": { "h": 9, "w": 16, "x": 0, "y": 15 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "s", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
+      "targets": [
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(litellm_request_total_latency_metric_bucket[$__rate_interval])))", "legendFormat": "LiteLLM — total (P99)", "refId": "A" },
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(litellm_llm_api_latency_metric_bucket[$__rate_interval])))", "legendFormat": "LiteLLM — LLM API call (P99)", "refId": "B" },
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(gpustack:e2e_request_latency_seconds_bucket[$__rate_interval])))", "legendFormat": "GPUStack — e2e (P99)", "refId": "C" },
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(gpustack:time_to_first_token_seconds_bucket[$__rate_interval])))", "legendFormat": "GPUStack — TTFT (P99)", "refId": "D" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 21,
+      "title": "LiteLLM Overhead Latency",
+      "description": "Time added by LiteLLM processing (auth, routing, logging), excluding the upstream LLM call.",
+      "gridPos": { "h": 9, "w": 8, "x": 16, "y": 15 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "s", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi" } },
+      "targets": [
+        { "expr": "histogram_quantile(0.99, sum by (le) (rate(litellm_overhead_latency_metric_bucket[$__rate_interval])))", "legendFormat": "P99", "refId": "A" },
+        { "expr": "histogram_quantile(0.95, sum by (le) (rate(litellm_overhead_latency_metric_bucket[$__rate_interval])))", "legendFormat": "P95", "refId": "B" },
+        { "expr": "histogram_quantile(0.5, sum by (le) (rate(litellm_overhead_latency_metric_bucket[$__rate_interval])))", "legendFormat": "P50", "refId": "C" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 103,
+      "title": "Traffic",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 24 },
+      "collapsed": false
+    },
+    {
+      "type": "timeseries",
+      "id": 30,
+      "title": "Request Rate by Model (LiteLLM)",
+      "gridPos": { "h": 9, "w": 8, "x": 0, "y": 25 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "reqps", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line", "stacking": { "mode": "none" } }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
+      "targets": [
+        { "expr": "sum by (requested_model) (rate(litellm_proxy_total_requests_metric_total[$__rate_interval]))", "legendFormat": "{{requested_model}}", "refId": "A" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 31,
+      "title": "Token Throughput (GPUStack)",
+      "gridPos": { "h": 9, "w": 8, "x": 8, "y": 25 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi" } },
+      "targets": [
+        { "expr": "sum(rate(gpustack:prompt_tokens_total[$__rate_interval]))", "legendFormat": "prompt tokens/s", "refId": "A" },
+        { "expr": "sum(rate(gpustack:generation_tokens_total[$__rate_interval]))", "legendFormat": "generation tokens/s", "refId": "B" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 32,
+      "title": "Finish Reason (GPUStack)",
+      "description": "Why requests are ending. `stop` = normal eos token; `length` = hit max_tokens cap (often signals undersized output budget); `error` = runtime failure. A spike in `length` or `error` complements the proxy-side error rate.",
+      "gridPos": { "h": 9, "w": 8, "x": 16, "y": 25 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "reqps", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line", "stacking": { "mode": "normal", "group": "A" } }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
+      "targets": [
+        { "expr": "sum by (finished_reason) (rate(gpustack:request_success_total[$__rate_interval])) or vector(0)", "legendFormat": "{{finished_reason}}", "refId": "A" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 104,
+      "title": "Tokens & Cache",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 34 },
+      "collapsed": false
+    },
+    {
+      "type": "stat",
+      "id": 40,
+      "title": "LiteLLM Cache Hit Rate",
+      "description": "Hits / (hits + misses) for the LiteLLM proxy cache. Returns 0 when no cache traffic has occurred.",
+      "gridPos": { "h": 8, "w": 4, "x": 0, "y": 35 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "decimals": 1, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "yellow", "value": null }, { "color": "yellow", "value": 0.1 }, { "color": "green", "value": 0.4 }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "(sum(rate(litellm_cache_hits_metric_total[$__rate_interval])) or vector(0))\n/ clamp_min(\n  (sum(rate(litellm_cache_hits_metric_total[$__rate_interval])) or vector(0))\n  + (sum(rate(litellm_cache_misses_metric_total[$__rate_interval])) or vector(0)),\n  1e-9\n)", "legendFormat": "hit rate", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 41,
+      "title": "Cached Tokens Served",
+      "description": "Cumulative tokens returned from the LiteLLM cache without hitting an upstream model.",
+      "gridPos": { "h": 8, "w": 4, "x": 4, "y": 35 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "blue", "value": null }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(litellm_cached_tokens_metric_total) or vector(0)", "legendFormat": "tokens", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 43,
+      "title": "GPU Prefix Cache Hit Rate",
+      "description": "KV-prefix cache reuse on the inference workers. Hits / queries — high values mean prompts share prefixes, lowering TTFT and freeing GPU compute. Distinct from the LiteLLM response cache (which serves whole responses).",
+      "gridPos": { "h": 8, "w": 4, "x": 8, "y": 35 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "decimals": 1, "min": 0, "max": 1, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "yellow", "value": null }, { "color": "yellow", "value": 0.1 }, { "color": "green", "value": 0.3 }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "sum(rate(gpustack:prefix_cache_hits_total[$__rate_interval])) / clamp_min(sum(rate(gpustack:prefix_cache_queries_total[$__rate_interval])), 1e-9)", "legendFormat": "prefix hit rate", "refId": "A" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 42,
+      "title": "Token Throughput (LiteLLM)",
+      "description": "Tokens/sec routed through the LiteLLM proxy, by direction. Per-model breakdown lives on the LiteLLM dashboard.",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 35 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
+      "targets": [
+        { "expr": "sum(rate(litellm_input_tokens_metric_total[$__rate_interval])) or vector(0)", "legendFormat": "input tokens/s", "refId": "A" },
+        { "expr": "sum(rate(litellm_output_tokens_metric_total[$__rate_interval])) or vector(0)", "legendFormat": "output tokens/s", "refId": "B" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 105,
+      "title": "Guardrails",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 43 },
+      "collapsed": false
+    },
+    {
+      "type": "stat",
+      "id": 50,
+      "title": "Guardrail Block Rate (5m)",
+      "description": "Fraction of guardrail invocations that ended with status='error' (blocked or failed) over the last 5m. 0 when no guardrails have run.",
+      "gridPos": { "h": 6, "w": 4, "x": 0, "y": 44 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "decimals": 1, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 0.05 }, { "color": "red", "value": 0.5 }] } }, "overrides": [] },
+      "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "(sum(rate(litellm_guardrail_requests_total{status=\"error\"}[5m])) or vector(0))\n/ clamp_min(\n  sum(rate(litellm_guardrail_requests_total[5m])) or vector(0),\n  1e-9\n)", "legendFormat": "block rate", "refId": "A" }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "id": 51,
+      "title": "Guardrail Invocations by Status",
+      "gridPos": { "h": 6, "w": 20, "x": 4, "y": 44 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "reqps", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
+      "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["mean", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
+      "targets": [
+        { "expr": "sum by (guardrail_name, status) (rate(litellm_guardrail_requests_total[$__rate_interval])) or vector(0)", "legendFormat": "{{guardrail_name}} · {{status}}", "refId": "A" }
+      ]
+    },
+
+    {
+      "type": "row",
+      "id": 106,
+      "title": "Saturation Signals — bottleneck triage",
+      "description": "Saturation signals across the proxy and GPU fleet. When latency spikes, the signal that turns red identifies the bottleneck. LiteLLM signals localise to the proxy; GPUStack signals localise to inference workers.",
+      "gridPos": { "h": 1, "w": 24, "x": 0, "y": 50 },
+      "collapsed": false
+    },
+    {
+      "type": "stat",
+      "id": 60,
+      "title": "Proxy In-flight",
+      "description": "Most recent scraped value of litellm_in_flight_requests. Sustained high values mean the proxy is the limit — scale out replicas. Note: this gauge can drift upward over long uptime due to a known LiteLLM leak; lastNotNull avoids amplifying that across the visible range.",
+      "gridPos": { "h": 4, "w": 3, "x": 0, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 20 }, { "color": "red", "value": 50 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
+      "targets": [
+        { "expr": "sum(litellm_in_flight_requests)", "legendFormat": "in-flight", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 61,
+      "title": "Proxy Queue P95",
+      "description": "Mean of the proxy queue P95 over the visible range. Non-zero values mean the proxy is at concurrency cap.",
+      "gridPos": { "h": 4, "w": 3, "x": 3, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "s", "decimals": 3, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 0.1 }, { "color": "red", "value": 1 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "histogram_quantile(0.95, sum by (le) (rate(litellm_request_queue_time_seconds_bucket[$__rate_interval]))) or vector(0)", "legendFormat": "queue P95", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 62,
+      "title": "GPU Queue Depth",
+      "description": "Mean of waiting requests on inference workers. Non-zero values with normal GPU utilization mean you need more model replicas, not bigger GPUs.",
+      "gridPos": { "h": 4, "w": 3, "x": 6, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "decimals": 1, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }, { "color": "red", "value": 5 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "sum(gpustack:num_requests_waiting) or vector(0)", "legendFormat": "waiting", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 63,
+      "title": "GPU Util (mean)",
+      "description": "Mean GPU utilization across the fleet over the visible range. Sustained high values with throughput plateauing mean GPU compute is the bottleneck — add GPUs or use smaller/faster models.",
+      "gridPos": { "h": 4, "w": 3, "x": 9, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 80 }, { "color": "red", "value": 95 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["mean"] } },
+      "targets": [
+        { "expr": "avg(gpustack:worker_node_gpu_utilization_rate) or vector(0)", "legendFormat": "gpu util", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 66,
+      "title": "GPU Util (peak)",
+      "description": "Peak GPU utilization across any single GPU in the fleet. A high mean is fine if work is balanced — but a high peak with a low mean reveals a hot-spot GPU dragging tail latency.",
+      "gridPos": { "h": 4, "w": 3, "x": 12, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0, "max": 100, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 90 }, { "color": "red", "value": 98 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["max"] } },
+      "targets": [
+        { "expr": "max(gpustack:worker_node_gpu_utilization_rate) or vector(0)", "legendFormat": "gpu peak", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 64,
+      "title": "KV Cache Peak",
+      "description": "Peak KV cache utilization across model instances over the visible range. Above ~90% the runtime starts evicting and TTFT spikes — reduce concurrency or move to a larger GPU. Uses max because even brief peaks matter.",
+      "gridPos": { "h": 4, "w": 3, "x": 15, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "percentunit", "min": 0, "max": 1, "decimals": 0, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 0.7 }, { "color": "red", "value": 0.9 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["max"] } },
+      "targets": [
+        { "expr": "max(gpustack:kv_cache_usage_ratio) or vector(0)", "legendFormat": "kv cache", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 67,
+      "title": "GPU Temp Peak",
+      "description": "Peak GPU temperature across any GPU over the visible range. NVIDIA GPUs typically thermal-throttle around 83-87°C — sustained values in red mean compute is silently degrading even if utilization looks normal.",
+      "gridPos": { "h": 4, "w": 3, "x": 18, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "celsius", "decimals": 0, "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 80 }, { "color": "red", "value": 88 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["max"] } },
+      "targets": [
+        { "expr": "max(gpustack:worker_node_gpu_temperature_celsius) or vector(0)", "legendFormat": "gpu temp", "refId": "A" }
+      ]
+    },
+    {
+      "type": "stat",
+      "id": 65,
+      "title": "GPU Swapped (peak)",
+      "description": "Peak count of requests offloaded to CPU memory due to GPU pressure. Any non-zero value is a memory bottleneck — those requests are an order of magnitude slower. Uses max because even brief swap events are significant.",
+      "gridPos": { "h": 4, "w": 3, "x": 21, "y": 51 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }, { "color": "red", "value": 5 }] } }, "overrides": [] },
+      "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["max"] } },
+      "targets": [
+        { "expr": "sum(gpustack:num_requests_swapped) or vector(0)", "legendFormat": "swapped", "refId": "A" }
+      ]
+    }
+  ],
+  "refresh": "10s",
+  "schemaVersion": 39,
+  "tags": ["llmops", "overview"],
+  "templating": { "list": [] },
+  "time": { "from": "now-30m", "to": "now" },
+  "timepicker": {},
+  "timezone": "",
+  "title": "LLMOps — Platform Overview",
+  "uid": "llmops-platform-overview",
+  "version": 2
+}

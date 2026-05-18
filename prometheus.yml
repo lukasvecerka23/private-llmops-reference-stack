@@ -8,11 +8,20 @@ scrape_configs:
       - targets: ["localhost:9090"]
 
   - job_name: "litellm"
-    metrics_path: /metrics
+    metrics_path: /metrics/
     static_configs:
       - targets: ["litellm:4000"]
 
-  - job_name: "gpustack"
+  # GPUStack v2.x exposes the operator metric exporter on port 10161.
+  # Port 80 is the OpenAI-compatible inference API and does not expose /metrics.
+  - job_name: "gpustack-server"
+    scrape_interval: 5s
+    static_configs:
+      - targets: ["gpustack:10161"]
+
+  # Worker/inference exporters are discovered via GPUStack's HTTP SD endpoint —
+  # each running model instance becomes a scrape target.
+  - job_name: "gpustack-workers"
     scrape_interval: 5s
     http_sd_configs:
-      - url: http://gpustack:80/metrics/targets
+      - url: http://gpustack:10161/metrics/targets

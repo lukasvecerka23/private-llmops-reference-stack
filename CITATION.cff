@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or refer to the underlying thesis, please cite the thesis below."
+title: "LLMOps Platform — thesis source archive"
+type: software
+authors:
+  - family-names: Večerka
+    given-names: Lukáš
+    name-suffix: Bc.
+license: MIT
+year: 2026
+preferred-citation:
+  type: thesis
+  title: "Automation of the Private LLM Environment and Implementation of the LLMOps Concept"
+  thesis-type: "Master's thesis"
+  authors:
+    - family-names: Večerka
+      given-names: Lukáš
+      name-suffix: Bc.
+  institution:
+    name: "Masaryk University, Faculty of Informatics"
+    city: Brno
+    country: CZ
+  year: 2026

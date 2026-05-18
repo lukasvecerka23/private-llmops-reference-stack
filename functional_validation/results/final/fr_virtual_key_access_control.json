@@ -1,0 +1,60 @@
+{
+  "requirement_id": "FR-4",
+  "requirement_description": "The gateway enforces per-key model access restrictions at runtime.",
+  "script_name": "fr_virtual_key_access_control.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Key A succeeds against its allowed model",
+      "expected": "HTTP 200",
+      "actual": "status=200",
+      "passed": true
+    },
+    {
+      "description": "Key A is rejected when calling a model outside its allow-list",
+      "expected": "HTTP 401/403 (or 400) authorization error",
+      "actual": "status=401 error=Error code: 401 - {'error': {'message': \"key not allowed to access model. This key can only access models=['cloud-openai",
+      "passed": true
+    },
+    {
+      "description": "Key B succeeds against the first model",
+      "expected": "HTTP 200",
+      "actual": "status=200",
+      "passed": true
+    },
+    {
+      "description": "Key B succeeds against the second model",
+      "expected": "HTTP 200",
+      "actual": "status=200",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "key_a_allowed_model": {
+      "status": 200,
+      "ok": true,
+      "id": "chatcmpl-DYZMkgzKQWAvnjLSfrO4HsBvLF4F7",
+      "content_sample": "OK."
+    },
+    "key_a_denied_model": {
+      "status": 401,
+      "ok": false,
+      "error": "Error code: 401 - {'error': {'message': \"key not allowed to access model. This key can only access models=['cloud-openai']. Tried to access cloud-anthropic\", 'type': 'key_model_access_denied', 'param': 'model', 'code': '401'}}"
+    },
+    "key_b_allowed_model": {
+      "status": 200,
+      "ok": true,
+      "id": "chatcmpl-DYZMkgzKQWAvnjLSfrO4HsBvLF4F7",
+      "content_sample": "OK."
+    },
+    "key_b_other_model": {
+      "status": 200,
+      "ok": true,
+      "id": "chatcmpl-9aeb8465-78e1-472b-86e0-5a32a5067d11",
+      "content_sample": "OK."
+    }
+  },
+  "timestamp": "2026-04-25T15:46:15.874266+00:00",
+  "duration_seconds": 0.132873,
+  "error": null
+}

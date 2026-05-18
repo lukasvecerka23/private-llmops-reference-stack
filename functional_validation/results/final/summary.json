@@ -1,0 +1,142 @@
+{
+  "started_at": "2026-04-25T15:45:33.751264+00:00",
+  "completed_at": "2026-04-25T15:46:22.604351+00:00",
+  "wall_clock_seconds": 48.85,
+  "total_scripts": 10,
+  "passed": 10,
+  "failed": 0,
+  "total_assertions": 42,
+  "passed_assertions": 42,
+  "failed_assertions": 0,
+  "environment": {
+    "python": "3.12.12",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "sdk": {
+      "openai": "2.32.0",
+      "langfuse": "4.5.1",
+      "httpx": "0.28.1"
+    },
+    "endpoints": {
+      "litellm": "http://localhost:4000",
+      "langfuse": "http://localhost:3000"
+    },
+    "test_models": {
+      "local": "cloud-anthropic",
+      "cloud": "cloud-openai",
+      "secondary": "cloud-anthropic"
+    },
+    "litellm_proxy": "1.82.0"
+  },
+  "results": [
+    {
+      "script_name": "fr_budget_enforcement.py",
+      "requirement_id": "FR-3",
+      "requirement_description": "The gateway enforces configured budget limits at runtime.",
+      "passed": true,
+      "duration_seconds": 16.911154,
+      "assertion_count": 3,
+      "passed_assertion_count": 3,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_rate_limiting.py",
+      "requirement_id": "FR-2",
+      "requirement_description": "The gateway enforces configured rate limits at runtime.",
+      "passed": true,
+      "duration_seconds": 0.15492,
+      "assertion_count": 4,
+      "passed_assertion_count": 4,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_unified_model_api.py",
+      "requirement_id": "FR-1",
+      "requirement_description": "Applications access local and cloud-hosted models through a unified interface, including switching between models within a single client session.",
+      "passed": true,
+      "duration_seconds": 1.459301,
+      "assertion_count": 4,
+      "passed_assertion_count": 4,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_gateway_audit_logging.py",
+      "requirement_id": "FR-5",
+      "requirement_description": "Every request is logged to the gateway audit store with correct attribution, with completeness (every request sent \u2194 every record present).",
+      "passed": true,
+      "duration_seconds": 22.230212,
+      "assertion_count": 4,
+      "passed_assertion_count": 4,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_guardrails.py",
+      "requirement_id": "FR-6",
+      "requirement_description": "Configured guardrails block or modify content matching their rules.",
+      "passed": true,
+      "duration_seconds": 0.135857,
+      "assertion_count": 3,
+      "passed_assertion_count": 3,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_virtual_key_access_control.py",
+      "requirement_id": "FR-4",
+      "requirement_description": "The gateway enforces per-key model access restrictions at runtime.",
+      "passed": true,
+      "duration_seconds": 0.132873,
+      "assertion_count": 4,
+      "passed_assertion_count": 4,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_application_tracing.py",
+      "requirement_id": "FR-7",
+      "requirement_description": "Applications can create hierarchical traces with metadata via the Langfuse SDK.",
+      "passed": true,
+      "duration_seconds": 4.388466,
+      "assertion_count": 10,
+      "passed_assertion_count": 10,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_datasets.py",
+      "requirement_id": "FR-9",
+      "requirement_description": "Applications can create and manage datasets via the Langfuse SDK.",
+      "passed": true,
+      "duration_seconds": 0.091348,
+      "assertion_count": 3,
+      "passed_assertion_count": 3,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_evaluations.py",
+      "requirement_id": "FR-10",
+      "requirement_description": "Applications can create evaluation runs over datasets, attach scores, and query aggregated results.",
+      "passed": true,
+      "duration_seconds": 1.081215,
+      "assertion_count": 3,
+      "passed_assertion_count": 3,
+      "exit_code": 0,
+      "stderr_tail": ""
+    },
+    {
+      "script_name": "fr_prompt_management.py",
+      "requirement_id": "FR-8",
+      "requirement_description": "Applications can store, retrieve, update, and version prompts via the Langfuse SDK.",
+      "passed": true,
+      "duration_seconds": 0.07901,
+      "assertion_count": 4,
+      "passed_assertion_count": 4,
+      "exit_code": 0,
+      "stderr_tail": ""
+    }
+  ]
+}

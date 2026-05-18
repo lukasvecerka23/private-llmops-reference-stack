@@ -1,0 +1,195 @@
+{
+  "requirement_id": "FR-7",
+  "requirement_description": "Applications can create hierarchical traces with metadata via the Langfuse SDK.",
+  "script_name": "fr_application_tracing.py",
+  "passed": true,
+  "assertions": [
+    {
+      "description": "Each turn is fetchable as a Langfuse trace",
+      "expected": "3 traces retrievable",
+      "actual": "3/3 retrievable",
+      "passed": true
+    },
+    {
+      "description": "All turn-traces share the same session_id and user_id",
+      "expected": "all 3 carry session_id=fr-validation-fr7-f7524d4e, user_id=validator-f7524d4e",
+      "actual": "3/3 match",
+      "passed": true
+    },
+    {
+      "description": "Each turn-trace contains both a retrieval and a generation observation",
+      "expected": "3 traces with retrieval + generation children",
+      "actual": "3/3 match",
+      "passed": true
+    },
+    {
+      "description": "Each generation records the correct model + non-empty input/output",
+      "expected": "3 generations matching model and 3 with input+output",
+      "actual": "model=3/3, io=3/3",
+      "passed": true
+    },
+    {
+      "description": "Workflow trace contains one item-* span per document",
+      "expected": "3 item-* spans in the workflow trace",
+      "actual": "3 found",
+      "passed": true
+    },
+    {
+      "description": "Workflow trace contains one generation per document with session attribution",
+      "expected": "3 generations + session_id=fr-validation-fr7-f7524d4e",
+      "actual": "generations=3, session_match=True",
+      "passed": true
+    },
+    {
+      "description": "Langfuse session groups all turn-traces AND the workflow trace",
+      "expected": "session contains \u2265 4 traces",
+      "actual": "session_trace_count=4",
+      "passed": true
+    },
+    {
+      "description": "Backward link: each Langfuse generation carries the LiteLLM request_id",
+      "expected": "6 generations with metadata.litellm_request_id",
+      "actual": "6 found",
+      "passed": true
+    },
+    {
+      "description": "Cost correlation: each Langfuse generation has a non-zero cost",
+      "expected": "6 generations with cost_details.total > 0",
+      "actual": "6 have cost",
+      "passed": true
+    },
+    {
+      "description": "Forward link: LiteLLM spend logs reference the Langfuse trace URL",
+      "expected": "\u2265 6 spend logs with requester_metadata.langfuse_trace_url",
+      "actual": "6/6 entries carry the URL",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "session_id": "fr-validation-fr7-f7524d4e",
+    "user_id": "validator-f7524d4e",
+    "marker": "f7524d4e",
+    "turns": [
+      {
+        "i": 1,
+        "trace_id": "26ed2fed222f99b92f9af958b305d7ee",
+        "answer": "4",
+        "cost": 6.6e-06
+      },
+      {
+        "i": 2,
+        "trace_id": "6e66cb626c746fa8cbe959eefc5ee9f1",
+        "answer": "Paris",
+        "cost": 9.6e-06
+      },
+      {
+        "i": 3,
+        "trace_id": "ccb41a5bdb912941514d379733ebb006",
+        "answer": "1, 2, 3",
+        "cost": 1.785e-05
+      }
+    ],
+    "workflow_trace_id": "1a58d3309532410e4d332b56281ede4d",
+    "workflow_trace_url": "http://localhost:3000/project/my-project/traces/1a58d3309532410e4d332b56281ede4d",
+    "workflow_summaries": [
+      {
+        "id": "doc-paris",
+        "summary": "Paris is the capital and largest city of France, located along the Seine River.",
+        "cost": 1.545e-05,
+        "litellm_request_id": "chatcmpl-DYZMnrbaJ470O3YUdjzSuxGvXwB3m"
+      },
+      {
+        "id": "doc-tokyo",
+        "summary": "Tokyo is Japan's capital and a highly populous metropolitan area.",
+        "cost": 1.3049999999999999e-05,
+        "litellm_request_id": "chatcmpl-DYZMoOgRUX5eBeL0hpZa3FOWMocpq"
+      },
+      {
+        "id": "doc-cairo",
+        "summary": "Cairo, Egypt's capital, is located by the Nile River and is famous for the Giza ",
+        "cost": 2.025e-05,
+        "litellm_request_id": "chatcmpl-DYZMpJ0ycePh69epzO3UV6tGtVVak"
+      }
+    ],
+    "workflow_total_cost": 4.875e-05,
+    "per_trace_summary": [
+      {
+        "i": 1,
+        "trace_id": "26ed2fed222f99b92f9af958b305d7ee",
+        "fetched": true,
+        "obs_names": [
+          "generation",
+          "chat-turn-1",
+          "retrieval"
+        ]
+      },
+      {
+        "i": 2,
+        "trace_id": "6e66cb626c746fa8cbe959eefc5ee9f1",
+        "fetched": true,
+        "obs_names": [
+          "chat-turn-2",
+          "retrieval",
+          "generation"
+        ]
+      },
+      {
+        "i": 3,
+        "trace_id": "ccb41a5bdb912941514d379733ebb006",
+        "fetched": true,
+        "obs_names": [
+          "generation",
+          "retrieval",
+          "chat-turn-3"
+        ]
+      }
+    ],
+    "workflow_obs_names": [
+      "item-doc-paris",
+      "summarize",
+      "summarize",
+      "summarize",
+      "batch-summarization",
+      "item-doc-cairo",
+      "item-doc-tokyo"
+    ],
+    "gens_with_cost": 6,
+    "gens_with_request_id": 6,
+    "session_trace_count": 4,
+    "session_trace_ids": [
+      "1a58d3309532410e4d332b56281ede4d",
+      "26ed2fed222f99b92f9af958b305d7ee",
+      "6e66cb626c746fa8cbe959eefc5ee9f1",
+      "ccb41a5bdb912941514d379733ebb006"
+    ],
+    "litellm_logs_for_marker": 6,
+    "litellm_logs_with_langfuse_url": 6,
+    "sample_requester_metadata": {
+      "headers": {
+        "host": "localhost:4000",
+        "accept": "application/json",
+        "connection": "keep-alive",
+        "user-agent": "OpenAI/Python 2.32.0",
+        "content-type": "application/json",
+        "content-length": "587",
+        "x-stainless-os": "MacOS",
+        "accept-encoding": "gzip, deflate",
+        "x-stainless-arch": "arm64",
+        "x-stainless-lang": "python",
+        "x-stainless-async": "false",
+        "x-stainless-runtime": "CPython",
+        "x-stainless-retry-count": "0",
+        "x-stainless-raw-response": "true",
+        "x-stainless-read-timeout": "60.0",
+        "x-stainless-package-version": "2.32.0",
+        "x-stainless-runtime-version": "3.12.12"
+      },
+      "fr_marker": "f7524d4e",
+      "langfuse_trace_id": "26ed2fed222f99b92f9af958b305d7ee",
+      "langfuse_trace_url": "http://localhost:3000/project/my-project/traces/26ed2fed222f99b92f9af958b305d7ee"
+    }
+  },
+  "timestamp": "2026-04-25T15:46:16.279442+00:00",
+  "duration_seconds": 4.388466,
+  "error": null
+}
