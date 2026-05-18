@@ -164,7 +164,7 @@ MIT — see [`LICENSE`](LICENSE).
 
 ```bibtex
 @mastersthesis{Vecerka_Automation_of_the_2026,
-  author  = {Bc.~Lukáš Večerka},
+  author  = {Lukáš Večerka},
   title   = {{Automation of the Private LLM Environment and Implementation of the LLMOps Concept}},
   school  = {Masaryk University, Faculty of Informatics},
   address = {Brno, Czech Republic},
