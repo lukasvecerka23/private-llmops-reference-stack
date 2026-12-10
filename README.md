@@ -1,9 +1,9 @@
 # Private LLMOps Reference Stack
 
-**A runnable reference for running LLMs privately: one OpenAI-compatible
-gateway in front of your own GPUs and cloud APIs, with access control, budgets,
-guardrails, tracing and metrics on every call. Built from open-source parts,
-verified and benchmarked on 4× H100.**
+**A reference architecture for running LLMs on your own infrastructure, and a
+working, benchmarked implementation of it.** Model serving, an API gateway and
+observability under one operator-owned stack, built from open-source parts
+(LiteLLM, Langfuse, GPUStack) and validated on 4× H100.
 
 Research companion to the master's thesis
 [*Automation of the Private LLM Environment and Implementation of the LLMOps Concept*](https://theses.cz/id/nam5k0/)
@@ -15,6 +15,30 @@ Research companion to the master's thesis
 ![Docker Compose](https://img.shields.io/badge/runs%20on-docker%20compose-2496ED)
 
 ![Architecture of the reference stack](docs/img/architecture.png)
+
+## Why this exists
+
+Organisations that want to run LLMs privately can find the pieces, but not the whole:
+
+- **Research stops at concepts.** LLMOps literature defines the lifecycle, but
+  the work surveyed in the thesis offers no concrete reference architecture for
+  private deployment, and none validated on real hardware with realistic workloads.
+- **Open-source tools cover single layers.** Langfuse, Opik or Agenta handle
+  tracing, prompts and evaluation. The most integrated open combinations
+  (Langfuse + LiteLLM, MLflow GenAI) add a gateway, but still assume someone
+  else runs the models.
+- **Nobody covers the GPUs.** None of the self-hostable LLMOps platforms surveyed
+  includes model serving or GPU management, which is exactly the part private
+  deployment needs.
+
+This repository closes those gaps with a tool-agnostic architecture of three
+blocks (model serving, API gateway, observability) under one operator-owned
+stack, and a concrete implementation that was:
+
+- **verified** against 10 functional requirements (42/42 assertions pass),
+- **benchmarked** with a production workload trace on 4× H100 serving a 229B-parameter model,
+- **costed** against commercial APIs,
+- **piloted** in an internal AI research lab.
 
 ## What's inside
 
