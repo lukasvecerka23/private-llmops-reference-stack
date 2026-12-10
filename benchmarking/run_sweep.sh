@@ -71,7 +71,7 @@ COOLDOWN_SECONDS=60
 SLICE_SECONDS=60
 RANDOM_SEED=42
 
-CONCURRENCIES=(1 2 5 10 20 30 40)
+CONCURRENCIES=(1 2 5 10 20 25 30 40)
 
 if [[ "${TEST_MODE}" == "true" ]]; then
     echo "=== TEST MODE: c=1 only, shortened durations (~3 min total) ==="
@@ -91,7 +91,7 @@ fi
 
 if [[ ! -f "${TRACE_FILE}" ]]; then
     echo "ERROR: trace file not found at ${TRACE_FILE}" >&2
-    echo "See README for download/merge instructions." >&2
+    echo "Fetch it first: ./download_dataset.sh" >&2
     exit 1
 fi
 

@@ -8,7 +8,8 @@ tables used in the thesis.
 
 | Path | Contents |
 |---|---|
-| `dataset/` | Bailian (Alibaba Qwen) production usage trace, four sub-traces (chat / API / coding / thinking) plus the merged file. Stored via Git LFS (~850 MB). |
+| `dataset/` | Bailian (Alibaba Qwen) production usage trace — four sub-traces (chat / API / coding / thinking) plus the merged files. Not committed; fetch with `download_dataset.sh` (~310 MB download, ~890 MB on disk). See [`dataset/README.md`](dataset/README.md) for license and citation. |
+| `download_dataset.sh` | Downloads the upstream traces (pinned commit, SHA-256 verified) and rebuilds the merged files byte-for-byte. |
 | `run_sweep.sh` | The AIPerf sweep driver. Eight concurrency levels, ~110 min total against the reference hardware. |
 | `register_model.sh` | Helper that registers a model in LiteLLM and mints a virtual key. |
 | `results/` | Raw artifacts from the reference sweep. Inputs to the analysis notebook. |
@@ -21,11 +22,40 @@ The published `results/` were collected against this configuration:
 
 | | |
 |---|---|
-| Hardware | 4×H100 (80 GB) on a single node |
-| Model | MiniMax M2.5 (229 B total / 10 B active MoE) |
-| Serving | vLLM via GPUStack, TP=4, context length (160 K) |
-| Gateway | LiteLLM proxy |
-| Observability | Prometheus + Grafana (metrics), DCGM exporter (GPU telemetry) |
+| Hardware | 4× NVIDIA H100 80 GB HBM3 with NVLink on a single node (Scaleway, $11.61/h), 64 CPU cores, 472 GiB RAM |
+| Model | [MiniMax M2.5](https://huggingface.co/MiniMaxAI/MiniMax-M2.5) (229 B total / 10 B active MoE, native FP8) |
+| Serving | GPUStack v2.1.0 worker → vLLM 0.16.0, one replica, tensor parallel 4 (all four GPUs) |
+| Gateway | LiteLLM v1.82.0-stable.patch5, response cache off |
+| Platform host + load generator | MacBook M5 Pro (48 GB, OrbStack with 16 GB for containers) running the compose stack and AIPerf; reaches the GPU server over Tailscale |
+| Observability | Prometheus + Grafana (platform metrics), DCGM exporter on the GPU host (sampled by AIPerf) |
+
+vLLM backend parameters, set in GPUStack's advanced deployment settings
+(everything else is the vLLM default):
+
+```text
+--max-model-len=160000          # the only performance-relevant change from defaults
+--reasoning-parser=minimax_m2_append_think
+--tool-call-parser=minimax_m2
+--enable-auto-tool-choice
+--trust-remote-code
+--enable-expert-parallel
+```
+
+The GPU worker was registered with the `docker run` command GPUStack generates
+under *Workers → Add worker* (`gpustack/gpustack:v2.1.0`, `--runtime nvidia`,
+`--network=host`); see Listing 5.1 of the thesis.
+
+**Network latency in the numbers.** The load generator was not co-located with
+the GPUs. The Tailscale round trip was 33.8 ms at p50 and 110.7 ms at p99
+(1,000 ICMP probes). It adds directly to TTFT (~30% of p50 TTFT at c = 1, under
+2% at c = 40) but not to inter-token latency. A co-located deployment would see
+TTFT lower by roughly that amount. LiteLLM's own overhead was 3 ms p50 /
+12.8 ms p95 / 28.6 ms p99 across c = 25–40.
+
+**One run per concurrency level.** Each level was measured once (10 minutes
+after a 1-minute warmup), so the knee at c = 25 is the observed point for this
+setup, not a confidence interval. Above c ≈ 50 the KV cache was exhausted and
+the backend returned out-of-memory errors, so the sweep stops at c = 40.
 
 The methodology is hardware-agnostic — any LiteLLM endpoint with a
 registered model works.
@@ -33,7 +63,8 @@ registered model works.
 ## Workload
 
 Prompts are sampled from the Bailian usage trace (Alibaba Qwen platform,
-anonymized — <https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon>),
+anonymized — <https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon>,
+Apache-2.0, Wang et al., USENIX ATC '25),
 covering four production workload archetypes:
 
 | Trace file | Archetype |
@@ -50,11 +81,13 @@ samples with `--dataset-sampling-strategy shuffle`. Concurrency levels:
 
 ## Reproducing the analysis (no GPU needed)
 
-The notebooks read directly from the checked-in `results/` directory — they
-don't need the GPU host or the platform stack to be running.
+Neither notebook needs the GPU host or the platform stack to be running.
+`analysis.ipynb` reads only the checked-in `results/` directory;
+`analyze_dataset.ipynb` needs the traces downloaded first.
 
 ```bash
 uv sync
+./download_dataset.sh            # only for analyze_dataset.ipynb
 uv run jupyter lab               # open analyze_dataset.ipynb or analysis.ipynb
 ```
 
@@ -66,6 +99,8 @@ model, and expose the gateway is up to you — the procedure below assumes
 those pieces are already in place.
 
 ### Prerequisites
+
+0. **The workload traces**: run `./download_dataset.sh` once.
 
 1. **A LiteLLM proxy reachable from this host**, with a model registered and
    a virtual key in hand. The platform compose in this repo provides one at

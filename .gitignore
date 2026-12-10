@@ -14,3 +14,8 @@ build/
 
 # Per-run artifacts (the canonical run is kept under results/final/)
 functional_validation/results/2*/
+# Bailian trace — fetched by benchmarking/download_dataset.sh, not redistributed
+benchmarking/dataset/*.jsonl
+
+# Figures written by the analysis notebooks
+benchmarking/figures/
