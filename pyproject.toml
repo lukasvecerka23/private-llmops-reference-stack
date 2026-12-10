@@ -1,7 +1,7 @@
 [project]
-name = "llmops-platform"
+name = "private-llmops-reference"
 version = "0.1.0"
-description = "Self-hosted LLMOps platform: LiteLLM gateway, Langfuse observability, GPUStack inference"
+description = "Private LLMOps reference stack: LiteLLM gateway, Langfuse observability, GPUStack inference"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

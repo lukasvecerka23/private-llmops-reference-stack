@@ -1,1 +1,1 @@
-"""Functional Requirement (FR) validation suite for the LLMOps platform."""
+"""Functional Requirement (FR) validation suite for the Private LLMOps Reference Stack."""

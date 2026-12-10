@@ -1,14 +1,11 @@
-# LLMOps Platform — base stack.
+# Private LLMOps Reference Stack — core services.
 #
 # Works out-of-the-box for local development: `docker compose up -d` uses the
-# dev-safe defaults baked into this file. For production, copy `.env.example`
-# to `.env` and override the secrets, the public Langfuse URL, and any port
-# bindings that need to differ.
+# dev-safe defaults baked into this file. Every value is declared as
+# ${VAR:-default}, so it can be overridden in `.env` (see `.env.example`).
 #
-# Ports are bound to 127.0.0.1 only. To make services reachable from a
-# reverse proxy, the proxy container should join the `llmops-net` Docker
-# network (`docker network connect llmops-net <reverse-proxy>`) and reach
-# services by container name (`langfuse-web:3000`, `litellm:4000`, etc.).
+# Ports are bound to 127.0.0.1 only. All services share the `llmops-net`
+# Docker network and reach each other by container name.
 
 services:
   # ── PostgreSQL (shared by Langfuse + LiteLLM) ──

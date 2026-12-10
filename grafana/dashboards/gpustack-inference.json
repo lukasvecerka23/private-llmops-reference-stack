@@ -19,7 +19,7 @@
       "id": 1,
       "title": "Desired Instances",
       "gridPos": { "h": 4, "w": 4, "x": 0, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "blue", "value": null }] } }, "overrides": [] },
       "options": { "colorMode": "value", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -31,7 +31,7 @@
       "id": 2,
       "title": "Running Instances",
       "gridPos": { "h": 4, "w": 4, "x": 4, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
       "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -44,7 +44,7 @@
       "title": "Missing Instances",
       "description": "Desired minus running — any non-zero is a scheduling issue",
       "gridPos": { "h": 4, "w": 4, "x": 8, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "red", "value": 1 }] } }, "overrides": [] },
       "options": { "colorMode": "background", "graphMode": "none", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -56,7 +56,7 @@
       "id": 4,
       "title": "Running Requests",
       "gridPos": { "h": 4, "w": 4, "x": 12, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }] } }, "overrides": [] },
       "options": { "colorMode": "value", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -69,7 +69,7 @@
       "title": "Waiting Requests",
       "description": "Queued requests waiting for a slot",
       "gridPos": { "h": 4, "w": 4, "x": 16, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }, { "color": "red", "value": 20 }] } }, "overrides": [] },
       "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -82,7 +82,7 @@
       "title": "Swapped Requests",
       "description": "Requests offloaded to CPU memory — indicates GPU memory pressure",
       "gridPos": { "h": 4, "w": 4, "x": 20, "y": 1 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "mode": "absolute", "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 1 }] } }, "overrides": [] },
       "options": { "colorMode": "background", "graphMode": "area", "reduceOptions": { "calcs": ["lastNotNull"] } },
       "targets": [
@@ -103,7 +103,7 @@
       "title": "Models",
       "description": "One row per model in the current selection — runtime, source backend, and source identifier",
       "gridPos": { "h": 4, "w": 24, "x": 0, "y": 6 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": {
         "defaults": {
           "custom": { "align": "auto", "cellOptions": { "type": "auto" }, "filterable": true },
@@ -159,7 +159,7 @@
       "title": "Request Rate",
       "description": "Completed requests per second, grouped by finish reason",
       "gridPos": { "h": 8, "w": 8, "x": 0, "y": 11 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "reqps", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line", "stacking": { "mode": "normal", "group": "A" } }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
       "targets": [
@@ -172,7 +172,7 @@
       "title": "Token Throughput",
       "description": "Prompt and generation tokens/sec — totals plus per-instance generation",
       "gridPos": { "h": 8, "w": 8, "x": 8, "y": 11 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -188,7 +188,7 @@
       "title": "Total Requests per Minute",
       "description": "Per-instance request volume (req/min)",
       "gridPos": { "h": 8, "w": 8, "x": 16, "y": 11 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "req/min", "custom": { "lineWidth": 1, "fillOpacity": 0, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "single" } },
       "targets": [
@@ -209,7 +209,7 @@
       "title": "Time-To-First-Token (TTFT)",
       "description": "Latency until the first generated token — critical for streaming UX.",
       "gridPos": { "h": 8, "w": 8, "x": 0, "y": 20 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "s", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -226,7 +226,7 @@
       "title": "Time-Per-Output-Token (TPOT)",
       "description": "Average time between successive tokens — streaming steady-state latency.",
       "gridPos": { "h": 8, "w": 8, "x": 8, "y": 20 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "s", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -242,7 +242,7 @@
       "id": 22,
       "title": "End-to-End Request Latency",
       "gridPos": { "h": 8, "w": 8, "x": 16, "y": 20 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "s", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -266,7 +266,7 @@
       "id": 23,
       "title": "E2E Request Latency (heatmap)",
       "gridPos": { "h": 8, "w": 8, "x": 0, "y": 29 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "custom": { "hideFrom": { "legend": false, "tooltip": false, "viz": false }, "scaleDistribution": { "type": "linear" } } }, "overrides": [] },
       "options": {
         "calculate": false,
@@ -289,7 +289,7 @@
       "title": "Request Prompt Length",
       "description": "Distribution of input token counts",
       "gridPos": { "h": 8, "w": 8, "x": 8, "y": 29 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "custom": { "hideFrom": { "legend": false, "tooltip": false, "viz": false }, "scaleDistribution": { "type": "linear" } } }, "overrides": [] },
       "options": {
         "calculate": false,
@@ -312,7 +312,7 @@
       "title": "Request Generation Length",
       "description": "Distribution of output token counts",
       "gridPos": { "h": 8, "w": 8, "x": 16, "y": 29 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "custom": { "hideFrom": { "legend": false, "tooltip": false, "viz": false }, "scaleDistribution": { "type": "linear" } } }, "overrides": [] },
       "options": {
         "calculate": false,
@@ -343,7 +343,7 @@
       "title": "Request Status",
       "description": "Concurrent requests in running, waiting, and swapped states over time",
       "gridPos": { "h": 8, "w": 12, "x": 0, "y": 38 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "custom": { "lineWidth": 2, "fillOpacity": 5, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -358,7 +358,7 @@
       "title": "Finish Reason",
       "description": "Why requests are ending — eos token, max length, errors, etc.",
       "gridPos": { "h": 8, "w": 12, "x": 12, "y": 38 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "short", "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi", "sort": "desc" } },
       "targets": [
@@ -379,7 +379,7 @@
       "title": "KV-Cache Utilization",
       "description": "Fraction of KV cache in use. High values indicate memory pressure and potential swapping.",
       "gridPos": { "h": 8, "w": 12, "x": 0, "y": 47 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "percentunit", "min": 0, "max": 1, "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -392,7 +392,7 @@
       "title": "Prefix Cache Hit Rate",
       "description": "Hits divided by queries on the prefix cache — higher is better, indicates KV reuse.",
       "gridPos": { "h": 8, "w": 12, "x": 12, "y": 47 },
-      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "datasource": { "type": "prometheus", "uid": "${datasource}" },
       "fieldConfig": { "defaults": { "unit": "percentunit", "min": 0, "max": 1, "custom": { "lineWidth": 2, "fillOpacity": 10, "drawStyle": "line" }, "color": { "mode": "palette-classic" } }, "overrides": [] },
       "options": { "legend": { "displayMode": "table", "placement": "bottom", "calcs": ["last", "max"] }, "tooltip": { "mode": "multi" } },
       "targets": [
@@ -404,12 +404,11 @@
   "schemaVersion": 39,
   "tags": ["llmops", "gpustack", "inference"],
   "templating": {
-    "list": [
-      {
+    "list": [ { "name": "datasource", "label": "Data source", "type": "datasource", "query": "prometheus", "current": {}, "hide": 0, "includeAll": false, "multi": false, "options": [], "refresh": 1, "regex": "", "skipUrlSync": false }, {
         "name": "cluster",
         "label": "Cluster",
         "type": "query",
-        "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+        "datasource": { "type": "prometheus", "uid": "${datasource}" },
         "definition": "label_values(gpustack:cluster_info, cluster_name)",
         "query": { "qryType": 1, "query": "label_values(gpustack:cluster_info, cluster_name)", "refId": "PrometheusVariableQueryEditor-VariableQuery" },
         "refresh": 2,
@@ -424,7 +423,7 @@
         "name": "model",
         "label": "Model",
         "type": "query",
-        "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+        "datasource": { "type": "prometheus", "uid": "${datasource}" },
         "definition": "label_values(gpustack:model_info{cluster_name=~\"$cluster\"}, model_name)",
         "query": { "qryType": 1, "query": "label_values(gpustack:model_info{cluster_name=~\"$cluster\"}, model_name)", "refId": "PrometheusVariableQueryEditor-VariableQuery" },
         "refresh": 2,
@@ -439,7 +438,7 @@
         "name": "instance",
         "label": "Model Instance",
         "type": "query",
-        "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+        "datasource": { "type": "prometheus", "uid": "${datasource}" },
         "definition": "label_values(gpustack:model_instance_status{cluster_name=~\"$cluster\",model_name=~\"$model\"}, model_instance_name)",
         "query": { "qryType": 1, "query": "label_values(gpustack:model_instance_status{cluster_name=~\"$cluster\",model_name=~\"$model\"}, model_instance_name)", "refId": "PrometheusVariableQueryEditor-VariableQuery" },
         "refresh": 2,

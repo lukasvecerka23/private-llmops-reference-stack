@@ -1,5 +1,5 @@
 #!/bin/bash
-# Concurrency sweep against the LLMOps platform reference architecture
+# Concurrency sweep against the Private LLMOps Reference Stack
 # (4xH100, MiniMax M2.5 TP=4) using prompts sampled from the Bailian
 # (Alibaba Qwen) production usage trace.
 #

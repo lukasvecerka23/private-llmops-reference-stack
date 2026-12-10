@@ -1082,40 +1082,6 @@ wheels = [
 ]
 
 [[package]]
-name = "llmops-platform"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "ipykernel" },
-    { name = "jupyterlab" },
-    { name = "matplotlib" },
-    { name = "numpy" },
-    { name = "pandas" },
-]
-
-[package.optional-dependencies]
-validation = [
-    { name = "httpx" },
-    { name = "langfuse" },
-    { name = "openai" },
-    { name = "python-dotenv" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "httpx", marker = "extra == 'validation'", specifier = ">=0.27" },
-    { name = "ipykernel", specifier = ">=6.30" },
-    { name = "jupyterlab", specifier = ">=4.4" },
-    { name = "langfuse", marker = "extra == 'validation'", specifier = ">=3.0" },
-    { name = "matplotlib", specifier = ">=3.10.9" },
-    { name = "numpy", specifier = ">=2.4.4" },
-    { name = "openai", marker = "extra == 'validation'", specifier = ">=1.0" },
-    { name = "pandas", specifier = ">=3.0.2" },
-    { name = "python-dotenv", marker = "extra == 'validation'", specifier = ">=1.0" },
-]
-provides-extras = ["validation"]
-
-[[package]]
 name = "markupsafe"
 version = "3.0.3"
 source = { registry = "https://pypi.org/simple" }
@@ -1659,6 +1625,40 @@ sdist = { url = "https://files.pythonhosted.org/packages/9f/4a/0883b8e3802965322
 wheels = [
     { url = "https://files.pythonhosted.org/packages/75/a6/a0a304dc33b49145b21f4808d763822111e67d1c3a32b524a1baf947b6e1/platformdirs-4.9.6-py3-none-any.whl", hash = "sha256:e61adb1d5e5cb3441b4b7710bea7e4c12250ca49439228cc1021c00dcfac0917", size = 21348, upload-time = "2026-04-09T00:04:09.463Z" },
 ]
+
+[[package]]
+name = "private-llmops-reference"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "ipykernel" },
+    { name = "jupyterlab" },
+    { name = "matplotlib" },
+    { name = "numpy" },
+    { name = "pandas" },
+]
+
+[package.optional-dependencies]
+validation = [
+    { name = "httpx" },
+    { name = "langfuse" },
+    { name = "openai" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "httpx", marker = "extra == 'validation'", specifier = ">=0.27" },
+    { name = "ipykernel", specifier = ">=6.30" },
+    { name = "jupyterlab", specifier = ">=4.4" },
+    { name = "langfuse", marker = "extra == 'validation'", specifier = ">=3.0" },
+    { name = "matplotlib", specifier = ">=3.10.9" },
+    { name = "numpy", specifier = ">=2.4.4" },
+    { name = "openai", marker = "extra == 'validation'", specifier = ">=1.0" },
+    { name = "pandas", specifier = ">=3.0.2" },
+    { name = "python-dotenv", marker = "extra == 'validation'", specifier = ">=1.0" },
+]
+provides-extras = ["validation"]
 
 [[package]]
 name = "prometheus-client"

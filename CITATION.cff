@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software or refer to the underlying thesis, please cite the thesis below."
-title: "LLMOps Platform — thesis source archive"
+title: "Private LLMOps Reference Stack"
 type: software
 authors:
   - family-names: Večerka
     given-names: "Lukáš"
 license: MIT
-repository-code: "https://github.com/lukasvecerka23/llmops-platform"
+repository-code: "https://github.com/lukasvecerka23/private-llmops-reference"
 url: "https://theses.cz/id/nam5k0/"
 year: 2026
 preferred-citation:
